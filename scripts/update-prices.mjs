@@ -75,6 +75,9 @@ async function main() {
       `1 divine = ${data.divineValue} ${data.unit}`,
   );
   console.log("unique types fetched:", uniques.map((x) => x.type).join(", "), "keys:", uniques[0] && Object.keys(uniques[0].body ?? {}));
+  const u0 = uniques.find((x) => x.body?.lines?.length)?.body;
+  console.log("unique lines:", uniques.map((x) => x.body?.lines?.length ?? 0).join(", "), "first:", JSON.stringify(u0?.lines?.[0])?.slice(0, 500));
+  console.log("unique core:", JSON.stringify(u0?.core)?.slice(0, 300));
   console.log("Top currency:", data.currency.slice(0, 8).map((c) => `${c.name} ${c.divines}d`).join(", "));
   if (dryRun) return;
 
