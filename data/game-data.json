@@ -1,69 +1,69 @@
 {
- "generatedAt": "2026-12-10T20:07:28.107Z",
+ "generatedAt": "2026-12-10T20:17:30.792Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
-  "Amulet",
-  "Augment",
-  "Belt",
-  "Body Armour",
+  "Amulets",
+  "Augments",
+  "Belts",
+  "Body Armours",
   "Boots",
-  "Bow",
-  "Breachstone",
-  "Buckler",
-  "Charm",
-  "Cosmetic Item",
-  "Crossbow",
-  "Currency Item",
-  "Dagger",
-  "Divination Card",
-  "Expedition Logbook",
-  "Flail",
-  "Focus",
+  "Bows",
+  "Breachstones",
+  "Bucklers",
+  "Charms",
+  "Cosmetic Items",
+  "Crossbows",
+  "Currency Items",
+  "Daggers",
+  "Divination Cards",
+  "Expedition Logbooks",
+  "Flails",
+  "Foci",
   "Gloves",
-  "Helmet",
-  "Hideout Decoration",
-  "Incubator",
-  "Inscribed Ultimatum",
-  "Instance Local Item",
-  "Jewel",
-  "Life Flask",
-  "Mana Flask",
-  "Map Fragment",
-  "Meta Skill Gem",
-  "Miscellaneous Map Item",
-  "Omen",
-  "One Hand Axe",
-  "One Hand Mace",
-  "One Hand Sword",
-  "Pinnacle Key",
-  "Quarterstaff",
-  "Quest Item",
-  "Quiver",
-  "Relic",
-  "Ring",
-  "Sceptre",
-  "Shield",
-  "Skill Gem",
-  "Spear",
-  "Staff",
-  "Support Gem",
-  "Tablet",
-  "Talisman",
-  "Trap",
-  "Trial Coin",
-  "Two Hand Axe",
-  "Two Hand Mace",
-  "Two Hand Sword",
-  "Uncut Skill Gem",
-  "Uncut Spirit Gem",
-  "Uncut Support Gem",
-  "Vault Key",
-  "Wand",
-  "Waystone",
-  "Wombgift"
+  "Helmets",
+  "Hideout Decorations",
+  "Incubators",
+  "Inscribed Ultimatums",
+  "Instance Local Items",
+  "Jewels",
+  "Life Flasks",
+  "Mana Flasks",
+  "Map Fragments",
+  "Meta Skill Gems",
+  "Miscellaneous Map Items",
+  "Omens",
+  "One Hand Axes",
+  "One Hand Maces",
+  "One Hand Swords",
+  "Pinnacle Keys",
+  "Quarterstaves",
+  "Quest Items",
+  "Quivers",
+  "Relics",
+  "Rings",
+  "Sceptres",
+  "Shields",
+  "Skill Gems",
+  "Spears",
+  "Staves",
+  "Support Gems",
+  "Tablets",
+  "Talismans",
+  "Traps",
+  "Trial Coins",
+  "Two Hand Axes",
+  "Two Hand Maces",
+  "Two Hand Swords",
+  "Uncut Skill Gems",
+  "Uncut Spirit Gems",
+  "Uncut Support Gems",
+  "Vault Keys",
+  "Wands",
+  "Waystones",
+  "Wombgifts"
  ],
  "bases": {
-  "Amulet": [
+  "Amulets": [
    {
     "name": "Azure Amulet",
     "dropLevel": 1
@@ -149,7 +149,7 @@
     "dropLevel": 50
    }
   ],
-  "Augment": [
+  "Augments": [
    {
     "name": "Lesser Adept Rune",
     "dropLevel": 5
@@ -1335,7 +1335,7 @@
     "dropLevel": 65
    }
   ],
-  "Belt": [
+  "Belts": [
    {
     "name": "Linen Belt",
     "dropLevel": 1
@@ -1397,7 +1397,7 @@
     "dropLevel": 62
    }
   ],
-  "Body Armour": [
+  "Body Armours": [
    {
     "name": "Chain Mail",
     "dropLevel": 1
@@ -2053,7 +2053,7 @@
     "dropLevel": 80
    }
   ],
-  "Bow": [
+  "Bows": [
    {
     "name": "Crude Bow",
     "dropLevel": 1
@@ -2135,13 +2135,13 @@
     "dropLevel": 79
    }
   ],
-  "Breachstone": [
+  "Breachstones": [
    {
     "name": "Breachstone",
     "dropLevel": 68
    }
   ],
-  "Buckler": [
+  "Bucklers": [
    {
     "name": "Leather Buckler",
     "dropLevel": 1
@@ -2211,7 +2211,7 @@
     "dropLevel": 80
    }
   ],
-  "Charm": [
+  "Charms": [
    {
     "name": "Ruby Charm",
     "dropLevel": 5
@@ -2261,7 +2261,7 @@
     "dropLevel": 50
    }
   ],
-  "Cosmetic Item": [
+  "Cosmetic Items": [
    {
     "name": "Acid Scorpion Pet",
     "dropLevel": 1
@@ -3759,7 +3759,7 @@
     "dropLevel": 1
    }
   ],
-  "Crossbow": [
+  "Crossbows": [
    {
     "name": "Makeshift Crossbow",
     "dropLevel": 1
@@ -3845,7 +3845,7 @@
     "dropLevel": 79
    }
   ],
-  "Currency Item": [
+  "Currency Items": [
    {
     "name": "Albino Rhoa Feather",
     "dropLevel": 1
@@ -4863,7 +4863,7 @@
     "dropLevel": 79
    }
   ],
-  "Dagger": [
+  "Daggers": [
    {
     "name": "Glass Shank",
     "dropLevel": 1
@@ -4917,19 +4917,19 @@
     "dropLevel": 65
    }
   ],
-  "Divination Card": [
+  "Divination Cards": [
    {
     "name": "Brother&#039;s Gift",
     "dropLevel": 35
    }
   ],
-  "Expedition Logbook": [
+  "Expedition Logbooks": [
    {
     "name": "Expedition Logbook",
     "dropLevel": 1
    }
   ],
-  "Flail": [
+  "Flails": [
    {
     "name": "Splintered Flail",
     "dropLevel": 1
@@ -4983,7 +4983,7 @@
     "dropLevel": 65
    }
   ],
-  "Focus": [
+  "Foci": [
    {
     "name": "Twig Focus",
     "dropLevel": 1
@@ -5311,7 +5311,7 @@
     "dropLevel": 80
    }
   ],
-  "Helmet": [
+  "Helmets": [
    {
     "name": "Rusted Greathelm",
     "dropLevel": 1
@@ -5625,7 +5625,7 @@
     "dropLevel": 80
    }
   ],
-  "Hideout Decoration": [
+  "Hideout Decorations": [
    {
     "name": "Bloodbark Evertree Map Device",
     "dropLevel": 1
@@ -5647,19 +5647,19 @@
     "dropLevel": 1
    }
   ],
-  "Incubator": [
+  "Incubators": [
    {
     "name": "Vaal Siphoner",
     "dropLevel": 1
    }
   ],
-  "Inscribed Ultimatum": [
+  "Inscribed Ultimatums": [
    {
     "name": "Inscribed Ultimatum",
     "dropLevel": 39
    }
   ],
-  "Instance Local Item": [
+  "Instance Local Items": [
    {
     "name": "Atziri&#039;s Medallion",
     "dropLevel": 1
@@ -5685,7 +5685,7 @@
     "dropLevel": 1
    }
   ],
-  "Jewel": [
+  "Jewels": [
    {
     "name": "Diamond",
     "dropLevel": 20
@@ -5719,7 +5719,7 @@
     "dropLevel": 20
    }
   ],
-  "Life Flask": [
+  "Life Flasks": [
    {
     "name": "Lesser Life Flask",
     "dropLevel": 1
@@ -5757,7 +5757,7 @@
     "dropLevel": 60
    }
   ],
-  "Mana Flask": [
+  "Mana Flasks": [
    {
     "name": "Lesser Mana Flask",
     "dropLevel": 1
@@ -5795,7 +5795,7 @@
     "dropLevel": 60
    }
   ],
-  "Map Fragment": [
+  "Map Fragments": [
    {
     "name": "An Audience with the King",
     "dropLevel": 1
@@ -5841,7 +5841,7 @@
     "dropLevel": 75
    }
   ],
-  "Meta Skill Gem": [
+  "Meta Skill Gems": [
    {
     "name": "Ancestral Warrior Totem",
     "dropLevel": 1
@@ -5907,13 +5907,13 @@
     "dropLevel": 1
    }
   ],
-  "Miscellaneous Map Item": [
+  "Miscellaneous Map Items": [
    {
     "name": "Prospero&#039;s Coin",
     "dropLevel": 1
    }
   ],
-  "Omen": [
+  "Omens": [
    {
     "name": "Omen of Abyssal Echoes",
     "dropLevel": 1
@@ -6079,7 +6079,7 @@
     "dropLevel": 79
    }
   ],
-  "One Hand Axe": [
+  "One Hand Axes": [
    {
     "name": "Bandit Hatchet",
     "dropLevel": 20
@@ -6089,7 +6089,7 @@
     "dropLevel": 65
    }
   ],
-  "One Hand Mace": [
+  "One Hand Maces": [
    {
     "name": "Wooden Club",
     "dropLevel": 1
@@ -6175,7 +6175,7 @@
     "dropLevel": 79
    }
   ],
-  "One Hand Sword": [
+  "One Hand Swords": [
    {
     "name": "Broadsword",
     "dropLevel": 6
@@ -6205,7 +6205,7 @@
     "dropLevel": 65
    }
   ],
-  "Pinnacle Key": [
+  "Pinnacle Keys": [
    {
     "name": "Ancient Crisis Fragment",
     "dropLevel": 1
@@ -6235,7 +6235,7 @@
     "dropLevel": 1
    }
   ],
-  "Quarterstaff": [
+  "Quarterstaves": [
    {
     "name": "Wrapped Quarterstaff",
     "dropLevel": 1
@@ -6321,7 +6321,7 @@
     "dropLevel": 79
    }
   ],
-  "Quest Item": [
+  "Quest Items": [
    {
     "name": "Asinia&#039;s Memorial Key Piece",
     "dropLevel": 1
@@ -6703,7 +6703,7 @@
     "dropLevel": 65
    }
   ],
-  "Quiver": [
+  "Quivers": [
    {
     "name": "Broadhead Quiver",
     "dropLevel": 1
@@ -6749,7 +6749,7 @@
     "dropLevel": 65
    }
   ],
-  "Relic": [
+  "Relics": [
    {
     "name": "Amphora Relic",
     "dropLevel": 1
@@ -6779,7 +6779,7 @@
     "dropLevel": 78
    }
   ],
-  "Ring": [
+  "Rings": [
    {
     "name": "Dusk Ring",
     "dropLevel": 1
@@ -6873,7 +6873,7 @@
     "dropLevel": 52
    }
   ],
-  "Sceptre": [
+  "Sceptres": [
    {
     "name": "Rattling Sceptre",
     "dropLevel": 1
@@ -6895,7 +6895,7 @@
     "dropLevel": 47
    }
   ],
-  "Shield": [
+  "Shields": [
    {
     "name": "Blazon Crest Shield",
     "dropLevel": 1
@@ -7085,7 +7085,7 @@
     "dropLevel": 80
    }
   ],
-  "Skill Gem": [
+  "Skill Gems": [
    {
     "name": "Alchemist&#039;s Boon",
     "dropLevel": 1
@@ -8103,7 +8103,7 @@
     "dropLevel": 1
    }
   ],
-  "Spear": [
+  "Spears": [
    {
     "name": "Hardwood Spear",
     "dropLevel": 1
@@ -8193,7 +8193,7 @@
     "dropLevel": 79
    }
   ],
-  "Staff": [
+  "Staves": [
    {
     "name": "Ashen Staff",
     "dropLevel": 1
@@ -8231,7 +8231,7 @@
     "dropLevel": 54
    }
   ],
-  "Support Gem": [
+  "Support Gems": [
    {
     "name": "Abiding Hex",
     "dropLevel": 1
@@ -10185,7 +10185,7 @@
     "dropLevel": 65
    }
   ],
-  "Tablet": [
+  "Tablets": [
    {
     "name": "Abyss Tablet",
     "dropLevel": 65
@@ -10219,7 +10219,7 @@
     "dropLevel": 65
    }
   ],
-  "Talisman": [
+  "Talismans": [
    {
     "name": "Changeling Talisman",
     "dropLevel": 1
@@ -10317,7 +10317,7 @@
     "dropLevel": 79
    }
   ],
-  "Trap": [
+  "Traps": [
    {
     "name": "Basket Trap",
     "dropLevel": 1
@@ -10335,7 +10335,7 @@
     "dropLevel": 38
    }
   ],
-  "Trial Coin": [
+  "Trial Coins": [
    {
     "name": "Djinn Barya",
     "dropLevel": 24
@@ -10357,7 +10357,7 @@
     "dropLevel": 65
    }
   ],
-  "Two Hand Axe": [
+  "Two Hand Axes": [
    {
     "name": "Jagged Greataxe",
     "dropLevel": 40
@@ -10375,7 +10375,7 @@
     "dropLevel": 57
    }
   ],
-  "Two Hand Mace": [
+  "Two Hand Maces": [
    {
     "name": "Felled Greatclub",
     "dropLevel": 1
@@ -10457,7 +10457,7 @@
     "dropLevel": 79
    }
   ],
-  "Two Hand Sword": [
+  "Two Hand Swords": [
    {
     "name": "Claymore",
     "dropLevel": 1
@@ -10491,25 +10491,25 @@
     "dropLevel": 60
    }
   ],
-  "Uncut Skill Gem": [
+  "Uncut Skill Gems": [
    {
     "name": "Uncut Skill Gem",
     "dropLevel": 1
    }
   ],
-  "Uncut Spirit Gem": [
+  "Uncut Spirit Gems": [
    {
     "name": "Uncut Spirit Gem",
     "dropLevel": 11
    }
   ],
-  "Uncut Support Gem": [
+  "Uncut Support Gems": [
    {
     "name": "Uncut Support Gem",
     "dropLevel": 1
    }
   ],
-  "Vault Key": [
+  "Vault Keys": [
    {
     "name": "Azmeri Reliquary Key",
     "dropLevel": 35
@@ -10559,7 +10559,7 @@
     "dropLevel": 65
    }
   ],
-  "Wand": [
+  "Wands": [
    {
     "name": "Withered Wand",
     "dropLevel": 1
@@ -10589,7 +10589,7 @@
     "dropLevel": 62
    }
   ],
-  "Waystone": [
+  "Waystones": [
    {
     "name": "Waystone (Tier 1)",
     "dropLevel": 58
@@ -10655,7 +10655,7 @@
     "dropLevel": 80
    }
   ],
-  "Wombgift": [
+  "Wombgifts": [
    {
     "name": "Banded Wombgift",
     "dropLevel": 1
