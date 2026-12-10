@@ -66,6 +66,18 @@ npm run dist      # build the Windows .exe into dist/
 Publish a release on GitHub (Releases › Draft a new release, tag `v0.2.0`) and
 GitHub Actions builds the Windows app and attaches it to that release.
 
+### Game data from the wiki
+
+`data/game-data.json` holds item classes and base items from the community wiki
+(poe2wiki.net). A GitHub Actions job (`Update game data`) refreshes it once a
+day and commits it only when something changed. Release builds bundle the
+newest copy, and the app also downloads it from this repo at startup, which
+only works while the repo is public; otherwise the app uses its built-in copy.
+Run it by hand with `npm run update-data`.
+
+When the wiki lists an item class, the app treats that name as confirmed: it
+loses its "new" tag and can be used in hide rules.
+
 Class data lives in `src/profiles.js`. Item class names there must match the
 game exactly; anything marked `confirmed: false` is never used in hide rules.
 

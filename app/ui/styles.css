@@ -156,6 +156,17 @@ textarea, input[type="number"] {
   resize: vertical;
 }
 input[type="number"] { width: 90px; }
+.addbase { display: flex; gap: 6px; margin-bottom: 6px; }
+.addbase input {
+  flex: 1;
+  min-width: 0;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  color: var(--text);
+  font: 13px var(--ui);
+  padding: 8px 10px;
+}
 textarea:focus, input:focus, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
 
 .check { display: flex; gap: 8px; align-items: center; margin-top: 14px; cursor: pointer; }

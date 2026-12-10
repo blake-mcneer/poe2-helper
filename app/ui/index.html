@@ -36,7 +36,13 @@
       <h3>Armour defences</h3>
       <div class="chips" id="defences"></div>
       <h3>Chase bases <small>(optional, one per line, exact name)</small></h3>
+      <div class="addbase">
+        <input id="baseInput" list="baseList" placeholder="Start typing a base for your weapons…" autocomplete="off" />
+        <button class="ghost" id="addBase" type="button">Add</button>
+      </div>
+      <datalist id="baseList"></datalist>
       <textarea id="chase" rows="3" placeholder="Moon Dagger"></textarea>
+      <p class="hint" id="dataStatus"></p>
     </section>
 
     <section class="panel">

@@ -2,12 +2,13 @@
 // the game log for level-ups. Everything here uses files the game exposes on
 // purpose (the filter folder and Client.txt), nothing else.
 
-import { app, BrowserWindow, dialog, ipcMain, Notification, shell } from "electron";
+import { app, BrowserWindow, dialog, ipcMain, net, Notification, shell } from "electron";
 import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildFilter, validateBuild } from "../src/filter.js";
+import { applyGameData, validateGameData } from "../src/gamedata.js";
 import { candidateLogPaths, lastLevelUp, readTail, watchLog } from "../src/logwatch.js";
 import { CLASSES, DEFENCES, ITEM_CLASSES, PHASES, defaultBuild, phaseForLevel } from "../src/profiles.js";
 
@@ -20,6 +21,50 @@ const filterPath = () => join(filterDir(), `${FILTER_NAME}.filter`);
 let win = null;
 let settings = null;
 let stopWatching = null;
+let gameData = null;
+let itemClasses = ITEM_CLASSES;
+
+// Game data comes from three places, newest valid copy wins: the copy built
+// into this release, the last download, and a fresh download from GitHub (which
+// a daily job refreshes from the community wiki).
+const DATA_URL = "https://raw.githubusercontent.com/blake-mcneer/poe2-helper/main/data/game-data.json";
+const cachedDataPath = () => join(app.getPath("userData"), "game-data.json");
+
+async function readJson(path) {
+  try {
+    return JSON.parse(await readFile(path, "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+function useGameData(candidate) {
+  if (validateGameData(candidate)) return false;
+  if (gameData && candidate.generatedAt <= gameData.generatedAt) return false;
+  gameData = candidate;
+  itemClasses = applyGameData(ITEM_CLASSES, gameData);
+  return true;
+}
+
+async function loadLocalGameData() {
+  useGameData(await readJson(join(here, "..", "data", "game-data.json")));
+  useGameData(await readJson(cachedDataPath()));
+}
+
+async function refreshGameData() {
+  try {
+    const res = await net.fetch(DATA_URL, { signal: AbortSignal.timeout(8000) });
+    if (!res.ok) return; // offline, or the repo is private
+    const fresh = await res.json();
+    if (useGameData(fresh)) {
+      await mkdir(dirname(cachedDataPath()), { recursive: true });
+      await writeFile(cachedDataPath(), JSON.stringify(fresh));
+      send("state", publicState());
+    }
+  } catch (err) {
+    console.error("Game data download skipped:", err.message);
+  }
+}
 
 async function loadSettings() {
   try {
@@ -36,7 +81,7 @@ async function saveSettings() {
 }
 
 async function writeFilter() {
-  const text = buildFilter(settings.build);
+  const text = buildFilter(settings.build, { itemClasses });
   await mkdir(filterDir(), { recursive: true });
   await writeFile(filterPath(), text);
   settings.lastWritten = new Date().toISOString();
@@ -54,7 +99,10 @@ function publicState() {
     filterPath: filterPath(),
     filterExists: existsSync(filterPath()),
     lastWritten: settings.lastWritten ?? null,
-    data: { CLASSES, ITEM_CLASSES, DEFENCES, PHASES },
+    data: { CLASSES, ITEM_CLASSES: itemClasses, DEFENCES, PHASES },
+    gameData: gameData
+      ? { source: gameData.source, generatedAt: gameData.generatedAt, bases: gameData.bases }
+      : null,
   };
 }
 
@@ -164,8 +212,10 @@ function createWindow() {
 
 app.whenReady().then(async () => {
   await loadSettings();
+  await loadLocalGameData();
   await startWatching();
   createWindow();
+  refreshGameData();
 });
 
 app.on("window-all-closed", () => {

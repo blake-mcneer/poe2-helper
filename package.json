@@ -10,7 +10,8 @@
     "start": "electron .",
     "test": "node --test",
     "build:filter": "node src/cli.js config/example-build.json out/poe2-helper.filter",
-    "dist": "electron-builder --win"
+    "dist": "electron-builder --win",
+    "update-data": "node scripts/update-data.mjs"
   },
   "engines": {
     "node": ">=20"
@@ -28,6 +29,7 @@
     "files": [
       "app/**",
       "src/**",
+      "data/**",
       "package.json"
     ],
     "directories": {

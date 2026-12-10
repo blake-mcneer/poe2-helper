@@ -44,9 +44,13 @@ export const JEWELLERY_CLASSES = Object.keys(ITEM_CLASSES).filter(
   (c) => ITEM_CLASSES[c].kind === "jewellery",
 );
 // Gear the hide rules may act on: only confirmed weapon, off-hand and armour classes.
-export const HIDEABLE_GEAR = Object.keys(ITEM_CLASSES).filter(
-  (c) => ITEM_CLASSES[c].confirmed && ["weapon", "offhand", "armour"].includes(ITEM_CLASSES[c].kind),
-);
+// Pass an item class table updated from game data to confirm the 1.0 names.
+export function hideableGear(itemClasses = ITEM_CLASSES) {
+  return Object.keys(itemClasses).filter(
+    (c) => itemClasses[c].confirmed && ["weapon", "offhand", "armour"].includes(itemClasses[c].kind),
+  );
+}
+export const HIDEABLE_GEAR = hideableGear();
 
 // Defence types map to filter conditions on the item's base defences.
 export const DEFENCES = {

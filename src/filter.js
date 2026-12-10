@@ -8,9 +8,9 @@
 import {
   ARMOUR_CLASSES,
   DEFENCES,
-  HIDEABLE_GEAR,
   ITEM_CLASSES,
   JEWELLERY_CLASSES,
+  hideableGear,
   phaseForLevel,
 } from "./profiles.js";
 
@@ -56,7 +56,9 @@ export function validateBuild(build) {
   return errors;
 }
 
-export function buildFilter(build, { now = new Date() } = {}) {
+// itemClasses: the item class table, possibly updated from game data so that
+// newly confirmed names can be used in hide rules.
+export function buildFilter(build, { now = new Date(), itemClasses = ITEM_CLASSES } = {}) {
   const errors = validateBuild(build);
   if (errors.length) throw new Error(errors.join("\n"));
 
@@ -65,7 +67,8 @@ export function buildFilter(build, { now = new Date() } = {}) {
   const chase = (build.highlightBaseTypes ?? []).filter((b) => b.trim());
   const strict = STRICTNESS.indexOf(build.strictness);
   const phase = phaseForLevel(build.characterLevel);
-  const offBuildGear = HIDEABLE_GEAR.filter((c) => !weapons.includes(c));
+  const hideable = hideableGear(itemClasses);
+  const offBuildGear = hideable.filter((c) => !weapons.includes(c));
 
   const out = [
     `# poe2-helper loot filter`,
@@ -235,7 +238,7 @@ export function buildFilter(build, { now = new Date() } = {}) {
       add(
         block("Hide", "Endgame: normal and magic gear", [
           "Rarity Normal Magic",
-          `Class == ${quote(HIDEABLE_GEAR)}`,
+          `Class == ${quote(hideable)}`,
           `AreaLevel >= ${MAPS_AREA_LEVEL}`,
         ]),
       );

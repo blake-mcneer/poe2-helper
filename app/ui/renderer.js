@@ -109,7 +109,44 @@ function render() {
   if (document.activeElement !== $("chase")) $("chase").value = (build.highlightBaseTypes ?? []).join("\n");
   if (document.activeElement !== $("levelInput")) $("levelInput").value = build.characterLevel;
 
+  renderBases();
   renderStatus();
+}
+
+// Suggestions for chase bases, from the wiki data, for the chosen weapon types.
+function renderBases() {
+  const gd = state.gameData;
+  const status = $("dataStatus");
+  if (!gd) {
+    $("baseList").replaceChildren();
+    $("baseInput").placeholder = "Type an exact base name…";
+    status.textContent = "Item data: built-in names only (no wiki data yet).";
+    return;
+  }
+  const options = build.weaponClasses
+    .flatMap((c) => (gd.bases[c] ?? []).map((b) => ({ ...b, cls: c })))
+    .sort((a, b) => a.dropLevel - b.dropLevel || a.name.localeCompare(b.name))
+    .map((b) => {
+      const o = document.createElement("option");
+      o.value = b.name;
+      o.label = `${b.cls}, drops from level ${b.dropLevel}`;
+      return o;
+    });
+  $("baseList").replaceChildren(...options);
+  $("baseInput").placeholder = options.length
+    ? "Start typing a base for your weapons…"
+    : "Type an exact base name…";
+  const when = new Date(gd.generatedAt).toLocaleDateString();
+  status.textContent = `Item data: ${gd.source}, updated ${when}.`;
+}
+
+function addBase() {
+  const name = $("baseInput").value.trim();
+  if (!name) return;
+  const list = build.highlightBaseTypes ?? [];
+  if (!list.includes(name)) build.highlightBaseTypes = [...list, name];
+  $("baseInput").value = "";
+  render();
 }
 
 function setResult(text, kind) {
@@ -144,6 +181,11 @@ $("save").addEventListener("click", async () => {
   } finally {
     $("save").disabled = false;
   }
+});
+
+$("addBase").addEventListener("click", addBase);
+$("baseInput").addEventListener("keydown", (e) => {
+  if (e.key === "Enter") addBase();
 });
 
 $("findLog").addEventListener("click", async () => {
