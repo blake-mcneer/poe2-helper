@@ -2,14 +2,17 @@
 // the game log for level-ups. Everything here uses files the game exposes on
 // purpose (the filter folder and Client.txt), nothing else.
 
-import { app, BrowserWindow, clipboard, dialog, ipcMain, net, Notification, shell } from "electron";
-import { existsSync } from "node:fs";
+import { app, BrowserWindow, clipboard, dialog, globalShortcut, ipcMain, net, Notification, screen, shell } from "electron";
+import { appendFileSync, existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildFilter, validateBuild } from "../src/filter.js";
 import { applyGameData, basesByFilterClass, validateGameData } from "../src/gamedata.js";
-import { decodePobCode, linkToDownload, parsePobXml, pobToBuild } from "../src/pob.js";
+import { classForBase, decodePobCode, linkToDownload, parsePobXml, pobToBuild } from "../src/pob.js";
+import { parseGuide, specForLevel } from "../src/guide.js";
+import { checkItem, looksLikeItem, parseItemText } from "../src/itemcheck.js";
+import { validateTree } from "../src/tree.js";
 import { decodeBuild, encodeBuild, isFriendCode } from "../src/presets.js";
 import { previewDrops, sampleDrops } from "../src/preview.js";
 import { validatePrices } from "../src/prices.js";
@@ -26,6 +29,12 @@ let win = null;
 let settings = null;
 let stopWatching = null;
 let itemClasses = ITEM_CLASSES;
+let pendingGuide = null;
+let popup = null;
+let guideWin = null;
+let popupTimer = null;
+let clipboardTimer = null;
+let lastClipboard = "";
 
 // Downloaded data sets: item data from the wiki and prices from poe.ninja.
 // Each comes from three places, newest valid copy wins: the copy built into
@@ -41,9 +50,11 @@ const datasets = {
     onChange: (d) => (itemClasses = applyGameData(ITEM_CLASSES, d)),
   },
   prices: { file: "prices.json", validate: validatePrices, value: null, onChange: () => {} },
+  tree: { file: "tree.json", validate: validateTree, value: null, onChange: () => {} },
 };
 const gameData = () => datasets.gameData.value;
 const prices = () => datasets.prices.value;
+const tree = () => datasets.tree.value;
 
 async function readJson(path) {
   try {
@@ -122,6 +133,17 @@ function publicState() {
     filterExists: existsSync(filterPath()),
     lastWritten: settings.lastWritten ?? null,
     data: { CLASSES, ITEM_CLASSES: itemClasses, DEFENCES, PHASES },
+    overlay: overlaySettings(),
+    guide: settings.guide
+      ? {
+          from: settings.guide.from,
+          className: settings.guide.className,
+          ascendancy: settings.guide.ascendancy,
+          gear: settings.guide.gear.length,
+          specs: settings.guide.specs.length,
+          gems: settings.guide.skills.reduce((n, s) => n + s.gems.length, 0),
+        }
+      : null,
     gameData: gameData()
       ? { source: gameData().source, generatedAt: gameData().generatedAt, bases: basesByFilterClass(gameData()) }
       : null,
@@ -157,6 +179,7 @@ async function onLevelUp(hit) {
     await saveSettings();
   }
   send("state", publicState());
+  sendGuide();
 }
 
 async function startWatching() {
@@ -189,6 +212,15 @@ ipcMain.handle("save-build", async (_e, build) => {
   const classChanged = build.className !== settings.build.className;
   settings.build = build;
   if (classChanged) settings.character = null;
+  if (pendingGuide && pendingGuide.className === build.className) {
+    settings.guide = pendingGuide;
+    settings.guideProgress = { nodes: {}, gear: {}, gems: {} };
+    pendingGuide = null;
+    sendGuide();
+  } else if (classChanged) {
+    settings.guide = null;
+    sendGuide();
+  }
   try {
     const path = await writeFilter();
     if (classChanged) await startWatching();
@@ -228,12 +260,26 @@ ipcMain.handle("import-build", async (_e, text) => {
     } else if (/^https?:\/\//i.test(input)) {
       throw new Error("That site isn't supported. Use a link from Maxroll, pob.codes or pobb.in, or paste the Path of Building code.");
     }
-    const pob = parsePobXml(decodePobCode(code));
-    const build = pobToBuild(pob, {
-      basesByClass: basesByFilterClass(gameData()),
-      strictness: settings.build.strictness,
-    });
-    return { ok: true, build, from, pobLevel: pob.level };
+    const xml = decodePobCode(code);
+    const pob = parsePobXml(xml);
+    const basesByClass = basesByFilterClass(gameData());
+    const build = pobToBuild(pob, { basesByClass, strictness: settings.build.strictness });
+    // The full guide (gear, tree, gems) is kept until the player saves.
+    pendingGuide = {
+      className: build.className,
+      ascendancy: build.ascendancy,
+      from,
+      importedAt: new Date().toISOString(),
+      ...parseGuide(xml, { tree: tree(), basesByClass, classForBase }),
+    };
+    const g = pendingGuide;
+    return {
+      ok: true,
+      build,
+      from,
+      pobLevel: pob.level,
+      guideSummary: `${g.gear.length} gear slots, ${g.specs.length} tree stage${g.specs.length === 1 ? "" : "s"}, ${g.skills.reduce((n, s) => n + s.gems.length, 0)} gems`,
+    };
   } catch (err) {
     return { ok: false, error: err.message };
   }
@@ -271,6 +317,198 @@ ipcMain.handle("open-filter-folder", async () => {
   return shell.openPath(filterDir());
 });
 
+// ---------------------------------------------------------------------------
+// Overlay: an item check popup and a build guide window that sit on top of the
+// game (run it in Windowed Fullscreen). Neither sends any input to the game.
+
+// Optional trace file for troubleshooting: create "debug.txt" in the app's
+// settings folder and the app appends what the overlay does to it.
+function trace(...parts) {
+  const file = join(app.getPath("userData"), "debug.txt");
+  if (existsSync(file)) appendFileSync(file, `${new Date().toISOString()} ${parts.join(" ")}\n`);
+}
+
+function overlaySettings() {
+  settings.overlay ??= {};
+  return {
+    itemCheck: settings.overlay.itemCheck !== false,
+    hotkey: settings.overlay.hotkey ?? "CommandOrControl+Shift+G",
+    seconds: settings.overlay.seconds ?? 6,
+  };
+}
+
+function overlayWindow(opts) {
+  const w = new BrowserWindow({
+    frame: false,
+    transparent: true,
+    resizable: false,
+    skipTaskbar: true,
+    alwaysOnTop: true,
+    show: false,
+    hasShadow: false,
+    webPreferences: { preload: join(here, "preload.cjs"), contextIsolation: true, sandbox: true },
+    ...opts,
+  });
+  w.setAlwaysOnTop(true, "screen-saver");
+  w.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
+  return w;
+}
+
+function ensurePopup() {
+  if (popup && !popup.isDestroyed()) return popup;
+  popup = overlayWindow({ width: 340, height: 220, focusable: false });
+  popup.setIgnoreMouseEvents(true);
+  popup.loadFile(join(here, "ui", "popup.html"));
+  return popup;
+}
+
+function showItemResult(result) {
+  trace("item result", result.verdict, result.headline);
+  const w = ensurePopup();
+  const send = () => w.webContents.send("item-result", result);
+  if (w.webContents.isLoading()) w.webContents.once("did-finish-load", send);
+  else send();
+  const p = screen.getCursorScreenPoint();
+  const { workArea } = screen.getDisplayNearestPoint(p);
+  const [width, height] = w.getSize();
+  const x = Math.min(p.x + 24, workArea.x + workArea.width - width);
+  const y = Math.min(p.y + 24, workArea.y + workArea.height - height);
+  w.setPosition(Math.max(workArea.x, x), Math.max(workArea.y, y));
+  w.showInactive();
+  clearTimeout(popupTimer);
+  popupTimer = setTimeout(() => w.hide(), overlaySettings().seconds * 1000);
+}
+
+function checkText(text) {
+  const item = parseItemText(text);
+  const verdict = checkItem(item, settings.build, {
+    guide: settings.guide,
+    prices: prices(),
+    basesByClass: basesByFilterClass(gameData()),
+  });
+  return { item: { name: item.name, baseType: item.baseType, itemClass: item.itemClass, rarity: item.rarity, itemLevel: item.itemLevel }, ...verdict };
+}
+
+// Electron has no clipboard-change event, so poll it while the check is on.
+function startClipboardWatch() {
+  clearInterval(clipboardTimer);
+  trace("clipboard watch", overlaySettings().itemCheck ? "on" : "off");
+  if (!overlaySettings().itemCheck) return;
+  lastClipboard = clipboard.readText();
+  clipboardTimer = setInterval(() => {
+    const text = clipboard.readText();
+    if (text === lastClipboard) return;
+    lastClipboard = text;
+    trace("clipboard changed", JSON.stringify(text.slice(0, 30)), looksLikeItem(text));
+    if (looksLikeItem(text)) {
+      try {
+        showItemResult(checkText(text));
+      } catch (err) {
+        console.error("Item check:", err.message);
+      }
+    }
+  }, 350);
+}
+
+function guidePayload() {
+  const g = settings.guide;
+  const level = settings.build.characterLevel;
+  if (!g) return { guide: null, level };
+  const auto = specForLevel(g.specs, level);
+  const idx = settings.guideSpecIndex ?? g.specs.indexOf(auto);
+  return {
+    level,
+    character: settings.character,
+    guide: { from: g.from, className: g.className, ascendancy: g.ascendancy, gear: g.gear, skills: g.skills, specs: g.specs.map((s) => ({ title: s.title, level: s.level, nodeCount: s.nodeCount })) },
+    specIndex: idx,
+    autoSpecIndex: g.specs.indexOf(auto),
+    spec: g.specs[idx] ?? null,
+    progress: settings.guideProgress ?? { nodes: {}, gear: {}, gems: {} },
+    treeLoaded: !!tree(),
+  };
+}
+
+function sendGuide() {
+  if (guideWin && !guideWin.isDestroyed()) guideWin.webContents.send("guide", guidePayload());
+}
+
+function toggleGuide(force) {
+  if (!guideWin || guideWin.isDestroyed()) {
+    const b = settings.overlay?.guideBounds;
+    guideWin = overlayWindow({ width: b?.width ?? 360, height: b?.height ?? 560, x: b?.x, y: b?.y, resizable: true, minWidth: 280, minHeight: 240 });
+    guideWin.loadFile(join(here, "ui", "guide.html"));
+    const remember = () => {
+      settings.overlay.guideBounds = guideWin.getBounds();
+      saveSettings().catch(() => {});
+    };
+    guideWin.on("moved", remember);
+    guideWin.on("resized", remember);
+  }
+  const show = force ?? !guideWin.isVisible();
+  if (show) {
+    guideWin.showInactive();
+    sendGuide();
+  } else {
+    guideWin.hide();
+  }
+}
+
+function registerHotkey() {
+  globalShortcut.unregisterAll();
+  const key = overlaySettings().hotkey;
+  try {
+    if (!globalShortcut.register(key, () => toggleGuide())) console.error("Hotkey in use:", key);
+  } catch (err) {
+    console.error("Bad hotkey:", key, err.message);
+  }
+}
+
+ipcMain.handle("guide-state", () => guidePayload());
+ipcMain.handle("guide-toggle", async (_e, { kind, id }) => {
+  settings.guideProgress ??= { nodes: {}, gear: {}, gems: {} };
+  const bucket = (settings.guideProgress[kind] ??= {});
+  if (bucket[id]) delete bucket[id];
+  else bucket[id] = true;
+  await saveSettings();
+  sendGuide();
+  return guidePayload();
+});
+ipcMain.handle("guide-spec", async (_e, index) => {
+  settings.guideSpecIndex = index === null || index === undefined ? null : Number(index);
+  await saveSettings();
+  sendGuide();
+  return guidePayload();
+});
+ipcMain.handle("guide-show", (_e, show) => toggleGuide(show));
+ipcMain.handle("guide-clear", async () => {
+  settings.guide = null;
+  settings.guideProgress = null;
+  await saveSettings();
+  sendGuide();
+  return publicState();
+});
+ipcMain.handle("overlay-settings", async (_e, changes) => {
+  settings.overlay = { ...overlaySettings(), ...changes };
+  await saveSettings();
+  startClipboardWatch();
+  registerHotkey();
+  return publicState();
+});
+ipcMain.handle("try-item-check", () => {
+  const sample = `Item Class: ${settings.build.weaponClasses[0] ?? "Daggers"}
+Rarity: Rare
+Grim Edge
+${basesByFilterClass(gameData())[settings.build.weaponClasses[0]]?.at(-1)?.name ?? "Moon Dagger"}
+--------
+Item Level: 81
+--------
+Adds 10 to 20 Physical Damage
++30 to Dexterity
+10% increased Attack Speed`;
+  showItemResult(checkText(sample));
+  return true;
+});
+
 function createWindow() {
   win = new BrowserWindow({
     width: 980,
@@ -288,6 +526,7 @@ function createWindow() {
     },
   });
   win.loadFile(join(here, "ui", "index.html"));
+  win.on("closed", () => app.quit());
 }
 
 app.whenReady().then(async () => {
@@ -295,10 +534,15 @@ app.whenReady().then(async () => {
   await loadLocalData();
   await startWatching();
   createWindow();
+  startClipboardWatch();
+  registerHotkey();
   refreshData();
 });
 
-app.on("window-all-closed", () => {
+// Closing the main window quits, overlays included.
+app.on("window-all-closed", () => app.quit());
+app.on("before-quit", () => {
   stopWatching?.();
-  app.quit();
+  clearInterval(clipboardTimer);
+  globalShortcut.unregisterAll();
 });

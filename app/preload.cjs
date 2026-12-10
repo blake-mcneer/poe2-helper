@@ -11,4 +11,14 @@ contextBridge.exposeInMainWorld("poe2", {
   pickLog: () => ipcRenderer.invoke("pick-log"),
   openFilterFolder: () => ipcRenderer.invoke("open-filter-folder"),
   onState: (fn) => ipcRenderer.on("state", (_e, state) => fn(state)),
+  // Overlay
+  overlaySettings: (changes) => ipcRenderer.invoke("overlay-settings", changes),
+  tryItemCheck: () => ipcRenderer.invoke("try-item-check"),
+  showGuide: (show) => ipcRenderer.invoke("guide-show", show),
+  clearGuide: () => ipcRenderer.invoke("guide-clear"),
+  guideState: () => ipcRenderer.invoke("guide-state"),
+  guideToggle: (kind, id) => ipcRenderer.invoke("guide-toggle", { kind, id }),
+  guideSpec: (index) => ipcRenderer.invoke("guide-spec", index),
+  onGuide: (fn) => ipcRenderer.on("guide", (_e, g) => fn(g)),
+  onItemResult: (fn) => ipcRenderer.on("item-result", (_e, r) => fn(r)),
 });

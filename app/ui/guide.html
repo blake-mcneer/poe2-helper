@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'" />
+  <title>Build guide</title>
+  <link rel="stylesheet" href="overlay.css" />
+</head>
+<body>
+  <div class="guide">
+    <header>
+      <h1 id="title">Build guide</h1>
+      <span class="sub" id="sub"></span>
+      <button class="x" id="close" type="button" title="Hide (same hotkey shows it again)">×</button>
+    </header>
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" data-tab="tree" aria-selected="true">Tree</button>
+      <button type="button" role="tab" data-tab="gear" aria-selected="false">Gear</button>
+      <button type="button" role="tab" data-tab="gems" aria-selected="false">Gems</button>
+      <button type="button" role="tab" data-tab="loot" aria-selected="false">Loot</button>
+    </nav>
+    <div class="body" id="body"></div>
+  </div>
+  <script src="guide.js"></script>
+</body>
+</html>

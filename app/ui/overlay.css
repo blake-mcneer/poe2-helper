@@ -1,0 +1,104 @@
+:root {
+  --bg: rgba(18, 16, 13, 0.94);
+  --line: rgba(201, 164, 92, 0.45);
+  --text: #ece5d8;
+  --muted: #a89d8c;
+  --gold: #c9a45c;
+  --gold-hi: #e6c27a;
+  --display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --ui: "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: transparent; color: var(--text); font: 13px/1.4 var(--ui); overflow: hidden; }
+
+/* ---------- Item check popup ---------- */
+.card {
+  margin: 6px;
+  padding: 10px 12px 11px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-left-width: 4px;
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.55);
+}
+.card .item { color: var(--muted); font-size: 11.5px; margin-bottom: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .headline { font: 600 17px/1.2 var(--display); margin-bottom: 6px; }
+.card ul { margin: 0; padding-left: 16px; }
+.card li { margin: 1px 0; }
+.card.valuable { border-left-color: #ff4d4d; } .card.valuable .headline { color: #ff8080; }
+.card.upgrade { border-left-color: #40e0ff; } .card.upgrade .headline { color: #7fe9ff; }
+.card.build { border-left-color: var(--gold-hi); } .card.build .headline { color: var(--gold-hi); }
+.card.sell { border-left-color: #e0c060; } .card.sell .headline { color: #f0d890; }
+.card.craft, .card.salvage { border-left-color: #3ddc84; } .card.craft .headline, .card.salvage .headline { color: #7ef0b0; }
+.card.skip { border-left-color: #6b645a; opacity: 0.92; } .card.skip .headline { color: var(--muted); }
+
+/* ---------- Build guide ---------- */
+.guide {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.guide header {
+  -webkit-app-region: drag;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 10px 8px 12px;
+  border-bottom: 1px solid var(--line);
+  cursor: move;
+}
+.guide header h1 { flex: 1; margin: 0; font: 600 15px var(--display); color: var(--gold-hi); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.guide header .sub { color: var(--muted); font-size: 11px; }
+.guide header button { -webkit-app-region: no-drag; }
+.x { background: transparent; border: 0; color: var(--muted); font-size: 16px; cursor: pointer; padding: 0 4px; }
+.x:hover { color: var(--text); }
+.tabs { display: flex; gap: 2px; padding: 6px 8px 0; }
+.tabs button {
+  flex: 1;
+  padding: 6px 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font: 600 12px var(--ui);
+  cursor: pointer;
+}
+.tabs button[aria-selected="true"] { color: var(--gold-hi); border-bottom-color: var(--gold); }
+.body { flex: 1; overflow-y: auto; padding: 8px 10px 12px; }
+.body::-webkit-scrollbar { width: 8px; }
+.body::-webkit-scrollbar-thumb { background: rgba(201, 164, 92, 0.3); border-radius: 4px; }
+.progress { color: var(--muted); font-size: 11.5px; margin: 2px 2px 8px; }
+.progress b { color: var(--text); }
+select {
+  width: 100%;
+  margin-bottom: 8px;
+  background: #221e18;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 6px;
+  font: 12px var(--ui);
+}
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 6px 4px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.row:hover { background: rgba(255, 255, 255, 0.04); }
+.row input { margin-top: 2px; accent-color: var(--gold); width: 15px; height: 15px; flex: none; cursor: pointer; }
+.row .t { font-weight: 600; }
+.row .d { color: var(--muted); font-size: 11.5px; }
+.row.done .t { color: var(--muted); text-decoration: line-through; }
+.row.done .d { display: none; }
+.kind { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.06em; padding: 0 4px; border-radius: 3px; border: 1px solid currentColor; margin-left: 4px; vertical-align: 1px; }
+.kind.keystone { color: #ff9b5a; } .kind.asc { color: #b48cff; } .kind.support { color: #7fe9ff; }
+.group { margin: 10px 2px 2px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.empty { color: var(--muted); padding: 14px 6px; line-height: 1.5; }
+.tip { color: var(--muted); font-size: 11.5px; margin: 10px 4px 0; line-height: 1.45; }
+.tip b { color: var(--text); }

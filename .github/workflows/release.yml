@@ -67,6 +67,8 @@ jobs:
         shell: bash
       - run: node scripts/update-prices.mjs || echo "Price refresh failed; using committed prices"
         shell: bash
+      - run: node scripts/update-tree.mjs || echo "Tree refresh failed; using committed tree"
+        shell: bash
       # On Windows the builder embeds the icon and version info in the .exe.
       - run: npx electron-builder --win --publish never
       - uses: actions/upload-artifact@v4

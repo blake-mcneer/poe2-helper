@@ -98,7 +98,7 @@ export function parsePobXml(xml) {
 // Finds the filter item class for a base name using the wiki data. Magic
 // items carry affixes around the base name, so fall back to the longest
 // base name contained in the text.
-function classForBase(base, basesByClass) {
+export function classForBase(base, basesByClass) {
   let best = null;
   for (const [cls, list] of Object.entries(basesByClass ?? {})) {
     for (const b of list) {

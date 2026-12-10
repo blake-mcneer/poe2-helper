@@ -122,7 +122,18 @@ function render() {
   renderBases();
   renderStatus();
   renderPhaseToggle();
+  renderOverlay();
   schedulePreview();
+}
+
+function renderOverlay() {
+  $("itemCheck").checked = state.overlay.itemCheck;
+  if (document.activeElement !== $("hotkey")) $("hotkey").value = state.overlay.hotkey.replace("CommandOrControl", "Ctrl");
+  const g = state.guide;
+  $("guideSummary").textContent = g
+    ? `${g.ascendancy ?? g.className} from ${g.from}: ${g.gear} gear slots, ${g.specs} tree stage${g.specs === 1 ? "" : "s"}, ${g.gems} gems. Tick things off in the guide as you go.`
+    : "No guide yet. Import a build from Maxroll, pobb.in, pob.codes or a Path of Building code and save it; the guide lists its gear, passive tree and gems.";
+  $("clearGuide").hidden = !g;
 }
 
 function currentPhaseId() {
@@ -267,10 +278,11 @@ $("importBtn").addEventListener("click", async () => {
     build = { ...res.build, characterLevel: keepLevel };
     previewPhase = null;
     $("importInput").value = "";
+    const guideNote = res.guideSummary ? ` Build guide: ${res.guideSummary}.` : "";
     const extras = res.build.highlightBaseTypes.length ? `, chase bases ${res.build.highlightBaseTypes.join(", ")}` : "";
     setImportMsg(
       `Loaded ${build.className} / ${build.ascendancy} from ${res.from}: ` +
-        `${build.weaponClasses.join(", ") || "no weapons found"}${extras}. Check it over, then press Save.`,
+        `${build.weaponClasses.join(", ") || "no weapons found"}${extras}.${guideNote} Check it over, then press Save.`,
       "ok",
     );
     render();
@@ -317,6 +329,21 @@ $("save").addEventListener("click", async () => {
 $("addBase").addEventListener("click", addBase);
 $("baseInput").addEventListener("keydown", (e) => {
   if (e.key === "Enter") addBase();
+});
+
+$("itemCheck").addEventListener("change", async (e) => {
+  state = await window.poe2.overlaySettings({ itemCheck: e.target.checked });
+});
+$("hotkey").addEventListener("change", async (e) => {
+  const key = e.target.value.trim().replace(/^Ctrl\b/i, "CommandOrControl");
+  if (key) state = await window.poe2.overlaySettings({ hotkey: key });
+  render();
+});
+$("tryCheck").addEventListener("click", () => window.poe2.tryItemCheck());
+$("showGuide").addEventListener("click", () => window.poe2.showGuide(true));
+$("clearGuide").addEventListener("click", async () => {
+  state = await window.poe2.clearGuide();
+  render();
 });
 
 $("findLog").addEventListener("click", async () => {

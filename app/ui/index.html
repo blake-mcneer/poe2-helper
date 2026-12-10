@@ -74,6 +74,30 @@
     <div class="ground" id="ground"></div>
   </section>
 
+  <section class="panel overlaypanel">
+    <h2><span class="n">5</span>Overlay</h2>
+    <div class="overlaygrid">
+      <div>
+        <h3>Item check</h3>
+        <label class="check"><input type="checkbox" id="itemCheck" /> Check items I copy in game (Ctrl+C)</label>
+        <p class="hint">Hover an item and press Ctrl+C; a note pops up by your cursor saying if it fits your build, is worth selling, or should be salvaged. On a controller, bind Ctrl+C to a button in Steam Input. Play in <b>Windowed Fullscreen</b> so overlays can show on top.</p>
+        <button class="ghost" id="tryCheck" type="button">Try it</button>
+      </div>
+      <div>
+        <h3>Build guide</h3>
+        <p class="hint" id="guideSummary"></p>
+        <div class="hotkeyrow">
+          <label for="hotkey">Show/hide hotkey</label>
+          <input id="hotkey" autocomplete="off" />
+        </div>
+        <div class="actions">
+          <button class="ghost" id="showGuide" type="button">Show build guide</button>
+          <button class="ghost" id="clearGuide" type="button">Remove guide</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <footer class="bar">
     <button class="primary" id="save">Save filter to game</button>
     <div class="result" id="result">Pick your class, then save.</div>

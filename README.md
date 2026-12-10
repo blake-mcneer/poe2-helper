@@ -38,6 +38,26 @@ text and a red beam, currency worth a tenth of a divine or more gets a gold
 label, and uniques on a base where one is worth half a divine or more get a
 red label. Prices appear once poe.ninja has data for the new league.
 
+### Overlay
+
+Play in **Windowed Fullscreen** so the overlay can show on top of the game.
+
+- **Item check:** hover an item in game and press **Ctrl+C** (on a controller,
+  bind Ctrl+C to a button in Steam Input). A note pops up by your cursor for a
+  few seconds: valuable, an upgrade for a slot in your build, your weapon type,
+  worth selling, a crafting base, salvage it, or not for your build.
+- **Build guide:** press **Ctrl+Shift+G** (change it in the app) to show or hide
+  a small window with your imported build's goals. It has four tabs:
+  - **Tree:** the build's keystones, notables and ascendancy nodes, for the stage
+    that matches your level when the build has leveling trees. Tick them off as
+    you take them; the app can't see your real tree.
+  - **Gear:** each slot's target item and its key modifiers. Copy items with
+    Ctrl+C to compare them.
+  - **Gems:** skill and support gems, grouped by skill.
+  - **Loot:** what to keep for crafting and what to salvage.
+
+The overlay never presses keys or clicks for you; it only reads what you copy.
+
 Leave the app open, even minimized, while you play. It reads the game's log to see when
 you level up, and it rewrites the filter when you reach a new stage:
 
@@ -109,6 +129,12 @@ loses its "new" tag and can be used in hide rules.
 by the same daily job (`npm run update-prices` by hand). poe.ninja asks desktop
 apps not to call it directly, so the app only reads this file from the repo.
 
+`data/tree.json` holds passive tree node names (notables, keystones, ascendancy
+nodes) from Path of Building's PoE2 tree data, refreshed by the same daily job.
+
+If the overlay misbehaves, create an empty `debug.txt` in the app's settings
+folder (`%APPDATA%\PoE2 Helper`); the app then logs what the overlay does there.
+
 Class data lives in `src/profiles.js`. Item class names there must match the
 game exactly; anything marked `confirmed: false` is never used in hide rules.
 
@@ -123,4 +149,5 @@ game exactly; anything marked `confirmed: false` is never used in hide rules.
 - [x] Build import from Path of Building codes and Maxroll / pob.codes / pobb.in links
 - [x] Friend codes to share a build setup
 - [x] Filter preview
-- [ ] Overlay that checks a hovered item (Ctrl+C) against your build
+- [x] Overlay that checks a copied item (Ctrl+C) against your build
+- [x] Build guide overlay: tree, gear, gems and loot goals

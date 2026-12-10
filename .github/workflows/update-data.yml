@@ -1,5 +1,5 @@
 # Refreshes data/game-data.json (community wiki) and data/prices.json
-# (poe.ninja) once a day, and whenever the scripts change. Commits only when
+# (poe.ninja) and data/tree.json (Path of Building) once a day, and whenever the scripts change. Commits only when
 # the data changed.
 name: Update game data
 
@@ -11,6 +11,7 @@ on:
     paths:
       - scripts/update-data.mjs
       - scripts/update-prices.mjs
+      - scripts/update-tree.mjs
       - src/gamedata.js
       - src/prices.js
   workflow_dispatch:
@@ -35,6 +36,9 @@ jobs:
         continue-on-error: true
       - name: Prices from poe.ninja
         run: node scripts/update-prices.mjs
+        continue-on-error: true
+      - name: Passive tree names from Path of Building
+        run: node scripts/update-tree.mjs
         continue-on-error: true
       - name: Commit if changed
         run: |
