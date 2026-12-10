@@ -25,7 +25,11 @@ async function get(path) {
 
 async function main() {
   const leagues = await get("/leagues");
-  const league = (Array.isArray(leagues) ? leagues : leagues.leagues ?? [])[0];
+  const list = Array.isArray(leagues) ? leagues : leagues.leagues ?? [];
+  console.log("Leagues:", list.map((l) => l.name ?? l.id).join(", "));
+  // Prefer the current challenge league over the permanent ones.
+  const permanent = /standard|hardcore|ssf|solo|ruthless/i;
+  const league = list.find((l) => !permanent.test(`${l.name ?? ""} ${l.id ?? ""}`)) ?? list[0];
   if (!league?.id) throw new Error(`Couldn't find the current league in: ${JSON.stringify(leagues).slice(0, 300)}`);
   console.log(`League: ${league.name ?? league.id}`);
   const q = (type) => `?league=${encodeURIComponent(league.id)}&type=${type}`;
@@ -51,7 +55,17 @@ async function main() {
 
   const data = summarizePrices({ league, exchange, uniques });
   const problem = validatePrices(data);
-  if (problem) throw new Error(`Refusing to save suspicious prices: ${problem}`);
+  if (problem) {
+    // Show what poe.ninja sent, to fix the parsing if its format changed.
+    const sample = exchange[0]?.body;
+    console.log("Exchange response keys:", sample && Object.keys(sample));
+    console.log("core keys:", sample?.core && Object.keys(sample.core), "primary:", sample?.core?.primary);
+    console.log("core.items[0]:", JSON.stringify(sample?.core?.items?.[0])?.slice(0, 400));
+    console.log("lines[0]:", JSON.stringify(sample?.lines?.[0])?.slice(0, 400));
+    console.log("lines count:", sample?.lines?.length, "items count:", sample?.core?.items?.length);
+    console.log("unique lines[0]:", JSON.stringify(uniques[0]?.body?.lines?.[0])?.slice(0, 400));
+    throw new Error(`Refusing to save suspicious prices: ${problem}`);
+  }
   console.log(
     `${data.currency.length} priced currency items, ${data.uniqueBases.length} unique bases; ` +
       `1 divine = ${data.divineValue} ${data.unit}`,
