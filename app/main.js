@@ -2,13 +2,17 @@
 // the game log for level-ups. Everything here uses files the game exposes on
 // purpose (the filter folder and Client.txt), nothing else.
 
-import { app, BrowserWindow, dialog, ipcMain, net, Notification, shell } from "electron";
+import { app, BrowserWindow, clipboard, dialog, ipcMain, net, Notification, shell } from "electron";
 import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildFilter, validateBuild } from "../src/filter.js";
 import { applyGameData, basesByFilterClass, validateGameData } from "../src/gamedata.js";
+import { decodePobCode, linkToDownload, parsePobXml, pobToBuild } from "../src/pob.js";
+import { decodeBuild, encodeBuild, isFriendCode } from "../src/presets.js";
+import { previewDrops, sampleDrops } from "../src/preview.js";
+import { validatePrices } from "../src/prices.js";
 import { candidateLogPaths, lastLevelUp, readTail, watchLog } from "../src/logwatch.js";
 import { CLASSES, DEFENCES, ITEM_CLASSES, PHASES, defaultBuild, phaseForLevel } from "../src/profiles.js";
 
@@ -21,14 +25,25 @@ const filterPath = () => join(filterDir(), `${FILTER_NAME}.filter`);
 let win = null;
 let settings = null;
 let stopWatching = null;
-let gameData = null;
 let itemClasses = ITEM_CLASSES;
 
-// Game data comes from three places, newest valid copy wins: the copy built
-// into this release, the last download, and a fresh download from GitHub (which
-// a daily job refreshes from the community wiki).
-const DATA_URL = "https://raw.githubusercontent.com/blake-mcneer/poe2-helper/main/data/game-data.json";
-const cachedDataPath = () => join(app.getPath("userData"), "game-data.json");
+// Downloaded data sets: item data from the wiki and prices from poe.ninja.
+// Each comes from three places, newest valid copy wins: the copy built into
+// this release, the last download, and a fresh download from the GitHub repo
+// (refreshed daily by GitHub Actions; the app never calls the wiki or
+// poe.ninja itself).
+const RAW = "https://raw.githubusercontent.com/blake-mcneer/poe2-helper/main/data";
+const datasets = {
+  gameData: {
+    file: "game-data.json",
+    validate: validateGameData,
+    value: null,
+    onChange: (d) => (itemClasses = applyGameData(ITEM_CLASSES, d)),
+  },
+  prices: { file: "prices.json", validate: validatePrices, value: null, onChange: () => {} },
+};
+const gameData = () => datasets.gameData.value;
+const prices = () => datasets.prices.value;
 
 async function readJson(path) {
   try {
@@ -38,32 +53,39 @@ async function readJson(path) {
   }
 }
 
-function useGameData(candidate) {
-  if (validateGameData(candidate)) return false;
-  if (gameData && candidate.generatedAt <= gameData.generatedAt) return false;
-  gameData = candidate;
-  itemClasses = applyGameData(ITEM_CLASSES, gameData);
+function useData(key, candidate) {
+  const ds = datasets[key];
+  if (ds.validate(candidate)) return false;
+  if (ds.value && candidate.generatedAt <= ds.value.generatedAt) return false;
+  ds.value = candidate;
+  ds.onChange(candidate);
   return true;
 }
 
-async function loadLocalGameData() {
-  useGameData(await readJson(join(here, "..", "data", "game-data.json")));
-  useGameData(await readJson(cachedDataPath()));
+async function loadLocalData() {
+  for (const [key, ds] of Object.entries(datasets)) {
+    useData(key, await readJson(join(here, "..", "data", ds.file)));
+    useData(key, await readJson(join(app.getPath("userData"), ds.file)));
+  }
 }
 
-async function refreshGameData() {
-  try {
-    const res = await net.fetch(DATA_URL, { signal: AbortSignal.timeout(8000) });
-    if (!res.ok) return; // offline, or the repo is private
-    const fresh = await res.json();
-    if (useGameData(fresh)) {
-      await mkdir(dirname(cachedDataPath()), { recursive: true });
-      await writeFile(cachedDataPath(), JSON.stringify(fresh));
-      send("state", publicState());
+async function refreshData() {
+  let changed = false;
+  for (const [key, ds] of Object.entries(datasets)) {
+    try {
+      const res = await net.fetch(`${RAW}/${ds.file}`, { signal: AbortSignal.timeout(8000) });
+      if (!res.ok) continue; // offline, not published yet, or the repo is private
+      const fresh = await res.json();
+      if (useData(key, fresh)) {
+        await mkdir(app.getPath("userData"), { recursive: true });
+        await writeFile(join(app.getPath("userData"), ds.file), JSON.stringify(fresh));
+        changed = true;
+      }
+    } catch (err) {
+      console.error(`${ds.file} download skipped:`, err.message);
     }
-  } catch (err) {
-    console.error("Game data download skipped:", err.message);
   }
+  if (changed) send("state", publicState());
 }
 
 async function loadSettings() {
@@ -81,7 +103,7 @@ async function saveSettings() {
 }
 
 async function writeFilter() {
-  const text = buildFilter(settings.build, { itemClasses });
+  const text = buildFilter(settings.build, { itemClasses, prices: prices() });
   await mkdir(filterDir(), { recursive: true });
   await writeFile(filterPath(), text);
   settings.lastWritten = new Date().toISOString();
@@ -100,8 +122,11 @@ function publicState() {
     filterExists: existsSync(filterPath()),
     lastWritten: settings.lastWritten ?? null,
     data: { CLASSES, ITEM_CLASSES: itemClasses, DEFENCES, PHASES },
-    gameData: gameData
-      ? { source: gameData.source, generatedAt: gameData.generatedAt, bases: basesByFilterClass(gameData) }
+    gameData: gameData()
+      ? { source: gameData().source, generatedAt: gameData().generatedAt, bases: basesByFilterClass(gameData()) }
+      : null,
+    prices: prices()
+      ? { league: prices().league, generatedAt: prices().generatedAt, tiers: prices().tiers }
       : null,
   };
 }
@@ -173,6 +198,61 @@ ipcMain.handle("save-build", async (_e, build) => {
   }
 });
 
+// Share: the build as a friend code, copied to the clipboard.
+ipcMain.handle("share-build", (_e, build) => {
+  const code = encodeBuild(build);
+  clipboard.writeText(code);
+  return code;
+});
+
+// Import from a friend code, a Path of Building code, or a build link from
+// Maxroll, pob.codes or pobb.in. Returns the build for the player to review;
+// nothing is saved until they press Save.
+ipcMain.handle("import-build", async (_e, text) => {
+  try {
+    const input = String(text ?? "").trim();
+    if (!input) throw new Error("Paste a build code or link first.");
+    if (isFriendCode(input)) return { ok: true, build: decodeBuild(input), from: "friend code" };
+
+    let code = input;
+    let from = "Path of Building code";
+    const link = linkToDownload(input);
+    if (link) {
+      const res = await net.fetch(link.url, {
+        headers: { "User-Agent": "poe2-helper (github.com/blake-mcneer/poe2-helper)" },
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!res.ok) throw new Error(`${link.site} answered with an error (${res.status}). Check the link.`);
+      code = await res.text();
+      from = link.site;
+    } else if (/^https?:\/\//i.test(input)) {
+      throw new Error("That site isn't supported. Use a link from Maxroll, pob.codes or pobb.in, or paste the Path of Building code.");
+    }
+    const pob = parsePobXml(decodePobCode(code));
+    const build = pobToBuild(pob, {
+      basesByClass: basesByFilterClass(gameData()),
+      strictness: settings.build.strictness,
+    });
+    return { ok: true, build, from, pobLevel: pob.level };
+  } catch (err) {
+    return { ok: false, error: err.message };
+  }
+});
+
+// Preview: how a spread of typical drops looks with this build's filter.
+ipcMain.handle("preview", (_e, { build, phase }) => {
+  try {
+    const level = { early: 10, campaign: 45, endgame: 80 }[phase] ?? build.characterLevel;
+    const areaLevel = { early: 10, campaign: 45, endgame: 75 }[phase] ?? level;
+    const b = { ...build, characterLevel: level };
+    const text = buildFilter(b, { itemClasses, prices: prices() });
+    const items = sampleDrops(b, { areaLevel, bases: basesByFilterClass(gameData()), prices: prices() });
+    return { ok: true, results: previewDrops(text, items) };
+  } catch (err) {
+    return { ok: false, error: err.message };
+  }
+});
+
 ipcMain.handle("pick-log", async () => {
   const result = await dialog.showOpenDialog(win, {
     title: "Find Path of Exile 2's Client.txt (in the game's logs folder)",
@@ -212,10 +292,10 @@ function createWindow() {
 
 app.whenReady().then(async () => {
   await loadSettings();
-  await loadLocalGameData();
+  await loadLocalData();
   await startWatching();
   createWindow();
-  refreshGameData();
+  refreshData();
 });
 
 app.on("window-all-closed", () => {

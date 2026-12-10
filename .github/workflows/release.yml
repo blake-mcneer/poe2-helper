@@ -63,6 +63,7 @@ jobs:
       - run: npm ci
       # Build in the newest wiki data; keep the committed copy if the wiki is down.
       - run: node scripts/update-data.mjs || echo "Wiki refresh failed; using committed data"
+      - run: node scripts/update-prices.mjs || echo "Price refresh failed; using committed prices"
       # On Windows the builder embeds the icon and version info in the .exe.
       - run: npx electron-builder --win --publish never
       - uses: actions/upload-artifact@v4

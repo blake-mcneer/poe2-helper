@@ -1,6 +1,6 @@
 {
   "name": "poe2-helper",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Desktop helper for Path of Exile 2: a loot filter that follows your class, build and level. Stays inside the game's terms of service.",
   "type": "module",
   "bin": {
@@ -11,7 +11,8 @@
     "test": "node --test",
     "build:filter": "node src/cli.js config/example-build.json out/poe2-helper.filter",
     "dist": "electron-builder --win",
-    "update-data": "node scripts/update-data.mjs"
+    "update-data": "node scripts/update-data.mjs",
+    "update-prices": "node scripts/update-prices.mjs"
   },
   "engines": {
     "node": ">=20"

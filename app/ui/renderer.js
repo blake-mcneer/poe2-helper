@@ -9,6 +9,7 @@ const STRICT_HINTS = {
 
 let state = null;
 let build = null;
+let previewPhase = null; // null = follow the character's level
 
 function chip(label, pressed, onClick, tag) {
   const b = document.createElement("button");
@@ -85,6 +86,8 @@ function render() {
     ),
   );
 
+  $("newHint").hidden = weaponTypes.every(([, v]) => v.confirmed);
+
   $("defences").replaceChildren(
     ...Object.entries(DEFENCES).map(([key, d]) =>
       chip(d.label, build.defences.includes(key), () => {
@@ -106,11 +109,91 @@ function render() {
   $("strictHint").textContent = STRICT_HINTS[build.strictness];
 
   $("salvage").checked = build.showSalvage !== false;
+  $("prices").checked = build.showPrices !== false;
+  const pr = state.prices;
+  $("priceStatus").textContent = pr
+    ? `Prices: ${pr.league ?? "current league"}, ${new Date(pr.generatedAt).toLocaleDateString()}. ` +
+      `${pr.tiers.topCurrency.length + pr.tiers.goodCurrency.length} currency items and ` +
+      `${pr.tiers.valuableUniqueBases.length} unique bases flagged.`
+    : "No prices yet. They arrive once poe.ninja has data for the league.";
   if (document.activeElement !== $("chase")) $("chase").value = (build.highlightBaseTypes ?? []).join("\n");
   if (document.activeElement !== $("levelInput")) $("levelInput").value = build.characterLevel;
 
   renderBases();
   renderStatus();
+  renderPhaseToggle();
+  schedulePreview();
+}
+
+function currentPhaseId() {
+  const lvl = build.characterLevel;
+  return lvl <= 29 ? "early" : lvl <= 64 ? "campaign" : "endgame";
+}
+
+function renderPhaseToggle() {
+  const active = previewPhase ?? currentPhaseId();
+  $("previewPhase").replaceChildren(
+    ...[["early", "Early"], ["campaign", "Late campaign"], ["endgame", "Maps"]].map(([id, label]) =>
+      chip(label, id === active, () => {
+        previewPhase = id;
+        render();
+      }),
+    ),
+  );
+  $("previewPhase").classList.add("segmented", "small");
+}
+
+let previewTimer = null;
+function schedulePreview() {
+  clearTimeout(previewTimer);
+  previewTimer = setTimeout(renderPreview, 120);
+}
+
+const BEAMS = { Red: "#ff3b30", Yellow: "#ffd60a", Cyan: "#40e0ff", Brown: "#c47a2c", White: "#ffffff", Green: "#3ddc84" };
+const RARITY_TEXT = { Normal: "#c8c8c8", Magic: "#8888ff", Rare: "#ffff77", Unique: "#af6025" };
+
+async function renderPreview() {
+  const res = await window.poe2.preview(build, previewPhase ?? currentPhaseId());
+  const ground = $("ground");
+  if (!res.ok) {
+    ground.textContent = res.error;
+    return;
+  }
+  ground.replaceChildren(
+    ...res.results.map(({ item, shown, comment, style }) => {
+      const drop = document.createElement("div");
+      drop.className = "drop" + (shown ? "" : " hidden");
+      const label = document.createElement("div");
+      label.className = "label";
+      label.textContent = item.label;
+      label.style.color = style.text ?? RARITY_TEXT[item.Rarity];
+      if (style.background) label.style.background = style.background;
+      if (style.border) label.style.borderColor = style.border;
+      // Game font sizes run about 18-45; scale them to fit the window.
+      label.style.fontSize = `${Math.round(style.fontSize * 0.42)}px`;
+      if (shown && style.beam) {
+        const beam = document.createElement("span");
+        beam.className = "beam";
+        beam.style.background = BEAMS[style.beam] ?? "#fff";
+        label.append(beam);
+      }
+      const why = document.createElement("div");
+      why.className = "why";
+      if (!shown) {
+        why.textContent = `Hidden: ${comment}`;
+      } else {
+        if (style.sound) {
+          const t = document.createElement("span");
+          t.className = "tag";
+          t.textContent = "sound";
+          why.append(t);
+        }
+        why.append(comment);
+      }
+      drop.append(label, why);
+      return drop;
+    }),
+  );
 }
 
 // Suggestions for chase bases, from the wiki data, for the chosen weapon types.
@@ -155,9 +238,57 @@ function setResult(text, kind) {
   r.className = "result" + (kind ? " " + kind : "");
 }
 
-$("salvage").addEventListener("change", (e) => (build.showSalvage = e.target.checked));
+$("salvage").addEventListener("change", (e) => {
+  build.showSalvage = e.target.checked;
+  schedulePreview();
+});
+$("prices").addEventListener("change", (e) => {
+  build.showPrices = e.target.checked;
+  schedulePreview();
+});
+
+function setImportMsg(text, kind) {
+  const m = $("importMsg");
+  m.hidden = !text;
+  m.textContent = text;
+  m.className = "importmsg" + (kind ? " " + kind : "");
+}
+
+$("importBtn").addEventListener("click", async () => {
+  $("importBtn").disabled = true;
+  setImportMsg("Reading build…");
+  try {
+    const res = await window.poe2.importBuild($("importInput").value);
+    if (!res.ok) {
+      setImportMsg(res.error, "err");
+      return;
+    }
+    const keepLevel = res.build.className === build.className ? build.characterLevel : 1;
+    build = { ...res.build, characterLevel: keepLevel };
+    previewPhase = null;
+    $("importInput").value = "";
+    const extras = res.build.highlightBaseTypes.length ? `, chase bases ${res.build.highlightBaseTypes.join(", ")}` : "";
+    setImportMsg(
+      `Loaded ${build.className} / ${build.ascendancy} from ${res.from}: ` +
+        `${build.weaponClasses.join(", ") || "no weapons found"}${extras}. Check it over, then press Save.`,
+      "ok",
+    );
+    render();
+  } finally {
+    $("importBtn").disabled = false;
+  }
+});
+$("importInput").addEventListener("keydown", (e) => {
+  if (e.key === "Enter") $("importBtn").click();
+});
+
+$("shareBtn").addEventListener("click", async () => {
+  const code = await window.poe2.shareBuild(build);
+  setImportMsg(`Copied your build code. Paste it to your friends; they paste it in the box above. (${code.length} characters)`, "ok");
+});
 $("chase").addEventListener("input", (e) => {
   build.highlightBaseTypes = e.target.value.split("\n").map((s) => s.trim()).filter(Boolean);
+  schedulePreview();
 });
 $("levelInput").addEventListener("change", (e) => {
   const v = Math.min(100, Math.max(1, Number(e.target.value) || 1));

@@ -140,5 +140,6 @@ export function defaultBuild(className) {
     characterLevel: 1,
     highlightBaseTypes: [],
     showSalvage: true,
+    showPrices: true,
   };
 }

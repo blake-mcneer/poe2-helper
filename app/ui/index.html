@@ -20,6 +20,14 @@
     </div>
   </header>
 
+  <section class="importbar">
+    <label for="importInput">Use someone's build</label>
+    <input id="importInput" placeholder="Paste a friend's code, a Path of Building code, or a Maxroll / pobb.in / pob.codes link" autocomplete="off" />
+    <button class="ghost" id="importBtn" type="button">Import</button>
+    <button class="ghost" id="shareBtn" type="button">Share my build</button>
+  </section>
+  <p class="importmsg" id="importMsg" hidden></p>
+
   <main>
     <section class="panel">
       <h2><span class="n">1</span>Class</h2>
@@ -32,7 +40,7 @@
       <h2><span class="n">2</span>Gear to highlight</h2>
       <h3>Weapon types</h3>
       <div class="chips" id="weapons"></div>
-      <p class="hint">Marked <em>new</em>: names arrive with 1.0. If the game says the filter has an error, untick these.</p>
+      <p class="hint" id="newHint">Marked <em>new</em>: names arrive with 1.0. If the game says the filter has an error, untick these.</p>
       <h3>Armour defences</h3>
       <div class="chips" id="defences"></div>
       <h3>Chase bases <small>(optional, one per line, exact name)</small></h3>
@@ -50,10 +58,21 @@
       <div class="segmented" id="strictness"></div>
       <p class="hint" id="strictHint"></p>
       <label class="check"><input type="checkbox" id="salvage" /> Highlight gear worth salvaging (quality or sockets)</label>
+      <label class="check"><input type="checkbox" id="prices" /> Make valuable drops stand out (prices from poe.ninja)</label>
+      <p class="hint" id="priceStatus"></p>
       <h3>Level <small>(updates by itself from the game log)</small></h3>
       <input type="number" id="levelInput" min="1" max="100" />
     </section>
   </main>
+
+  <section class="panel preview">
+    <div class="preview-head">
+      <h2><span class="n">4</span>Preview</h2>
+      <div class="segmented small" id="previewPhase"></div>
+    </div>
+    <p class="hint">How typical drops would look with these settings. Nothing is saved until you press Save.</p>
+    <div class="ground" id="ground"></div>
+  </section>
 
   <footer class="bar">
     <button class="primary" id="save">Save filter to game</button>

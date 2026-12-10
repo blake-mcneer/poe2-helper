@@ -28,9 +28,10 @@ const C = {
   purple: "170 90 230 255",
   green: "60 220 110 255",
   grey: "150 150 150 255",
+  red: "220 30 30 255",
 };
 
-const quote = (names) => names.map((n) => `"${n}"`).join(" ");
+const quote = (names) => names.map((n) => `"${String(n).replace(/"/g, "")}"`).join(" ");
 
 function block(kind, comment, lines) {
   return [`# ${comment}`, kind, ...lines.map((l) => `    ${l}`), ""].join("\n");
@@ -58,7 +59,8 @@ export function validateBuild(build) {
 
 // itemClasses: the item class table, possibly updated from game data so that
 // newly confirmed names can be used in hide rules.
-export function buildFilter(build, { now = new Date(), itemClasses = ITEM_CLASSES } = {}) {
+// prices: price data from poe.ninja (see prices.js) for "worth selling" tiers.
+export function buildFilter(build, { now = new Date(), itemClasses = ITEM_CLASSES, prices = null } = {}) {
   const errors = validateBuild(build);
   if (errors.length) throw new Error(errors.join("\n"));
 
@@ -78,6 +80,55 @@ export function buildFilter(build, { now = new Date(), itemClasses = ITEM_CLASSE
     "",
   ];
   const add = (...blocks) => out.push(...blocks);
+  const tiers = build.showPrices !== false ? prices?.tiers : null;
+  if (tiers) {
+    out.splice(4, 0, `# Prices: poe.ninja, ${prices.league ?? "current league"}, ${prices.generatedAt?.slice(0, 10)}`);
+  }
+
+  // --- Worth selling: price tiers from poe.ninja ----------------------------------
+  if (tiers?.valuableUniqueBases?.length) {
+    add(
+      block("Show", "Uniques on a base where one is worth 0.5+ divine", [
+        "Rarity Unique",
+        `BaseType == ${quote(tiers.valuableUniqueBases)}`,
+        `SetTextColor ${C.white}`,
+        `SetBackgroundColor ${C.red}`,
+        `SetBorderColor ${C.white}`,
+        "SetFontSize 45",
+        "PlayAlertSound 6 300",
+        "PlayEffect Red",
+        "MinimapIcon 0 Red Star",
+      ]),
+    );
+  }
+  if (tiers?.topCurrency?.length) {
+    add(
+      block("Show", "Top currency: worth 1+ divine", [
+        `BaseType == ${quote(tiers.topCurrency)}`,
+        `SetTextColor ${C.red}`,
+        `SetBackgroundColor ${C.white}`,
+        `SetBorderColor ${C.red}`,
+        "SetFontSize 45",
+        "PlayAlertSound 6 300",
+        "PlayEffect Red",
+        "MinimapIcon 0 Red Star",
+      ]),
+    );
+  }
+  if (tiers?.goodCurrency?.length) {
+    add(
+      block("Show", "Good currency: worth 0.1+ divine", [
+        `BaseType == ${quote(tiers.goodCurrency)}`,
+        `SetTextColor ${C.black}`,
+        `SetBackgroundColor ${C.gold}`,
+        `SetBorderColor ${C.black}`,
+        "SetFontSize 42",
+        "PlayAlertSound 2 300",
+        "PlayEffect Yellow",
+        "MinimapIcon 1 Yellow Circle",
+      ]),
+    );
+  }
 
   // --- Always shown: valuable to everyone -------------------------------------
   add(

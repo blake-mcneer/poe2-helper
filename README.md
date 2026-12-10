@@ -13,6 +13,31 @@ and keeps it up to date as you level.
 3. Choose how much to hide (Soft, Regular, Strict) and press **Save filter to game**.
 4. In game: **Options › Game › Item Filter**, choose `poe2-helper`.
 
+### Use someone else's build
+
+Paste into the **Use someone's build** box at the top and press **Import**:
+
+- a **friend code** (a friend presses **Share my build** and sends you what it copies),
+- a **Path of Building code**, or
+- a build link from **Maxroll**, **pob.codes** or **pobb.in** (most build guides have one).
+
+The app reads the class, ascendancy, weapons, armour defences and weapon bases
+from it. Check it over, then press **Save filter to game**.
+
+### Preview
+
+The **Preview** panel shows how typical drops would look with your settings:
+label colours, light beams, sounds, and which items get hidden and why.
+Switch between Early, Late campaign and Maps to see how it changes as you level.
+
+### Worth selling
+
+With **Make valuable drops stand out** ticked, the filter uses daily prices
+from poe.ninja: currency worth a divine or more gets a white label with red
+text and a red beam, currency worth a tenth of a divine or more gets a gold
+label, and uniques on a base where one is worth half a divine or more get a
+red label. Prices appear once poe.ninja has data for the new league.
+
 Leave the app open, even minimized, while you play. It reads the game's log to see when
 you level up, and it rewrites the filter when you reach a new stage:
 
@@ -80,6 +105,10 @@ Run it by hand with `npm run update-data`.
 When the wiki lists an item class, the app treats that name as confirmed: it
 loses its "new" tag and can be used in hide rules.
 
+`data/prices.json` holds price tiers from poe.ninja's PoE2 economy API, refreshed
+by the same daily job (`npm run update-prices` by hand). poe.ninja asks desktop
+apps not to call it directly, so the app only reads this file from the repo.
+
 Class data lives in `src/profiles.js`. Item class names there must match the
 game exactly; anything marked `confirmed: false` is never used in hide rules.
 
@@ -90,5 +119,8 @@ game exactly; anything marked `confirmed: false` is never used in hide rules.
 - [x] Salvage, crafting base and sellable jewellery highlights
 - [ ] Confirm the 1.0 item class names in game
 - [ ] Ascendancy-specific tweaks once their passives are known
-- [ ] Price-aware "worth selling" tier
+- [x] Price-aware "worth selling" tier (poe.ninja)
+- [x] Build import from Path of Building codes and Maxroll / pob.codes / pobb.in links
+- [x] Friend codes to share a build setup
+- [x] Filter preview
 - [ ] Overlay that checks a hovered item (Ctrl+C) against your build
