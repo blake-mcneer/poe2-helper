@@ -1,0 +1,8 @@
+{
+  "name": "Example Ranger (bow)",
+  "strictness": "regular",
+  "weaponClasses": ["Bows", "Quivers"],
+  "armourClasses": ["Body Armours", "Helmets", "Gloves", "Boots"],
+  "highlightBaseTypes": [],
+  "hideNormalAndMagicAfterAreaLevel": 65
+}
