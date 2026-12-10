@@ -13,6 +13,7 @@ import { classForBase, decodePobCode, linkToDownload, parsePobXml, pobToBuild } 
 import { parseGuide, specForLevel } from "../src/guide.js";
 import { checkItem, looksLikeItem, parseItemText } from "../src/itemcheck.js";
 import { validateTree } from "../src/tree.js";
+import { createClipboardWatcher } from "../src/clipwatch.js";
 import { decodeBuild, encodeBuild, isFriendCode } from "../src/presets.js";
 import { previewDrops, sampleDrops } from "../src/preview.js";
 import { validatePrices } from "../src/prices.js";
@@ -33,8 +34,7 @@ let pendingGuide = null;
 let popup = null;
 let guideWin = null;
 let popupTimer = null;
-let clipboardTimer = null;
-let lastClipboard = "";
+let clipWatcher = null;
 
 // Downloaded data sets: item data from the wiki and prices from poe.ninja.
 // Each comes from three places, newest valid copy wins: the copy built into
@@ -324,9 +324,20 @@ ipcMain.handle("open-filter-folder", async () => {
 // Optional trace file for troubleshooting: create "debug.txt" in the app's
 // settings folder and the app appends what the overlay does to it.
 function trace(...parts) {
-  const file = join(app.getPath("userData"), "debug.txt");
-  if (existsSync(file)) appendFileSync(file, `${new Date().toISOString()} ${parts.join(" ")}\n`);
+  try {
+    const file = join(app.getPath("userData"), "debug.txt");
+    if (existsSync(file)) appendFileSync(file, `${new Date().toISOString()} ${parts.join(" ")}\n`);
+  } catch {
+    // tracing is best-effort
+  }
 }
+
+// A bug in a background task (timer, file watcher) should never flood the
+// player with error dialogs mid-game. Log it instead; it shows in debug.txt.
+process.on("uncaughtException", (err) => {
+  console.error("Unexpected error:", err);
+  trace("unexpected error", err?.stack ?? String(err));
+});
 
 function overlaySettings() {
   settings.overlay ??= {};
@@ -391,23 +402,14 @@ function checkText(text) {
 
 // Electron has no clipboard-change event, so poll it while the check is on.
 function startClipboardWatch() {
-  clearInterval(clipboardTimer);
+  clipWatcher?.stop();
+  clipWatcher = null;
   trace("clipboard watch", overlaySettings().itemCheck ? "on" : "off");
   if (!overlaySettings().itemCheck) return;
-  lastClipboard = clipboard.readText();
-  clipboardTimer = setInterval(() => {
-    const text = clipboard.readText();
-    if (text === lastClipboard) return;
-    lastClipboard = text;
-    trace("clipboard changed", JSON.stringify(text.slice(0, 30)), looksLikeItem(text));
-    if (looksLikeItem(text)) {
-      try {
-        showItemResult(checkText(text));
-      } catch (err) {
-        console.error("Item check:", err.message);
-      }
-    }
-  }, 350);
+  clipWatcher = createClipboardWatcher(() => clipboard.readText(), (text) => showItemResult(checkText(text)), {
+    onChange: (text, isItem) => trace("clipboard changed", JSON.stringify(text.slice(0, 30)), isItem),
+    onError: (err) => trace("clipboard error", err?.message ?? String(err)),
+  });
 }
 
 function guidePayload() {
@@ -543,6 +545,6 @@ app.whenReady().then(async () => {
 app.on("window-all-closed", () => app.quit());
 app.on("before-quit", () => {
   stopWatching?.();
-  clearInterval(clipboardTimer);
+  clipWatcher?.stop();
   globalShortcut.unregisterAll();
 });
