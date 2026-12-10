@@ -1,0 +1,10681 @@
+{
+ "generatedAt": "2026-12-10T20:07:28.107Z",
+ "source": "poe2wiki.net (Cargo: items)",
+ "itemClasses": [
+  "Amulet",
+  "Augment",
+  "Belt",
+  "Body Armour",
+  "Boots",
+  "Bow",
+  "Breachstone",
+  "Buckler",
+  "Charm",
+  "Cosmetic Item",
+  "Crossbow",
+  "Currency Item",
+  "Dagger",
+  "Divination Card",
+  "Expedition Logbook",
+  "Flail",
+  "Focus",
+  "Gloves",
+  "Helmet",
+  "Hideout Decoration",
+  "Incubator",
+  "Inscribed Ultimatum",
+  "Instance Local Item",
+  "Jewel",
+  "Life Flask",
+  "Mana Flask",
+  "Map Fragment",
+  "Meta Skill Gem",
+  "Miscellaneous Map Item",
+  "Omen",
+  "One Hand Axe",
+  "One Hand Mace",
+  "One Hand Sword",
+  "Pinnacle Key",
+  "Quarterstaff",
+  "Quest Item",
+  "Quiver",
+  "Relic",
+  "Ring",
+  "Sceptre",
+  "Shield",
+  "Skill Gem",
+  "Spear",
+  "Staff",
+  "Support Gem",
+  "Tablet",
+  "Talisman",
+  "Trap",
+  "Trial Coin",
+  "Two Hand Axe",
+  "Two Hand Mace",
+  "Two Hand Sword",
+  "Uncut Skill Gem",
+  "Uncut Spirit Gem",
+  "Uncut Support Gem",
+  "Vault Key",
+  "Wand",
+  "Waystone",
+  "Wombgift"
+ ],
+ "bases": {
+  "Amulet": [
+   {
+    "name": "Azure Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crimson Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Distorted Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dusk Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gloam Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Penumbra Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tenebrous Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Twisted Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Amber Amulet",
+    "dropLevel": 8
+   },
+   {
+    "name": "Jade Amulet",
+    "dropLevel": 8
+   },
+   {
+    "name": "Lapis Amulet",
+    "dropLevel": 8
+   },
+   {
+    "name": "Pearlescent Amulet",
+    "dropLevel": 8
+   },
+   {
+    "name": "Lunar Amulet",
+    "dropLevel": 14
+   },
+   {
+    "name": "Bloodstone Amulet",
+    "dropLevel": 18
+   },
+   {
+    "name": "Stellar Amulet",
+    "dropLevel": 22
+   },
+   {
+    "name": "Solar Amulet",
+    "dropLevel": 30
+   },
+   {
+    "name": "Gold Amulet",
+    "dropLevel": 35
+   },
+   {
+    "name": "Corona Amulet",
+    "dropLevel": 40
+   },
+   {
+    "name": "Lament Amulet",
+    "dropLevel": 42
+   },
+   {
+    "name": "Portent Amulet",
+    "dropLevel": 42
+   },
+   {
+    "name": "Absent Amulet",
+    "dropLevel": 50
+   }
+  ],
+  "Augment": [
+   {
+    "name": "Lesser Adept Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Charging Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Desert Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Glacial Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Iron Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Resolve Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Robust Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Storm Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Ward Rune",
+    "dropLevel": 5
+   },
+   {
+    "name": "Lesser Body Rune",
+    "dropLevel": 11
+   },
+   {
+    "name": "Lesser Mind Rune",
+    "dropLevel": 11
+   },
+   {
+    "name": "Ancient Rune of Animosity",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Control",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Decay",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Detonation",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Discovery",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Dueling",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Prowess",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Retaliation",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Shattering",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Splinters",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of the Horde",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of the Titan",
+    "dropLevel": 12
+   },
+   {
+    "name": "Ancient Rune of Witchcraft",
+    "dropLevel": 12
+   },
+   {
+    "name": "Rune of Accumulation",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Confrontation",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Consistency",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Culmination",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Foundations",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Liberation",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Reach",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Renown",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of the Blossom",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of the Hunt",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of the Prism",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Vital Flame",
+    "dropLevel": 15
+   },
+   {
+    "name": "Rune of Vitality",
+    "dropLevel": 15
+   },
+   {
+    "name": "Warding Rune of Courage",
+    "dropLevel": 15
+   },
+   {
+    "name": "Warding Rune of Desperation",
+    "dropLevel": 15
+   },
+   {
+    "name": "Warding Rune of Disintegration",
+    "dropLevel": 15
+   },
+   {
+    "name": "Warding Rune of Nourishment",
+    "dropLevel": 15
+   },
+   {
+    "name": "Warding Rune of Protection",
+    "dropLevel": 15
+   },
+   {
+    "name": "Warding Rune of Reinforcement",
+    "dropLevel": 15
+   },
+   {
+    "name": "Lesser Stone Rune",
+    "dropLevel": 16
+   },
+   {
+    "name": "Lesser Inspiration Rune",
+    "dropLevel": 21
+   },
+   {
+    "name": "Lesser Rebirth Rune",
+    "dropLevel": 21
+   },
+   {
+    "name": "Warding Rune of Annihilation",
+    "dropLevel": 30
+   },
+   {
+    "name": "Warding Rune of Glancing",
+    "dropLevel": 30
+   },
+   {
+    "name": "Warding Rune of Heart",
+    "dropLevel": 30
+   },
+   {
+    "name": "Warding Rune of Salvaging",
+    "dropLevel": 30
+   },
+   {
+    "name": "Warding Rune of Stability",
+    "dropLevel": 30
+   },
+   {
+    "name": "Warding Rune of Symbiosis",
+    "dropLevel": 30
+   },
+   {
+    "name": "Adept Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Charging Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Desert Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Glacial Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Iron Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Resolve Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Robust Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Storm Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Ward Rune",
+    "dropLevel": 31
+   },
+   {
+    "name": "Bear Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Boar Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Cat Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Owl Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Ox Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Primate Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Snake Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Atmohua",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Azcapa",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Cholotl",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Citaqualotl",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Jiquani",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Opiloti",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Puhuarte",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Quipolatl",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Tacati",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Ticaba",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Topotante",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Tzamoto",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Xopec",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Zalatl",
+    "dropLevel": 35
+   },
+   {
+    "name": "Soul Core of Zantipi",
+    "dropLevel": 35
+   },
+   {
+    "name": "Stag Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Wolf Idol",
+    "dropLevel": 35
+   },
+   {
+    "name": "Body Rune",
+    "dropLevel": 37
+   },
+   {
+    "name": "Masterwork Rune",
+    "dropLevel": 37
+   },
+   {
+    "name": "Mind Rune",
+    "dropLevel": 37
+   },
+   {
+    "name": "Stone Rune",
+    "dropLevel": 41
+   },
+   {
+    "name": "Inspiration Rune",
+    "dropLevel": 45
+   },
+   {
+    "name": "Rebirth Rune",
+    "dropLevel": 45
+   },
+   {
+    "name": "Warding Rune of Armature",
+    "dropLevel": 45
+   },
+   {
+    "name": "Warding Rune of Bodyguards",
+    "dropLevel": 45
+   },
+   {
+    "name": "Warding Rune of Equinox",
+    "dropLevel": 45
+   },
+   {
+    "name": "Warding Rune of Hollowing",
+    "dropLevel": 45
+   },
+   {
+    "name": "Warding Rune of Obsession",
+    "dropLevel": 45
+   },
+   {
+    "name": "Greater Adept Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Charging Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Desert Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Glacial Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Iron Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Resolve Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Robust Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Storm Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Ward Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greater Body Rune",
+    "dropLevel": 57
+   },
+   {
+    "name": "Greater Mind Rune",
+    "dropLevel": 57
+   },
+   {
+    "name": "Greater Stone Rune",
+    "dropLevel": 59
+   },
+   {
+    "name": "Greater Inspiration Rune",
+    "dropLevel": 62
+   },
+   {
+    "name": "Greater Rebirth Rune",
+    "dropLevel": 62
+   },
+   {
+    "name": "Aldur&#039;s Legacy",
+    "dropLevel": 65
+   },
+   {
+    "name": "Amanamu&#039;s Gaze",
+    "dropLevel": 65
+   },
+   {
+    "name": "Astrid&#039;s Creativity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Atmohua&#039;s Soul Core of Retreat",
+    "dropLevel": 65
+   },
+   {
+    "name": "Atziri&#039;s Soul Core of Alacrity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Atziri&#039;s Soul Core of Devotion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Atziri&#039;s Soul Core of Inoculation",
+    "dropLevel": 65
+   },
+   {
+    "name": "Atziri&#039;s Soul Core of Vitality",
+    "dropLevel": 65
+   },
+   {
+    "name": "Betrayal of Aldur",
+    "dropLevel": 65
+   },
+   {
+    "name": "Breath of Aldur",
+    "dropLevel": 65
+   },
+   {
+    "name": "Cadigan&#039;s Epiphany",
+    "dropLevel": 65
+   },
+   {
+    "name": "Carved Cunning",
+    "dropLevel": 65
+   },
+   {
+    "name": "Carved Majesty",
+    "dropLevel": 65
+   },
+   {
+    "name": "Carved Mischief",
+    "dropLevel": 65
+   },
+   {
+    "name": "Carved Tenacity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Cholotl&#039;s Soul Core of War",
+    "dropLevel": 65
+   },
+   {
+    "name": "Citaqualotl&#039;s Soul Core of Foulness",
+    "dropLevel": 65
+   },
+   {
+    "name": "Citaqualotl&#039;s Thesis",
+    "dropLevel": 65
+   },
+   {
+    "name": "Countess Seske&#039;s Rune of Archery",
+    "dropLevel": 65
+   },
+   {
+    "name": "Courtesan Mannan&#039;s Rune of Cruelty",
+    "dropLevel": 65
+   },
+   {
+    "name": "Craiceann&#039;s Rune of Recovery",
+    "dropLevel": 65
+   },
+   {
+    "name": "Craiceann&#039;s Rune of Warding",
+    "dropLevel": 65
+   },
+   {
+    "name": "Emergent Instinct",
+    "dropLevel": 65
+   },
+   {
+    "name": "Emergent Possibility",
+    "dropLevel": 65
+   },
+   {
+    "name": "Emergent Protection",
+    "dropLevel": 65
+   },
+   {
+    "name": "Emergent Vigour",
+    "dropLevel": 65
+   },
+   {
+    "name": "Estazunti&#039;s Soul Core of Convalescence",
+    "dropLevel": 65
+   },
+   {
+    "name": "Farrul&#039;s Rune of Grace",
+    "dropLevel": 65
+   },
+   {
+    "name": "Farrul&#039;s Rune of the Chase",
+    "dropLevel": 65
+   },
+   {
+    "name": "Farrul&#039;s Rune of the Hunt",
+    "dropLevel": 65
+   },
+   {
+    "name": "Fenumus&#039; Rune of Agony",
+    "dropLevel": 65
+   },
+   {
+    "name": "Fenumus&#039; Rune of Draining",
+    "dropLevel": 65
+   },
+   {
+    "name": "Fenumus&#039; Rune of Spinning",
+    "dropLevel": 65
+   },
+   {
+    "name": "Fox Idol",
+    "dropLevel": 65
+   },
+   {
+    "name": "Greater Rune of Alacrity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Greater Rune of Leadership",
+    "dropLevel": 65
+   },
+   {
+    "name": "Greater Rune of Nobility",
+    "dropLevel": 65
+   },
+   {
+    "name": "Greater Rune of Tithing",
+    "dropLevel": 65
+   },
+   {
+    "name": "Guatelitzi&#039;s Soul Core of Endurance",
+    "dropLevel": 65
+   },
+   {
+    "name": "Guatelitzi&#039;s Thesis",
+    "dropLevel": 65
+   },
+   {
+    "name": "Hawk Idol",
+    "dropLevel": 65
+   },
+   {
+    "name": "Hayoxi&#039;s Soul Core of Heatproofing",
+    "dropLevel": 65
+   },
+   {
+    "name": "Hedgewitch Assandra&#039;s Rune of Wisdom",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Alira",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Eeshta",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Egrin",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Eramir",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Greust",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Grold",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Kraityn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Maxarius",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Oak",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Ralakesh",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Silk",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Sirrius",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of the Martyr",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of the Pharisee",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of the Sycophant",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Thruldana",
+    "dropLevel": 65
+   },
+   {
+    "name": "Idol of Yeena",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ire of Aldur",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Abundance",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Automation",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Malediction",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Munitions",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Quaking",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Radiance",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Rallying",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Rippling",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Severing",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Snares",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Squalls",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Targeting",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Soul Core of Thundering",
+    "dropLevel": 65
+   },
+   {
+    "name": "Jiquani&#039;s Thesis",
+    "dropLevel": 65
+   },
+   {
+    "name": "Katla&#039;s Gloom",
+    "dropLevel": 65
+   },
+   {
+    "name": "Kolr&#039;s Hunt",
+    "dropLevel": 65
+   },
+   {
+    "name": "Kurgal&#039;s Gaze",
+    "dropLevel": 65
+   },
+   {
+    "name": "Lady Hestra&#039;s Rune of Winter",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Adonia&#039;s Ego",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Alkem Eira",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Amor Mandragora",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Ashrend",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Blackbraid",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Brain Rattler",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Bramblejack",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Briarpatch",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Briskwrap",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Bristleboar",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Brynhand&#039;s Mark",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Bushwhack",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Candlemaker",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Chernobog&#039;s Pillar",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Crown of Thorns",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Cursecarver",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Deathblow",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Deidbell",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Dionadair",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Duality",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Dunkelhalt",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Dusk Vigil",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Edyrns Tusks",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Elevore",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Erian&#039;s Cobble",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Eyes of the Runefather",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Ezomyte Peak",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Facebreaker",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Foxshade",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Greymake",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Hoghunt",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Horns of Bynden",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Hrimnor&#039;s Hymn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Ironbound",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Keeper of the Arc",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Legionstride",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Lifesprig",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Mjölner",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Northpaw",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Oaksworn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Obern&#039;s Bastion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Olrovasara",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Quill Rain",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Rondel de Ezo",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Runeseeker&#039;s Call",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Serle&#039;s Grit",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Spiteful Floret",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Starkonja&#039;s Head",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Svalinn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Blood Thorn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Knight-errant",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Sentry",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Smiling Knight",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Unleashed",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Vile Knight",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Trampletoe",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Trenchtimbre",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Twisted Empyrean",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Tyranny&#039;s Grip",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Wanderlust",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Wings of Caelyn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Wulfsbane",
+    "dropLevel": 65
+   },
+   {
+    "name": "Medved&#039;s Tending",
+    "dropLevel": 65
+   },
+   {
+    "name": "Opiloti&#039;s Soul Core of Assault",
+    "dropLevel": 65
+   },
+   {
+    "name": "Panther Idol",
+    "dropLevel": 65
+   },
+   {
+    "name": "Passion of Aldur",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Adept Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Body Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Charging Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Desert Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Glacial Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Inspiration Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Iron Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Mind Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Rebirth Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Resolve Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Robust Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Stone Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Storm Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Ward Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Quipolatl&#039;s Soul Core of Flow",
+    "dropLevel": 65
+   },
+   {
+    "name": "Quipolatl&#039;s Thesis",
+    "dropLevel": 65
+   },
+   {
+    "name": "Rabbit Idol",
+    "dropLevel": 65
+   },
+   {
+    "name": "Raven-Touched Shard",
+    "dropLevel": 65
+   },
+   {
+    "name": "Saqawal&#039;s Rune of Erosion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Saqawal&#039;s Rune of Memory",
+    "dropLevel": 65
+   },
+   {
+    "name": "Saqawal&#039;s Rune of the Sky",
+    "dropLevel": 65
+   },
+   {
+    "name": "Serle&#039;s Triumph",
+    "dropLevel": 65
+   },
+   {
+    "name": "Stoat Idol",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tacati&#039;s Soul Core of Affliction",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tecrod&#039;s Gaze",
+    "dropLevel": 65
+   },
+   {
+    "name": "Thane Girt&#039;s Rune of Wildness",
+    "dropLevel": 65
+   },
+   {
+    "name": "Thane Grannell&#039;s Rune of Mastery",
+    "dropLevel": 65
+   },
+   {
+    "name": "Thane Leld&#039;s Rune of Spring",
+    "dropLevel": 65
+   },
+   {
+    "name": "Thane Myrk&#039;s Rune of Summer",
+    "dropLevel": 65
+   },
+   {
+    "name": "The Greatwolf&#039;s Rune of Claws",
+    "dropLevel": 65
+   },
+   {
+    "name": "The Greatwolf&#039;s Rune of Willpower",
+    "dropLevel": 65
+   },
+   {
+    "name": "Thrud&#039;s Might",
+    "dropLevel": 65
+   },
+   {
+    "name": "Topotante&#039;s Soul Core of Dampening",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tzamoto&#039;s Soul Core of Ferocity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uhtred&#039;s Sidereus",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ulaman&#039;s Gaze",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uromoti&#039;s Soul Core of Attenuation",
+    "dropLevel": 65
+   },
+   {
+    "name": "Vorana&#039;s Carnage",
+    "dropLevel": 65
+   },
+   {
+    "name": "Xipocado&#039;s Soul Core of Dominion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Xopec&#039;s Soul Core of Power",
+    "dropLevel": 65
+   },
+   {
+    "name": "Zalatl&#039;s Soul Core of Insulation",
+    "dropLevel": 65
+   }
+  ],
+  "Belt": [
+   {
+    "name": "Linen Belt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rawhide Belt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wide Belt",
+    "dropLevel": 14
+   },
+   {
+    "name": "Long Belt",
+    "dropLevel": 20
+   },
+   {
+    "name": "Plate Belt",
+    "dropLevel": 25
+   },
+   {
+    "name": "Ornate Belt",
+    "dropLevel": 31
+   },
+   {
+    "name": "Forking Belt",
+    "dropLevel": 32
+   },
+   {
+    "name": "Invoking Belt",
+    "dropLevel": 32
+   },
+   {
+    "name": "Sinew Belt",
+    "dropLevel": 32
+   },
+   {
+    "name": "Mail Belt",
+    "dropLevel": 40
+   },
+   {
+    "name": "Double Belt",
+    "dropLevel": 44
+   },
+   {
+    "name": "Heavy Belt",
+    "dropLevel": 50
+   },
+   {
+    "name": "Stalking Belt",
+    "dropLevel": 50
+   },
+   {
+    "name": "Utility Belt",
+    "dropLevel": 55
+   },
+   {
+    "name": "Fine Belt",
+    "dropLevel": 62
+   }
+  ],
+  "Body Armour": [
+   {
+    "name": "Chain Mail",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hermit Garb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Leather Vest",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pilgrim Vestments",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rusted Cuirass",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tattered Robe",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fur Plate",
+    "dropLevel": 4
+   },
+   {
+    "name": "Quilted Vest",
+    "dropLevel": 4
+   },
+   {
+    "name": "Feathered Robe",
+    "dropLevel": 5
+   },
+   {
+    "name": "Pelt Mantle",
+    "dropLevel": 10
+   },
+   {
+    "name": "Hexer&#039;s Robe",
+    "dropLevel": 11
+   },
+   {
+    "name": "Iron Cuirass",
+    "dropLevel": 11
+   },
+   {
+    "name": "Pathfinder Coat",
+    "dropLevel": 11
+   },
+   {
+    "name": "Rogue Armour",
+    "dropLevel": 11
+   },
+   {
+    "name": "Waxed Jacket",
+    "dropLevel": 11
+   },
+   {
+    "name": "Bone Raiment",
+    "dropLevel": 16
+   },
+   {
+    "name": "Mail Vestments",
+    "dropLevel": 16
+   },
+   {
+    "name": "Marabout Garb",
+    "dropLevel": 16
+   },
+   {
+    "name": "Raider Plate",
+    "dropLevel": 16
+   },
+   {
+    "name": "Shrouded Vest",
+    "dropLevel": 16
+   },
+   {
+    "name": "Vagabond Armour",
+    "dropLevel": 16
+   },
+   {
+    "name": "Maraketh Cuirass",
+    "dropLevel": 20
+   },
+   {
+    "name": "Rhoahide Coat",
+    "dropLevel": 22
+   },
+   {
+    "name": "Silk Robe",
+    "dropLevel": 22
+   },
+   {
+    "name": "Cloaked Mail",
+    "dropLevel": 26
+   },
+   {
+    "name": "Studded Vest",
+    "dropLevel": 26
+   },
+   {
+    "name": "Steel Plate",
+    "dropLevel": 27
+   },
+   {
+    "name": "Keth Raiment",
+    "dropLevel": 28
+   },
+   {
+    "name": "Shaman Mantle",
+    "dropLevel": 28
+   },
+   {
+    "name": "Wayfarer Jacket",
+    "dropLevel": 28
+   },
+   {
+    "name": "Anchorite Garb",
+    "dropLevel": 33
+   },
+   {
+    "name": "Explorer Armour",
+    "dropLevel": 33
+   },
+   {
+    "name": "Full Plate",
+    "dropLevel": 33
+   },
+   {
+    "name": "Ironclad Vestments",
+    "dropLevel": 33
+   },
+   {
+    "name": "Scout&#039;s Vest",
+    "dropLevel": 33
+   },
+   {
+    "name": "Votive Raiment",
+    "dropLevel": 33
+   },
+   {
+    "name": "Sacrificial Mantle",
+    "dropLevel": 36
+   },
+   {
+    "name": "Serpentscale Coat",
+    "dropLevel": 36
+   },
+   {
+    "name": "Scale Mail",
+    "dropLevel": 37
+   },
+   {
+    "name": "Vaal Cuirass",
+    "dropLevel": 37
+   },
+   {
+    "name": "Scalper&#039;s Jacket",
+    "dropLevel": 39
+   },
+   {
+    "name": "Altar Robe",
+    "dropLevel": 40
+   },
+   {
+    "name": "Ascetic Garb",
+    "dropLevel": 45
+   },
+   {
+    "name": "Cleric Vestments",
+    "dropLevel": 45
+   },
+   {
+    "name": "Corsair Vest",
+    "dropLevel": 45
+   },
+   {
+    "name": "Elementalist Robe",
+    "dropLevel": 45
+   },
+   {
+    "name": "Juggernaut Plate",
+    "dropLevel": 45
+   },
+   {
+    "name": "Knight Armour",
+    "dropLevel": 45
+   },
+   {
+    "name": "Scoundrel Jacket",
+    "dropLevel": 45
+   },
+   {
+    "name": "Mystic Raiment",
+    "dropLevel": 49
+   },
+   {
+    "name": "Ancestral Mail",
+    "dropLevel": 50
+   },
+   {
+    "name": "Chieftain Cuirass",
+    "dropLevel": 50
+   },
+   {
+    "name": "Smuggler Coat",
+    "dropLevel": 51
+   },
+   {
+    "name": "Tideseer Mantle",
+    "dropLevel": 51
+   },
+   {
+    "name": "Elegant Plate",
+    "dropLevel": 54
+   },
+   {
+    "name": "Itinerant Jacket",
+    "dropLevel": 54
+   },
+   {
+    "name": "Layered Vest",
+    "dropLevel": 54
+   },
+   {
+    "name": "Mantled Mail",
+    "dropLevel": 54
+   },
+   {
+    "name": "Occultist Mantle",
+    "dropLevel": 54
+   },
+   {
+    "name": "River Raiment",
+    "dropLevel": 54
+   },
+   {
+    "name": "Gladiator Armour",
+    "dropLevel": 58
+   },
+   {
+    "name": "Adherent&#039;s Raiment",
+    "dropLevel": 59
+   },
+   {
+    "name": "Hatungo Garb",
+    "dropLevel": 59
+   },
+   {
+    "name": "Heavy Plate",
+    "dropLevel": 59
+   },
+   {
+    "name": "Plated Vestments",
+    "dropLevel": 59
+   },
+   {
+    "name": "Runner Vest",
+    "dropLevel": 59
+   },
+   {
+    "name": "Trailblazer Armour",
+    "dropLevel": 59
+   },
+   {
+    "name": "Ceremonial Robe",
+    "dropLevel": 62
+   },
+   {
+    "name": "Golden Mail",
+    "dropLevel": 62
+   },
+   {
+    "name": "Hawker&#039;s Jacket",
+    "dropLevel": 62
+   },
+   {
+    "name": "Heartcarver Mantle",
+    "dropLevel": 62
+   },
+   {
+    "name": "Lizardscale Coat",
+    "dropLevel": 62
+   },
+   {
+    "name": "Stone Cuirass",
+    "dropLevel": 62
+   },
+   {
+    "name": "Dastard Armour",
+    "dropLevel": 65
+   },
+   {
+    "name": "Grasping Mail",
+    "dropLevel": 65
+   },
+   {
+    "name": "Runefather&#039;s Grasping Mail",
+    "dropLevel": 65
+   },
+   {
+    "name": "Sacrificial Regalia",
+    "dropLevel": 65
+   },
+   {
+    "name": "Sleek Jacket",
+    "dropLevel": 65
+   },
+   {
+    "name": "Soldier Cuirass",
+    "dropLevel": 65
+   },
+   {
+    "name": "Swiftstalker Coat",
+    "dropLevel": 65
+   },
+   {
+    "name": "Vile Robe",
+    "dropLevel": 65
+   },
+   {
+    "name": "Wolfskin Mantle",
+    "dropLevel": 65
+   },
+   {
+    "name": "Conjurer Mantle",
+    "dropLevel": 70
+   },
+   {
+    "name": "Flowing Raiment",
+    "dropLevel": 70
+   },
+   {
+    "name": "Ornate Plate",
+    "dropLevel": 70
+   },
+   {
+    "name": "Rambler Jacket",
+    "dropLevel": 70
+   },
+   {
+    "name": "Shrouded Mail",
+    "dropLevel": 70
+   },
+   {
+    "name": "Slipstrike Vest",
+    "dropLevel": 70
+   },
+   {
+    "name": "Death Mail",
+    "dropLevel": 75
+   },
+   {
+    "name": "Death Mantle",
+    "dropLevel": 75
+   },
+   {
+    "name": "Falconer&#039;s Jacket",
+    "dropLevel": 75
+   },
+   {
+    "name": "Sacramental Robe",
+    "dropLevel": 75
+   },
+   {
+    "name": "Utzaal Cuirass",
+    "dropLevel": 75
+   },
+   {
+    "name": "Wyrmscale Coat",
+    "dropLevel": 75
+   },
+   {
+    "name": "Austere Garb",
+    "dropLevel": 80
+   },
+   {
+    "name": "Corsair Coat",
+    "dropLevel": 80
+   },
+   {
+    "name": "Feathered Raiment",
+    "dropLevel": 80
+   },
+   {
+    "name": "Seastorm Mantle",
+    "dropLevel": 80
+   },
+   {
+    "name": "Thane Mail",
+    "dropLevel": 80
+   },
+   {
+    "name": "Warlord Cuirass",
+    "dropLevel": 80
+   }
+  ],
+  "Boots": [
+   {
+    "name": "Rawhide Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rough Greaves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Straw Sandals",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frayed Shoes",
+    "dropLevel": 5
+   },
+   {
+    "name": "Padded Leggings",
+    "dropLevel": 5
+   },
+   {
+    "name": "Mail Sabatons",
+    "dropLevel": 6
+   },
+   {
+    "name": "Iron Greaves",
+    "dropLevel": 11
+   },
+   {
+    "name": "Laced Boots",
+    "dropLevel": 11
+   },
+   {
+    "name": "Wrapped Sandals",
+    "dropLevel": 11
+   },
+   {
+    "name": "Braced Sabatons",
+    "dropLevel": 16
+   },
+   {
+    "name": "Bronze Greaves",
+    "dropLevel": 16
+   },
+   {
+    "name": "Embossed Boots",
+    "dropLevel": 16
+   },
+   {
+    "name": "Lattice Sandals",
+    "dropLevel": 16
+   },
+   {
+    "name": "Secured Leggings",
+    "dropLevel": 16
+   },
+   {
+    "name": "Threaded Shoes",
+    "dropLevel": 16
+   },
+   {
+    "name": "Silk Slippers",
+    "dropLevel": 27
+   },
+   {
+    "name": "Trimmed Greaves",
+    "dropLevel": 27
+   },
+   {
+    "name": "Steeltoe Boots",
+    "dropLevel": 28
+   },
+   {
+    "name": "Feathered Sandals",
+    "dropLevel": 33
+   },
+   {
+    "name": "Hunting Shoes",
+    "dropLevel": 33
+   },
+   {
+    "name": "Lizardscale Boots",
+    "dropLevel": 33
+   },
+   {
+    "name": "Pelt Leggings",
+    "dropLevel": 33
+   },
+   {
+    "name": "Stacked Sabatons",
+    "dropLevel": 33
+   },
+   {
+    "name": "Stone Greaves",
+    "dropLevel": 33
+   },
+   {
+    "name": "Covered Sabatons",
+    "dropLevel": 45
+   },
+   {
+    "name": "Flared Boots",
+    "dropLevel": 45
+   },
+   {
+    "name": "Flax Sandals",
+    "dropLevel": 45
+   },
+   {
+    "name": "Reefsteel Greaves",
+    "dropLevel": 45
+   },
+   {
+    "name": "Steelpoint Shoes",
+    "dropLevel": 45
+   },
+   {
+    "name": "Weaver Leggings",
+    "dropLevel": 45
+   },
+   {
+    "name": "Elegant Greaves",
+    "dropLevel": 54
+   },
+   {
+    "name": "Elegant Slippers",
+    "dropLevel": 54
+   },
+   {
+    "name": "Studded Boots",
+    "dropLevel": 54
+   },
+   {
+    "name": "Bastion Sabatons",
+    "dropLevel": 59
+   },
+   {
+    "name": "Carved Greaves",
+    "dropLevel": 59
+   },
+   {
+    "name": "Dunerunner Sandals",
+    "dropLevel": 59
+   },
+   {
+    "name": "Serpentscale Boots",
+    "dropLevel": 59
+   },
+   {
+    "name": "Shamanistic Leggings",
+    "dropLevel": 59
+   },
+   {
+    "name": "Treerunner Shoes",
+    "dropLevel": 59
+   },
+   {
+    "name": "Bound Sandals",
+    "dropLevel": 65
+   },
+   {
+    "name": "Bulwark Greaves",
+    "dropLevel": 65
+   },
+   {
+    "name": "Cinched Boots",
+    "dropLevel": 65
+   },
+   {
+    "name": "Faithful Leggings",
+    "dropLevel": 65
+   },
+   {
+    "name": "Veteran Sabatons",
+    "dropLevel": 65
+   },
+   {
+    "name": "Wanderer Shoes",
+    "dropLevel": 65
+   },
+   {
+    "name": "Apostle Leggings",
+    "dropLevel": 70
+   },
+   {
+    "name": "Cavalry Boots",
+    "dropLevel": 70
+   },
+   {
+    "name": "Charmed Shoes",
+    "dropLevel": 70
+   },
+   {
+    "name": "Luxurious Slippers",
+    "dropLevel": 70
+   },
+   {
+    "name": "Noble Sabatons",
+    "dropLevel": 70
+   },
+   {
+    "name": "Ornate Greaves",
+    "dropLevel": 70
+   },
+   {
+    "name": "Dragonscale Boots",
+    "dropLevel": 75
+   },
+   {
+    "name": "Fortress Sabatons",
+    "dropLevel": 75
+   },
+   {
+    "name": "Quickslip Shoes",
+    "dropLevel": 75
+   },
+   {
+    "name": "Sandsworn Sandals",
+    "dropLevel": 75
+   },
+   {
+    "name": "Vaal Greaves",
+    "dropLevel": 75
+   },
+   {
+    "name": "Warlock Leggings",
+    "dropLevel": 75
+   },
+   {
+    "name": "Blacksteel Sabatons",
+    "dropLevel": 80
+   },
+   {
+    "name": "Cryptic Leggings",
+    "dropLevel": 80
+   },
+   {
+    "name": "Daggerfoot Shoes",
+    "dropLevel": 80
+   },
+   {
+    "name": "Drakeskin Boots",
+    "dropLevel": 80
+   },
+   {
+    "name": "Sekhema Sandals",
+    "dropLevel": 80
+   },
+   {
+    "name": "Tasalian Greaves",
+    "dropLevel": 80
+   }
+  ],
+  "Bow": [
+   {
+    "name": "Crude Bow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shortbow",
+    "dropLevel": 5
+   },
+   {
+    "name": "Warden Bow",
+    "dropLevel": 11
+   },
+   {
+    "name": "Recurve Bow",
+    "dropLevel": 16
+   },
+   {
+    "name": "Composite Bow",
+    "dropLevel": 22
+   },
+   {
+    "name": "Dualstring Bow",
+    "dropLevel": 28
+   },
+   {
+    "name": "Cultist Bow",
+    "dropLevel": 33
+   },
+   {
+    "name": "Zealot Bow",
+    "dropLevel": 39
+   },
+   {
+    "name": "Artillery Bow",
+    "dropLevel": 45
+   },
+   {
+    "name": "Tribal Bow",
+    "dropLevel": 50
+   },
+   {
+    "name": "Twin Bow",
+    "dropLevel": 54
+   },
+   {
+    "name": "Adherent Bow",
+    "dropLevel": 59
+   },
+   {
+    "name": "Militant Bow",
+    "dropLevel": 62
+   },
+   {
+    "name": "Ironwood Shortbow",
+    "dropLevel": 67
+   },
+   {
+    "name": "Cavalry Bow",
+    "dropLevel": 72
+   },
+   {
+    "name": "Guardian Bow",
+    "dropLevel": 77
+   },
+   {
+    "name": "Warmonger Bow",
+    "dropLevel": 77
+   },
+   {
+    "name": "Gemini Bow",
+    "dropLevel": 78
+   },
+   {
+    "name": "Obliterator Bow",
+    "dropLevel": 78
+   },
+   {
+    "name": "Fanatic Bow",
+    "dropLevel": 79
+   }
+  ],
+  "Breachstone": [
+   {
+    "name": "Breachstone",
+    "dropLevel": 68
+   }
+  ],
+  "Buckler": [
+   {
+    "name": "Leather Buckler",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wooden Buckler",
+    "dropLevel": 5
+   },
+   {
+    "name": "Plated Buckler",
+    "dropLevel": 11
+   },
+   {
+    "name": "Iron Buckler",
+    "dropLevel": 16
+   },
+   {
+    "name": "Ridged Buckler",
+    "dropLevel": 22
+   },
+   {
+    "name": "Spiked Buckler",
+    "dropLevel": 26
+   },
+   {
+    "name": "Ringed Buckler",
+    "dropLevel": 33
+   },
+   {
+    "name": "Edged Buckler",
+    "dropLevel": 39
+   },
+   {
+    "name": "Laminate Buckler",
+    "dropLevel": 45
+   },
+   {
+    "name": "Pearl Buckler",
+    "dropLevel": 50
+   },
+   {
+    "name": "Spikeward Buckler",
+    "dropLevel": 54
+   },
+   {
+    "name": "Jingling Buckler",
+    "dropLevel": 59
+   },
+   {
+    "name": "Bladeguard Buckler",
+    "dropLevel": 61
+   },
+   {
+    "name": "Ornate Buckler",
+    "dropLevel": 65
+   },
+   {
+    "name": "Gutspike Buckler",
+    "dropLevel": 70
+   },
+   {
+    "name": "Ancient Buckler",
+    "dropLevel": 75
+   },
+   {
+    "name": "Desert Buckler",
+    "dropLevel": 80
+   }
+  ],
+  "Charm": [
+   {
+    "name": "Ruby Charm",
+    "dropLevel": 5
+   },
+   {
+    "name": "Sapphire Charm",
+    "dropLevel": 5
+   },
+   {
+    "name": "Topaz Charm",
+    "dropLevel": 5
+   },
+   {
+    "name": "Stone Charm",
+    "dropLevel": 8
+   },
+   {
+    "name": "Silver Charm",
+    "dropLevel": 10
+   },
+   {
+    "name": "Thawing Charm",
+    "dropLevel": 12
+   },
+   {
+    "name": "Staunching Charm",
+    "dropLevel": 18
+   },
+   {
+    "name": "Antidote Charm",
+    "dropLevel": 24
+   },
+   {
+    "name": "Dousing Charm",
+    "dropLevel": 32
+   },
+   {
+    "name": "Grounding Charm",
+    "dropLevel": 32
+   },
+   {
+    "name": "Amethyst Charm",
+    "dropLevel": 40
+   },
+   {
+    "name": "Golden Charm",
+    "dropLevel": 50
+   }
+  ],
+  "Cosmetic Item": [
+   {
+    "name": "Acid Scorpion Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alabaster Gargoyle Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Albino Toad King Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Amethyst Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Asphyxias Wrath",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Astramentis",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Atziris Foible",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Aurumvorax",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Auxium",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Bereks Grip",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Bereks Pass",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Bereks Respite",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Blackgleam",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Blackheart",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Blood Of Corruption",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Bloodgrip",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Call Of The Brotherhood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Carnage Heart",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Coral Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Crest Of Perandus",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Cybils Paw",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Daressos Salute",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Demigod&#039;s Beacon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Demigod&#039;s Immortality",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Demigod&#039;s Stride",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Divinarius",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Divination Distillate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Doedres Damning",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Dream Fragments",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Dyadian Dawn",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Emberwake",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Eye Of Chayula",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Gifts From Above",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Headhunter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Immortal Flesh",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Kaoms Sign",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Karui Ward",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Kikazaru",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Le Heup Of All",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Leather Belt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Lifesprig",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Malachais Artifice",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Meginords Girdle",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Mings Heart",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Moonstone Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Natural Hierarchy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Ngamahu Tiki",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Nights Hold",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Onyx Amulet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Perandus Blazon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Perandus Signet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Pillar Of The Caged God",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Prismatic Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Pyre",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Quill Rain",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Rashkaldors Patience",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Ring Of The Victor",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Ruby Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Rumis Concoction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Rustic Sash",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Saffells Frame",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Sapphire Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Sidhebreath",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Soulthirst",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Stone Of Lazhwar",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Talisman Of The Victor",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Taste Of Hate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Tear Of Purity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art The Anvil",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art The Ignomon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art The Searing Touch",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art The Taming",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Thief&#039;s Torment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Topaz Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Two Stone Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Ungils Gauche",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Ungils Harmony",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Unset Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Victarios Acuity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Warped Timepiece",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Winterheart",
+    "dropLevel": 1
+   },
+   {
+    "name": "Alternate Art Wurm&#039;s Molt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Angelic Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Angelic Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Angelic Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Angelic Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Angelic Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Angelic Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Angelic Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Apollyon Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arcane Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arctic Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arctic Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arctic Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arctic Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arctic Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Atlantis Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Atlantis Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Atlantis Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Atlantis Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Baby Black Death Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Baby Elephant Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Basilisk Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Basilisk Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Basilisk Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Basilisk Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Basilisk Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bell Lizard Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Black Cat Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Black Rabbit Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Black Rat Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodsoaked Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodworm Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blue Frog Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blue Land Crab Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brimstone Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bronze Kiwi Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cane Toad King Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Celestial Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Celestial Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Celestial Emperor Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Celestial Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Celestial Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Celestial Octoparasite Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chayula&#039;s Grasp Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chicken Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chrome Scorpion Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cinnamon Cat Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cobra Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cockroach Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Colossal Weta Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Curse of the Allflame Mystery Box",
+    "dropLevel": 1
+   },
+   {
+    "name": "Darkshard Falcon Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Darkshard Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Darkwood Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Darkwood Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Darkwood Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Darkwood Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dawn of the Hunt Mystery Box",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Back Attachment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Weapon Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deepwater Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Demon Hand Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Demonic Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Demonic Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Demonic Ghoul Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Demonic Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Demonic Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Demonic Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Despair Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Diamond Kiwi Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Direblade Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Direblade Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Centipede Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Predator Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Weapon Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divergence Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divine Artillery Strike Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Divine Rhoa Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dragon Hunter Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ebony Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ebony Scorpion Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eldritch Planetary Orb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Electroswarm Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eternal Rhoa Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Exalted Rhoa Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Executioner Body",
+    "dropLevel": 1
+   },
+   {
+    "name": "Executioner Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Executioner Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Executioner Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Exile&#039;s Pedometer Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Exile&#039;s Pilfering Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Female Paradise Duck Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ferret Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fire Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Firefly Swarm Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Formosan Bear Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Formosan Deer Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ghostflame Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ghostflame Ghoul Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ghostflame Swarm Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ghoul Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Giant Weta Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ginger Rabbit Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Goblin Troupe Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gold Kiwi Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gore Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gore Weta Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Green Basilisk Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Green Frog Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmonious Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmonious Weapon Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmony Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmony Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmony Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmony Weapon Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmony Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Havenwood Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Havenwood Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Havenwood Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Havenwood Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Havenwood Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hedgehog Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heist Cat Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heritage Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heritage Peacock Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heritage Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heritage Scarab Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heritage Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heritage Weapon Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heritage Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Huntsman Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Illusionist Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Imperial Sun Helmet Attachment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Incinerator Apparition Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Infernal Basilisk Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Infernal Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Infernal Fox Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Infernal Scorpion Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Invisible Buff Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ivory Scorpion Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kalguuran Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kaom&#039;s Desire Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kiwi Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Koala Bear Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Legion Commander Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Legion Commander Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Legion Commander Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Legion Commander Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lemur Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightbringer Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightbringer Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightbringer Cat Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightbringer Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightbringer Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightbringer Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Bat Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Scorpion Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Luminary Charges",
+    "dropLevel": 1
+   },
+   {
+    "name": "Madcap Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Malachai&#039;s Demise Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Male Paradise Duck Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mallard Duck Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Midnight Pact Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Misery Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Misery Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Misery Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Misery Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Misery Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Misery Helmet Attachment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Molten Octoparasite Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mysterious Frog Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Necrotic Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Nullifier Apparition Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Nursery Web Spider Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Oblivion Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ocean Octoparasite Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Onyx Oblivion Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Onyx Oblivion Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overseer Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overseer Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overseer Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overseer Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overseer Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overseer Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pandemonium Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pandemonium Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pandemonium Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pandemonium Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Peacock Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Peahen Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Penance Back Attachment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pillar of Flame Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pitch-black Gargoyle Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Planetary Orb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Plummeting Chaos Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Plummeting Mirror Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Plummeting Vaal Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Primordial Dread Apparition Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Project Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Project Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Project Electroswarm Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Project Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Project Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Project Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pukeko Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pure Light Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Purifier&#039;s Swordstorm Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Radiant Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Red Frog Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Regal Rhoa Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Return of the Ancients Mystery Box",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rhoa Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "River Toad King Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rock Elemental Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rolling Head Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Royal Blue Frog Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Royal Green Frog Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Royal Red Frog Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sacred Wisps Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sandfish Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Saqawal&#039;s Fate Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scavenger Bat Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scavenger Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scavenger Ratmother Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scorpion Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scourge Commander Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scourge Commander Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scourge Commander Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scourge Commander Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Silver Kiwi Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Silver Wrangler Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sin and Innocence Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sin and Innocence Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sin and Innocence Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sin and Innocence Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sin Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sin Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sin Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sin Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siren Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siren Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siren Electroswarm Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siren Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siren Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siren Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siren Weapon Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siren Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skin Transfer",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spectral Basilisk Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stygian Gargoyle Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stygian Ghoul Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Suffering Body Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Suffering Boots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Suffering Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Suffering Helmet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Suffering Helmet Attachment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sulphurous Gargoyle Wings",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sun Priest&#039;s Incineration Rare Finisher Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tabby Cat Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Temporal Lord&#039;s Portal Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Thaumaturgy Dachshund Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Last of the Druids Mystery Box",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Third Edict Mystery Box",
+    "dropLevel": 1
+   },
+   {
+    "name": "Toad Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tortoise Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Two-Tailed Lizard Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vanishing Dye",
+    "dropLevel": 1
+   },
+   {
+    "name": "Verdant Weapon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Void Emperor Electroswarm Character Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Void Emperor Planetary Orb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vulcan Cloak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vulcan Shield",
+    "dropLevel": 1
+   },
+   {
+    "name": "Weta Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "White Rabbit Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wild Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wild Gold Footprints Effect",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wild Turkey Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wrangler Footprints Effect",
+    "dropLevel": 1
+   }
+  ],
+  "Crossbow": [
+   {
+    "name": "Makeshift Crossbow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tense Crossbow",
+    "dropLevel": 4
+   },
+   {
+    "name": "Sturdy Crossbow",
+    "dropLevel": 10
+   },
+   {
+    "name": "Varnished Crossbow",
+    "dropLevel": 16
+   },
+   {
+    "name": "Dyad Crossbow",
+    "dropLevel": 20
+   },
+   {
+    "name": "Alloy Crossbow",
+    "dropLevel": 26
+   },
+   {
+    "name": "Bombard Crossbow",
+    "dropLevel": 33
+   },
+   {
+    "name": "Construct Crossbow",
+    "dropLevel": 38
+   },
+   {
+    "name": "Blackfire Crossbow",
+    "dropLevel": 45
+   },
+   {
+    "name": "Piercing Crossbow",
+    "dropLevel": 50
+   },
+   {
+    "name": "Twin Crossbow",
+    "dropLevel": 54
+   },
+   {
+    "name": "Cannonade Crossbow",
+    "dropLevel": 59
+   },
+   {
+    "name": "Bleak Crossbow",
+    "dropLevel": 62
+   },
+   {
+    "name": "Trarthan Cannon",
+    "dropLevel": 65
+   },
+   {
+    "name": "Stout Crossbow",
+    "dropLevel": 67
+   },
+   {
+    "name": "Engraved Crossbow",
+    "dropLevel": 72
+   },
+   {
+    "name": "Desolate Crossbow",
+    "dropLevel": 77
+   },
+   {
+    "name": "Flexed Crossbow",
+    "dropLevel": 77
+   },
+   {
+    "name": "Elegant Crossbow",
+    "dropLevel": 78
+   },
+   {
+    "name": "Gemini Crossbow",
+    "dropLevel": 78
+   },
+   {
+    "name": "Siege Crossbow",
+    "dropLevel": 79
+   }
+  ],
+  "Currency Item": [
+   {
+    "name": "Albino Rhoa Feather",
+    "dropLevel": 1
+   },
+   {
+    "name": "Altered Collarbone",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancient Diluted Liquid Greed",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancient Diluted Liquid Guilt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancient Diluted Liquid Ire",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancient Infuser",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancient Liquid Despair",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancient Liquid Disgust",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancient Liquid Envy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancient Liquid Paranoia",
+    "dropLevel": 1
+   },
+   {
+    "name": "Architect&#039;s Orb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodvial of Eldra",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodvial of Komaki",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodvial of Rithva",
+    "dropLevel": 1
+   },
+   {
+    "name": "Breach Splinter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bronze Key",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chance Shard",
+    "dropLevel": 1
+   },
+   {
+    "name": "Core Destabiliser",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crimson Iron",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cryptic Key",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crystallised Corruption",
+    "dropLevel": 1
+   },
+   {
+    "name": "Diluted Liquid Greed",
+    "dropLevel": 1
+   },
+   {
+    "name": "Diluted Liquid Guilt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Diluted Liquid Ire",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Alacrity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Command",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Delirium",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Grounding",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Horror",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Hysteria",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Insanity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Insulation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Opulence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of Thawing",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of the Abyss",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of the Breach",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fracturing Orb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gold",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gold Key",
+    "dropLevel": 1
+   },
+   {
+    "name": "Greater Essence of Alacrity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Greater Essence of Command",
+    "dropLevel": 1
+   },
+   {
+    "name": "Greater Essence of Grounding",
+    "dropLevel": 1
+   },
+   {
+    "name": "Greater Essence of Insulation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Greater Essence of Opulence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Greater Essence of Thawing",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kamasa&#039;s Orb of Sacrifice",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kopec&#039;s Orb of Sacrifice",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lesser Essence of Alacrity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lesser Essence of Command",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lesser Essence of Grounding",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lesser Essence of Insulation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lesser Essence of Opulence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lesser Essence of Thawing",
+    "dropLevel": 1
+   },
+   {
+    "name": "Liquid Despair",
+    "dropLevel": 1
+   },
+   {
+    "name": "Liquid Disgust",
+    "dropLevel": 1
+   },
+   {
+    "name": "Liquid Envy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Liquid Paranoia",
+    "dropLevel": 1
+   },
+   {
+    "name": "Liquid Verisium",
+    "dropLevel": 1
+   },
+   {
+    "name": "Orb of Augmentation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Orb of Extraction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Orb of Transmutation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfect Essence of Alacrity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfect Essence of Command",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfect Essence of Grounding",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfect Essence of Insulation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfect Essence of Opulence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfect Essence of Thawing",
+    "dropLevel": 1
+   },
+   {
+    "name": "Revered Starlit Ore",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scarlet Hide",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scroll of Wisdom",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shattered Triskelion",
+    "dropLevel": 1
+   },
+   {
+    "name": "Silver Key",
+    "dropLevel": 1
+   },
+   {
+    "name": "Simulacrum Splinter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Starlit Ore",
+    "dropLevel": 1
+   },
+   {
+    "name": "Transmutation Shard",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vaal Arcanist&#039;s Infuser",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vaal Armourer&#039;s Infuser",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vaal Blacksmith&#039;s Infuser",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vaal Catalysing Infuser",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vaal Cultivation Orb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Venerable Starlit Ore",
+    "dropLevel": 1
+   },
+   {
+    "name": "Veridical Starlit Ore",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vermillion Gold",
+    "dropLevel": 1
+   },
+   {
+    "name": "Warding Starlit Ore",
+    "dropLevel": 1
+   },
+   {
+    "name": "Yaomac&#039;s Orb of Sacrifice",
+    "dropLevel": 1
+   },
+   {
+    "name": "Yugul&#039;s Orb of Sacrifice",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arcanist&#039;s Etcher",
+    "dropLevel": 5
+   },
+   {
+    "name": "Armourer&#039;s Scrap",
+    "dropLevel": 5
+   },
+   {
+    "name": "Artificer&#039;s Orb",
+    "dropLevel": 5
+   },
+   {
+    "name": "Artificer&#039;s Shard",
+    "dropLevel": 5
+   },
+   {
+    "name": "Blacksmith&#039;s Whetstone",
+    "dropLevel": 5
+   },
+   {
+    "name": "Exalted Orb",
+    "dropLevel": 5
+   },
+   {
+    "name": "Orb of Alchemy",
+    "dropLevel": 5
+   },
+   {
+    "name": "Regal Orb",
+    "dropLevel": 5
+   },
+   {
+    "name": "Regal Shard",
+    "dropLevel": 5
+   },
+   {
+    "name": "Chaos Orb",
+    "dropLevel": 12
+   },
+   {
+    "name": "Gemcutter&#039;s Prism",
+    "dropLevel": 12
+   },
+   {
+    "name": "Glassblower&#039;s Bauble",
+    "dropLevel": 12
+   },
+   {
+    "name": "Orb of Chance",
+    "dropLevel": 12
+   },
+   {
+    "name": "Medved&#039;s Crest of the Circle",
+    "dropLevel": 13
+   },
+   {
+    "name": "Runic Alloy",
+    "dropLevel": 13
+   },
+   {
+    "name": "Verisium",
+    "dropLevel": 13
+   },
+   {
+    "name": "Lesser Essence of Battle",
+    "dropLevel": 20
+   },
+   {
+    "name": "Lesser Essence of Enhancement",
+    "dropLevel": 20
+   },
+   {
+    "name": "Lesser Essence of Seeking",
+    "dropLevel": 20
+   },
+   {
+    "name": "Lesser Essence of Sorcery",
+    "dropLevel": 20
+   },
+   {
+    "name": "Lesser Essence of the Infinite",
+    "dropLevel": 20
+   },
+   {
+    "name": "Adaptive Alloy",
+    "dropLevel": 23
+   },
+   {
+    "name": "Expansive Alloy",
+    "dropLevel": 23
+   },
+   {
+    "name": "Protective Alloy",
+    "dropLevel": 23
+   },
+   {
+    "name": "Vorana&#039;s Crest of the Scythe",
+    "dropLevel": 23
+   },
+   {
+    "name": "Gnawed Collarbone",
+    "dropLevel": 25
+   },
+   {
+    "name": "Gnawed Jawbone",
+    "dropLevel": 25
+   },
+   {
+    "name": "Gnawed Rib",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Essence of Abrasion",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Essence of Electricity",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Essence of Flames",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Essence of Haste",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Essence of Ice",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Essence of Ruin",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Essence of the Body",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Essence of the Mind",
+    "dropLevel": 25
+   },
+   {
+    "name": "Lesser Jeweller&#039;s Orb",
+    "dropLevel": 25
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 8)",
+    "dropLevel": 27
+   },
+   {
+    "name": "Adaptive Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Carapace Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Chayula&#039;s Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Esh&#039;s Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Flesh Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Necrotic Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Neural Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Reaver Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Sibilant Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Skittering Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Tul&#039;s Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Uul-Netol&#039;s Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Xoph&#039;s Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 9)",
+    "dropLevel": 32
+   },
+   {
+    "name": "Divine Orb",
+    "dropLevel": 35
+   },
+   {
+    "name": "Mirror of Kalandra",
+    "dropLevel": 35
+   },
+   {
+    "name": "Orb of Annulment",
+    "dropLevel": 35
+   },
+   {
+    "name": "Vaal Orb",
+    "dropLevel": 35
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 10)",
+    "dropLevel": 37
+   },
+   {
+    "name": "Uhtred&#039;s Crest of the Chalice",
+    "dropLevel": 38
+   },
+   {
+    "name": "Essence of Abrasion",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Battle",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Electricity",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Enhancement",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Flames",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Haste",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Ice",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Ruin",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Seeking",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of Sorcery",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of the Body",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of the Infinite",
+    "dropLevel": 40
+   },
+   {
+    "name": "Essence of the Mind",
+    "dropLevel": 40
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 11)",
+    "dropLevel": 42
+   },
+   {
+    "name": "Cyclonic Alloy",
+    "dropLevel": 45
+   },
+   {
+    "name": "Greater Jeweller&#039;s Orb",
+    "dropLevel": 45
+   },
+   {
+    "name": "Mystic Alloy",
+    "dropLevel": 45
+   },
+   {
+    "name": "Prismatic Alloy",
+    "dropLevel": 45
+   },
+   {
+    "name": "Swift Alloy",
+    "dropLevel": 45
+   },
+   {
+    "name": "Greater Orb of Augmentation",
+    "dropLevel": 46
+   },
+   {
+    "name": "Greater Orb of Transmutation",
+    "dropLevel": 46
+   },
+   {
+    "name": "Hinekora&#039;s Lock",
+    "dropLevel": 46
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 12)",
+    "dropLevel": 47
+   },
+   {
+    "name": "Refined Adaptive Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Carapace Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Chayula&#039;s Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Esh&#039;s Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Flesh Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Necrotic Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Neural Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Reaver Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Sibilant Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Skittering Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Tul&#039;s Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Uul-Netol&#039;s Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Refined Xoph&#039;s Catalyst",
+    "dropLevel": 50
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 13)",
+    "dropLevel": 53
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 14)",
+    "dropLevel": 59
+   },
+   {
+    "name": "Greater Essence of Abrasion",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Battle",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Electricity",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Enhancement",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Flames",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Haste",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Ice",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Ruin",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Seeking",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of Sorcery",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of the Body",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of the Infinite",
+    "dropLevel": 60
+   },
+   {
+    "name": "Greater Essence of the Mind",
+    "dropLevel": 60
+   },
+   {
+    "name": "Preserved Collarbone",
+    "dropLevel": 61
+   },
+   {
+    "name": "Preserved Jawbone",
+    "dropLevel": 61
+   },
+   {
+    "name": "Preserved Rib",
+    "dropLevel": 61
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 15)",
+    "dropLevel": 62
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 16)",
+    "dropLevel": 62
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 17)",
+    "dropLevel": 62
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 18)",
+    "dropLevel": 62
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 19)",
+    "dropLevel": 62
+   },
+   {
+    "name": "Thaumaturgic Flux (Level 20)",
+    "dropLevel": 62
+   },
+   {
+    "name": "Ancient Potent Liquid Contempt",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ancient Potent Liquid Ferocity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ancient Potent Liquid Melancholy",
+    "dropLevel": 65
+   },
+   {
+    "name": "Blazing Flux",
+    "dropLevel": 65
+   },
+   {
+    "name": "Celestial Alloy",
+    "dropLevel": 65
+   },
+   {
+    "name": "Chilling Flux",
+    "dropLevel": 65
+   },
+   {
+    "name": "Crackling Flux",
+    "dropLevel": 65
+   },
+   {
+    "name": "Exceptional Verisium",
+    "dropLevel": 65
+   },
+   {
+    "name": "Olroth&#039;s Crest of the Sun",
+    "dropLevel": 65
+   },
+   {
+    "name": "Perfect Jeweller&#039;s Orb",
+    "dropLevel": 65
+   },
+   {
+    "name": "Potent Liquid Contempt",
+    "dropLevel": 65
+   },
+   {
+    "name": "Potent Liquid Ferocity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Potent Liquid Melancholy",
+    "dropLevel": 65
+   },
+   {
+    "name": "Preserved Cranium",
+    "dropLevel": 65
+   },
+   {
+    "name": "Sovereign Alloy",
+    "dropLevel": 65
+   },
+   {
+    "name": "The Runebinder&#039;s Alloy",
+    "dropLevel": 65
+   },
+   {
+    "name": "The Runefather&#039;s Alloy",
+    "dropLevel": 65
+   },
+   {
+    "name": "Transcendent Alloy",
+    "dropLevel": 65
+   },
+   {
+    "name": "Void Flux",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ancient Concentrated Liquid Fear",
+    "dropLevel": 69
+   },
+   {
+    "name": "Concentrated Liquid Fear",
+    "dropLevel": 69
+   },
+   {
+    "name": "Greater Chaos Orb",
+    "dropLevel": 72
+   },
+   {
+    "name": "Greater Exalted Orb",
+    "dropLevel": 72
+   },
+   {
+    "name": "Greater Regal Orb",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Abrasion",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Battle",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Electricity",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Enhancement",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Flames",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Haste",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Ice",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Ruin",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Seeking",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of Sorcery",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of the Body",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of the Infinite",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Essence of the Mind",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Orb of Augmentation",
+    "dropLevel": 72
+   },
+   {
+    "name": "Perfect Orb of Transmutation",
+    "dropLevel": 72
+   },
+   {
+    "name": "Ancient Concentrated Liquid Suffering",
+    "dropLevel": 73
+   },
+   {
+    "name": "Concentrated Liquid Suffering",
+    "dropLevel": 73
+   },
+   {
+    "name": "Ancient Collarbone",
+    "dropLevel": 75
+   },
+   {
+    "name": "Ancient Jawbone",
+    "dropLevel": 75
+   },
+   {
+    "name": "Ancient Rib",
+    "dropLevel": 75
+   },
+   {
+    "name": "Perfect Flux",
+    "dropLevel": 75
+   },
+   {
+    "name": "Ancient Concentrated Liquid Isolation",
+    "dropLevel": 77
+   },
+   {
+    "name": "Concentrated Liquid Isolation",
+    "dropLevel": 77
+   },
+   {
+    "name": "Perfect Chaos Orb",
+    "dropLevel": 79
+   },
+   {
+    "name": "Perfect Exalted Orb",
+    "dropLevel": 79
+   },
+   {
+    "name": "Perfect Regal Orb",
+    "dropLevel": 79
+   }
+  ],
+  "Dagger": [
+   {
+    "name": "Glass Shank",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crone Knife",
+    "dropLevel": 6
+   },
+   {
+    "name": "Simple Dagger",
+    "dropLevel": 12
+   },
+   {
+    "name": "Skinning Knife",
+    "dropLevel": 16
+   },
+   {
+    "name": "Moon Dagger",
+    "dropLevel": 20
+   },
+   {
+    "name": "Engraved Knife",
+    "dropLevel": 27
+   },
+   {
+    "name": "Obsidian Dagger",
+    "dropLevel": 33
+   },
+   {
+    "name": "Bloodletting Dagger",
+    "dropLevel": 39
+   },
+   {
+    "name": "Mail Breaker",
+    "dropLevel": 45
+   },
+   {
+    "name": "Phantom Kris",
+    "dropLevel": 49
+   },
+   {
+    "name": "Parrying Dagger",
+    "dropLevel": 52
+   },
+   {
+    "name": "Arcane Dirk",
+    "dropLevel": 56
+   },
+   {
+    "name": "Cinquedea",
+    "dropLevel": 65
+   }
+  ],
+  "Divination Card": [
+   {
+    "name": "Brother&#039;s Gift",
+    "dropLevel": 35
+   }
+  ],
+  "Expedition Logbook": [
+   {
+    "name": "Expedition Logbook",
+    "dropLevel": 1
+   }
+  ],
+  "Flail": [
+   {
+    "name": "Splintered Flail",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chain Flail",
+    "dropLevel": 6
+   },
+   {
+    "name": "Holy Flail",
+    "dropLevel": 11
+   },
+   {
+    "name": "Iron Flail",
+    "dropLevel": 16
+   },
+   {
+    "name": "Twin Flail",
+    "dropLevel": 20
+   },
+   {
+    "name": "Slender Flail",
+    "dropLevel": 26
+   },
+   {
+    "name": "Stone Flail",
+    "dropLevel": 33
+   },
+   {
+    "name": "Ring Flail",
+    "dropLevel": 38
+   },
+   {
+    "name": "Guarded Flail",
+    "dropLevel": 45
+   },
+   {
+    "name": "Icicle Flail",
+    "dropLevel": 47
+   },
+   {
+    "name": "Tearing Flail",
+    "dropLevel": 52
+   },
+   {
+    "name": "Great Flail",
+    "dropLevel": 58
+   },
+   {
+    "name": "Abyssal Flail",
+    "dropLevel": 65
+   }
+  ],
+  "Focus": [
+   {
+    "name": "Twig Focus",
+    "dropLevel": 1
+   },
+   {
+    "name": "Woven Focus",
+    "dropLevel": 6
+   },
+   {
+    "name": "Antler Focus",
+    "dropLevel": 10
+   },
+   {
+    "name": "Engraved Focus",
+    "dropLevel": 16
+   },
+   {
+    "name": "Tonal Focus",
+    "dropLevel": 22
+   },
+   {
+    "name": "Crystal Focus",
+    "dropLevel": 26
+   },
+   {
+    "name": "Voodoo Focus",
+    "dropLevel": 33
+   },
+   {
+    "name": "Plumed Focus",
+    "dropLevel": 36
+   },
+   {
+    "name": "Runed Focus",
+    "dropLevel": 45
+   },
+   {
+    "name": "Whorl Focus",
+    "dropLevel": 51
+   },
+   {
+    "name": "Arrayed Focus",
+    "dropLevel": 54
+   },
+   {
+    "name": "Cultist Focus",
+    "dropLevel": 59
+   },
+   {
+    "name": "Hallowed Focus",
+    "dropLevel": 61
+   },
+   {
+    "name": "Druidic Focus",
+    "dropLevel": 65
+   },
+   {
+    "name": "Leyline Focus",
+    "dropLevel": 70
+   },
+   {
+    "name": "Sacred Focus",
+    "dropLevel": 75
+   },
+   {
+    "name": "Tasalian Focus",
+    "dropLevel": 80
+   }
+  ],
+  "Gloves": [
+   {
+    "name": "Stocky Mitts",
+    "dropLevel": 1
+   },
+   {
+    "name": "Suede Bracers",
+    "dropLevel": 1
+   },
+   {
+    "name": "Torn Gloves",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gauze Wraps",
+    "dropLevel": 4
+   },
+   {
+    "name": "Rope Cuffs",
+    "dropLevel": 5
+   },
+   {
+    "name": "Ringmail Gauntlets",
+    "dropLevel": 6
+   },
+   {
+    "name": "Firm Bracers",
+    "dropLevel": 11
+   },
+   {
+    "name": "Riveted Mitts",
+    "dropLevel": 11
+   },
+   {
+    "name": "Sombre Gloves",
+    "dropLevel": 12
+   },
+   {
+    "name": "Aged Cuffs",
+    "dropLevel": 16
+   },
+   {
+    "name": "Bound Bracers",
+    "dropLevel": 16
+   },
+   {
+    "name": "Layered Gauntlets",
+    "dropLevel": 16
+   },
+   {
+    "name": "Linen Wraps",
+    "dropLevel": 16
+   },
+   {
+    "name": "Stitched Gloves",
+    "dropLevel": 16
+   },
+   {
+    "name": "Tempered Mitts",
+    "dropLevel": 16
+   },
+   {
+    "name": "Jewelled Gloves",
+    "dropLevel": 26
+   },
+   {
+    "name": "Bolstered Mitts",
+    "dropLevel": 27
+   },
+   {
+    "name": "Sectioned Bracers",
+    "dropLevel": 28
+   },
+   {
+    "name": "Doubled Gauntlets",
+    "dropLevel": 33
+   },
+   {
+    "name": "Goldcast Cuffs",
+    "dropLevel": 33
+   },
+   {
+    "name": "Intricate Gloves",
+    "dropLevel": 33
+   },
+   {
+    "name": "Moulded Mitts",
+    "dropLevel": 33
+   },
+   {
+    "name": "Spined Bracers",
+    "dropLevel": 33
+   },
+   {
+    "name": "Spiral Wraps",
+    "dropLevel": 33
+   },
+   {
+    "name": "Buckled Wraps",
+    "dropLevel": 45
+   },
+   {
+    "name": "Detailed Mitts",
+    "dropLevel": 45
+   },
+   {
+    "name": "Fine Bracers",
+    "dropLevel": 45
+   },
+   {
+    "name": "Kalguuran Cuffs",
+    "dropLevel": 45
+   },
+   {
+    "name": "Pauascale Gloves",
+    "dropLevel": 45
+   },
+   {
+    "name": "Plate Gauntlets",
+    "dropLevel": 45
+   },
+   {
+    "name": "Ancient Mitts",
+    "dropLevel": 54
+   },
+   {
+    "name": "Baroque Gloves",
+    "dropLevel": 54
+   },
+   {
+    "name": "Refined Bracers",
+    "dropLevel": 54
+   },
+   {
+    "name": "Adorned Wraps",
+    "dropLevel": 59
+   },
+   {
+    "name": "Feathered Mitts",
+    "dropLevel": 59
+   },
+   {
+    "name": "Gold Gloves",
+    "dropLevel": 59
+   },
+   {
+    "name": "Ornate Cuffs",
+    "dropLevel": 59
+   },
+   {
+    "name": "Spiked Bracers",
+    "dropLevel": 59
+   },
+   {
+    "name": "Zealot Gauntlets",
+    "dropLevel": 59
+   },
+   {
+    "name": "Bound Cuffs",
+    "dropLevel": 65
+   },
+   {
+    "name": "Engraved Bracers",
+    "dropLevel": 65
+   },
+   {
+    "name": "Grim Gloves",
+    "dropLevel": 65
+   },
+   {
+    "name": "Knightly Mitts",
+    "dropLevel": 65
+   },
+   {
+    "name": "Stalking Bracers",
+    "dropLevel": 65
+   },
+   {
+    "name": "Steelmail Gauntlets",
+    "dropLevel": 65
+   },
+   {
+    "name": "War Wraps",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ancient Cuffs",
+    "dropLevel": 70
+   },
+   {
+    "name": "Commander Gauntlets",
+    "dropLevel": 70
+   },
+   {
+    "name": "Elegant Wraps",
+    "dropLevel": 70
+   },
+   {
+    "name": "Grand Bracers",
+    "dropLevel": 70
+   },
+   {
+    "name": "Opulent Gloves",
+    "dropLevel": 70
+   },
+   {
+    "name": "Ornate Mitts",
+    "dropLevel": 70
+   },
+   {
+    "name": "Barbed Bracers",
+    "dropLevel": 75
+   },
+   {
+    "name": "Cultist Gauntlets",
+    "dropLevel": 75
+   },
+   {
+    "name": "Gleaming Cuffs",
+    "dropLevel": 75
+   },
+   {
+    "name": "Vaal Gloves",
+    "dropLevel": 75
+   },
+   {
+    "name": "Vaal Mitts",
+    "dropLevel": 75
+   },
+   {
+    "name": "Vaal Wraps",
+    "dropLevel": 75
+   },
+   {
+    "name": "Adherent Cuffs",
+    "dropLevel": 80
+   },
+   {
+    "name": "Blacksteel Gauntlets",
+    "dropLevel": 80
+   },
+   {
+    "name": "Massive Mitts",
+    "dropLevel": 80
+   },
+   {
+    "name": "Polished Bracers",
+    "dropLevel": 80
+   },
+   {
+    "name": "Secured Wraps",
+    "dropLevel": 80
+   },
+   {
+    "name": "Sirenscale Gloves",
+    "dropLevel": 80
+   }
+  ],
+  "Helmet": [
+   {
+    "name": "Rusted Greathelm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shabby Hood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Twig Circlet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brimmed Helm",
+    "dropLevel": 5
+   },
+   {
+    "name": "Hewn Mask",
+    "dropLevel": 5
+   },
+   {
+    "name": "Iron Crown",
+    "dropLevel": 5
+   },
+   {
+    "name": "Face Mask",
+    "dropLevel": 10
+   },
+   {
+    "name": "Felt Cap",
+    "dropLevel": 10
+   },
+   {
+    "name": "Horned Crown",
+    "dropLevel": 10
+   },
+   {
+    "name": "Wicker Tiara",
+    "dropLevel": 10
+   },
+   {
+    "name": "Guarded Helm",
+    "dropLevel": 11
+   },
+   {
+    "name": "Soldier Greathelm",
+    "dropLevel": 12
+   },
+   {
+    "name": "Beaded Circlet",
+    "dropLevel": 16
+   },
+   {
+    "name": "Cultist Crown",
+    "dropLevel": 16
+   },
+   {
+    "name": "Hooded Mask",
+    "dropLevel": 16
+   },
+   {
+    "name": "Lace Hood",
+    "dropLevel": 16
+   },
+   {
+    "name": "Visored Helm",
+    "dropLevel": 16
+   },
+   {
+    "name": "Wrapped Greathelm",
+    "dropLevel": 16
+   },
+   {
+    "name": "Chain Tiara",
+    "dropLevel": 26
+   },
+   {
+    "name": "Cowled Helm",
+    "dropLevel": 26
+   },
+   {
+    "name": "Swathed Cap",
+    "dropLevel": 26
+   },
+   {
+    "name": "Spired Greathelm",
+    "dropLevel": 27
+   },
+   {
+    "name": "Martyr Crown",
+    "dropLevel": 28
+   },
+   {
+    "name": "Veiled Mask",
+    "dropLevel": 28
+   },
+   {
+    "name": "Elite Greathelm",
+    "dropLevel": 33
+   },
+   {
+    "name": "Feathered Tiara",
+    "dropLevel": 33
+   },
+   {
+    "name": "Heavy Crown",
+    "dropLevel": 33
+   },
+   {
+    "name": "Hunter Hood",
+    "dropLevel": 33
+   },
+   {
+    "name": "Shielded Helm",
+    "dropLevel": 33
+   },
+   {
+    "name": "Tribal Mask",
+    "dropLevel": 33
+   },
+   {
+    "name": "Warrior Greathelm",
+    "dropLevel": 36
+   },
+   {
+    "name": "Viper Cap",
+    "dropLevel": 38
+   },
+   {
+    "name": "Gold Circlet",
+    "dropLevel": 40
+   },
+   {
+    "name": "Closed Helm",
+    "dropLevel": 45
+   },
+   {
+    "name": "Commander Greathelm",
+    "dropLevel": 45
+   },
+   {
+    "name": "Corsair Cap",
+    "dropLevel": 45
+   },
+   {
+    "name": "Solid Mask",
+    "dropLevel": 45
+   },
+   {
+    "name": "Spiritbone Crown",
+    "dropLevel": 45
+   },
+   {
+    "name": "Vermeil Circlet",
+    "dropLevel": 45
+   },
+   {
+    "name": "Jade Tiara",
+    "dropLevel": 50
+   },
+   {
+    "name": "Leatherbound Hood",
+    "dropLevel": 50
+   },
+   {
+    "name": "Fierce Greathelm",
+    "dropLevel": 51
+   },
+   {
+    "name": "Cabalist Helm",
+    "dropLevel": 54
+   },
+   {
+    "name": "Elegant Greathelm",
+    "dropLevel": 54
+   },
+   {
+    "name": "Hallowed Crown",
+    "dropLevel": 54
+   },
+   {
+    "name": "Pariah Mask",
+    "dropLevel": 54
+   },
+   {
+    "name": "Sandsworn Tiara",
+    "dropLevel": 54
+   },
+   {
+    "name": "Wrapped Cap",
+    "dropLevel": 54
+   },
+   {
+    "name": "Avian Mask",
+    "dropLevel": 59
+   },
+   {
+    "name": "Cassis Helm",
+    "dropLevel": 59
+   },
+   {
+    "name": "Deerstalker Hood",
+    "dropLevel": 59
+   },
+   {
+    "name": "Inquisitor Crown",
+    "dropLevel": 59
+   },
+   {
+    "name": "Jungle Tiara",
+    "dropLevel": 59
+   },
+   {
+    "name": "Noble Greathelm",
+    "dropLevel": 59
+   },
+   {
+    "name": "Brigand Mask",
+    "dropLevel": 65
+   },
+   {
+    "name": "Druidic Crown",
+    "dropLevel": 65
+   },
+   {
+    "name": "Skycrown Tiara",
+    "dropLevel": 65
+   },
+   {
+    "name": "Warded Helm",
+    "dropLevel": 65
+   },
+   {
+    "name": "Warmonger Greathelm",
+    "dropLevel": 65
+   },
+   {
+    "name": "Woven Cap",
+    "dropLevel": 65
+   },
+   {
+    "name": "Cryptic Helm",
+    "dropLevel": 70
+   },
+   {
+    "name": "Desert Cap",
+    "dropLevel": 70
+   },
+   {
+    "name": "Faridun Mask",
+    "dropLevel": 70
+   },
+   {
+    "name": "Masked Greathelm",
+    "dropLevel": 70
+   },
+   {
+    "name": "Saintly Crown",
+    "dropLevel": 70
+   },
+   {
+    "name": "Sorcerous Tiara",
+    "dropLevel": 70
+   },
+   {
+    "name": "Champion Helm",
+    "dropLevel": 75
+   },
+   {
+    "name": "Divine Crown",
+    "dropLevel": 75
+   },
+   {
+    "name": "Kamasan Tiara",
+    "dropLevel": 75
+   },
+   {
+    "name": "Paragon Greathelm",
+    "dropLevel": 75
+   },
+   {
+    "name": "Soaring Mask",
+    "dropLevel": 75
+   },
+   {
+    "name": "Trapper Hood",
+    "dropLevel": 75
+   },
+   {
+    "name": "Ancestral Tiara",
+    "dropLevel": 80
+   },
+   {
+    "name": "Cryptic Crown",
+    "dropLevel": 80
+   },
+   {
+    "name": "Freebooter Cap",
+    "dropLevel": 80
+   },
+   {
+    "name": "Gladiatorial Helm",
+    "dropLevel": 80
+   },
+   {
+    "name": "Grinning Mask",
+    "dropLevel": 80
+   },
+   {
+    "name": "Imperial Greathelm",
+    "dropLevel": 80
+   }
+  ],
+  "Hideout Decoration": [
+   {
+    "name": "Bloodbark Evertree Map Device",
+    "dropLevel": 1
+   },
+   {
+    "name": "Item Display Case",
+    "dropLevel": 1
+   },
+   {
+    "name": "Night Lotus Evertree Map Device",
+    "dropLevel": 1
+   },
+   {
+    "name": "Verdant Evertree Map Device",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ziggurat Map Device",
+    "dropLevel": 1
+   }
+  ],
+  "Incubator": [
+   {
+    "name": "Vaal Siphoner",
+    "dropLevel": 1
+   }
+  ],
+  "Inscribed Ultimatum": [
+   {
+    "name": "Inscribed Ultimatum",
+    "dropLevel": 39
+   }
+  ],
+  "Instance Local Item": [
+   {
+    "name": "Atziri&#039;s Medallion",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chapel Key",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frost Core",
+    "dropLevel": 1
+   },
+   {
+    "name": "Medium Soul Core",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rotten Satchel Charge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Small Soul Core",
+    "dropLevel": 1
+   }
+  ],
+  "Jewel": [
+   {
+    "name": "Diamond",
+    "dropLevel": 20
+   },
+   {
+    "name": "Emerald",
+    "dropLevel": 20
+   },
+   {
+    "name": "Ruby",
+    "dropLevel": 20
+   },
+   {
+    "name": "Sapphire",
+    "dropLevel": 20
+   },
+   {
+    "name": "Time-Lost Diamond",
+    "dropLevel": 20
+   },
+   {
+    "name": "Time-Lost Emerald",
+    "dropLevel": 20
+   },
+   {
+    "name": "Time-Lost Ruby",
+    "dropLevel": 20
+   },
+   {
+    "name": "Time-Lost Sapphire",
+    "dropLevel": 20
+   }
+  ],
+  "Life Flask": [
+   {
+    "name": "Lesser Life Flask",
+    "dropLevel": 1
+   },
+   {
+    "name": "Medium Life Flask",
+    "dropLevel": 4
+   },
+   {
+    "name": "Greater Life Flask",
+    "dropLevel": 10
+   },
+   {
+    "name": "Grand Life Flask",
+    "dropLevel": 16
+   },
+   {
+    "name": "Giant Life Flask",
+    "dropLevel": 23
+   },
+   {
+    "name": "Colossal Life Flask",
+    "dropLevel": 30
+   },
+   {
+    "name": "Gargantuan Life Flask",
+    "dropLevel": 40
+   },
+   {
+    "name": "Transcendent Life Flask",
+    "dropLevel": 50
+   },
+   {
+    "name": "Ultimate Life Flask",
+    "dropLevel": 60
+   }
+  ],
+  "Mana Flask": [
+   {
+    "name": "Lesser Mana Flask",
+    "dropLevel": 1
+   },
+   {
+    "name": "Medium Mana Flask",
+    "dropLevel": 4
+   },
+   {
+    "name": "Greater Mana Flask",
+    "dropLevel": 10
+   },
+   {
+    "name": "Grand Mana Flask",
+    "dropLevel": 16
+   },
+   {
+    "name": "Giant Mana Flask",
+    "dropLevel": 23
+   },
+   {
+    "name": "Colossal Mana Flask",
+    "dropLevel": 30
+   },
+   {
+    "name": "Gargantuan Mana Flask",
+    "dropLevel": 40
+   },
+   {
+    "name": "Transcendent Mana Flask",
+    "dropLevel": 50
+   },
+   {
+    "name": "Ultimate Mana Flask",
+    "dropLevel": 60
+   }
+  ],
+  "Map Fragment": [
+   {
+    "name": "An Audience with the King",
+    "dropLevel": 1
+   },
+   {
+    "name": "Breachlord Sac",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cowardly Fate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deadly Fate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Head of the King",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kulemak&#039;s Invitation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Raven&#039;s Reflection",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sacred Bloom",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Triskelion Reforged",
+    "dropLevel": 1
+   },
+   {
+    "name": "Victorious Fate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Simulacrum",
+    "dropLevel": 75
+   }
+  ],
+  "Meta Skill Gem": [
+   {
+    "name": "Ancestral Warrior Totem",
+    "dropLevel": 1
+   },
+   {
+    "name": "Barrier Invocation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blasphemy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cast on Critical",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cast on Dodge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cast on Elemental Ailment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cast on Minion Death",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Invocation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Feral Invocation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ferocious Roar",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hand of Chayula",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mortar Cannon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pounce",
+    "dropLevel": 1
+   },
+   {
+    "name": "Projected Mirage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Reaper&#039;s Invocation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spell Totem",
+    "dropLevel": 1
+   }
+  ],
+  "Miscellaneous Map Item": [
+   {
+    "name": "Prospero&#039;s Coin",
+    "dropLevel": 1
+   }
+  ],
+  "Omen": [
+   {
+    "name": "Omen of Abyssal Echoes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Amelioration",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Answered Prayers",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Bartering",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Chaotic Effectiveness",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Chaotic Monsters",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Chaotic Quantity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Chaotic Rarity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Dextral Exaltation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Dextral Necromancy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Gambling",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Greater Exaltation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Light",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Putrefaction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Refreshment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Reinforcements",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Resurgence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Secret Compartments",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Sinistral Exaltation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Sinistral Necromancy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of the Ancients",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of the Blackblooded",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of the Hunt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of the Liege",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of the Sovereign",
+    "dropLevel": 1
+   },
+   {
+    "name": "Omen of Catalysing Exaltation",
+    "dropLevel": 75
+   },
+   {
+    "name": "Omen of Chance",
+    "dropLevel": 75
+   },
+   {
+    "name": "Omen of Dextral Crystallisation",
+    "dropLevel": 75
+   },
+   {
+    "name": "Omen of Sinistral Crystallisation",
+    "dropLevel": 75
+   },
+   {
+    "name": "Omen of Whittling",
+    "dropLevel": 75
+   },
+   {
+    "name": "Aldur&#039;s Saga",
+    "dropLevel": 78
+   },
+   {
+    "name": "Medved&#039;s Saga",
+    "dropLevel": 78
+   },
+   {
+    "name": "Olroth&#039;s Saga",
+    "dropLevel": 78
+   },
+   {
+    "name": "Uhtred&#039;s Saga",
+    "dropLevel": 78
+   },
+   {
+    "name": "Vorana&#039;s Saga",
+    "dropLevel": 78
+   },
+   {
+    "name": "Omen of Dextral Annulment",
+    "dropLevel": 79
+   },
+   {
+    "name": "Omen of Dextral Erasure",
+    "dropLevel": 79
+   },
+   {
+    "name": "Omen of Sanctification",
+    "dropLevel": 79
+   },
+   {
+    "name": "Omen of Sinistral Annulment",
+    "dropLevel": 79
+   },
+   {
+    "name": "Omen of Sinistral Erasure",
+    "dropLevel": 79
+   },
+   {
+    "name": "Omen of the Blessed",
+    "dropLevel": 79
+   }
+  ],
+  "One Hand Axe": [
+   {
+    "name": "Bandit Hatchet",
+    "dropLevel": 20
+   },
+   {
+    "name": "Dread Hatchet",
+    "dropLevel": 65
+   }
+  ],
+  "One Hand Mace": [
+   {
+    "name": "Wooden Club",
+    "dropLevel": 1
+   },
+   {
+    "name": "Smithing Hammer",
+    "dropLevel": 4
+   },
+   {
+    "name": "Smithing Hammer Mefisto",
+    "dropLevel": 4
+   },
+   {
+    "name": "Slim Mace",
+    "dropLevel": 10
+   },
+   {
+    "name": "Spiked Club",
+    "dropLevel": 16
+   },
+   {
+    "name": "Warpick",
+    "dropLevel": 22
+   },
+   {
+    "name": "Plated Mace",
+    "dropLevel": 26
+   },
+   {
+    "name": "Brigand Mace",
+    "dropLevel": 33
+   },
+   {
+    "name": "Construct Hammer",
+    "dropLevel": 36
+   },
+   {
+    "name": "Morning Star",
+    "dropLevel": 45
+   },
+   {
+    "name": "Jade Club",
+    "dropLevel": 49
+   },
+   {
+    "name": "Marching Mace",
+    "dropLevel": 54
+   },
+   {
+    "name": "Bandit Mace",
+    "dropLevel": 59
+   },
+   {
+    "name": "Structured Hammer",
+    "dropLevel": 62
+   },
+   {
+    "name": "Flanged Mace",
+    "dropLevel": 67
+   },
+   {
+    "name": "Crown Mace",
+    "dropLevel": 72
+   },
+   {
+    "name": "Marauding Mace",
+    "dropLevel": 77
+   },
+   {
+    "name": "Molten Hammer",
+    "dropLevel": 77
+   },
+   {
+    "name": "Akoyan Club",
+    "dropLevel": 78
+   },
+   {
+    "name": "Strife Pick",
+    "dropLevel": 78
+   },
+   {
+    "name": "Fortified Hammer",
+    "dropLevel": 79
+   }
+  ],
+  "One Hand Sword": [
+   {
+    "name": "Broadsword",
+    "dropLevel": 6
+   },
+   {
+    "name": "Sickle Sword",
+    "dropLevel": 27
+   },
+   {
+    "name": "Falchion",
+    "dropLevel": 33
+   },
+   {
+    "name": "Cutlass",
+    "dropLevel": 45
+   },
+   {
+    "name": "Commander Sword",
+    "dropLevel": 54
+   },
+   {
+    "name": "Runic Shortsword",
+    "dropLevel": 60
+   },
+   {
+    "name": "Dark Blade",
+    "dropLevel": 65
+   }
+  ],
+  "Pinnacle Key": [
+   {
+    "name": "Ancient Crisis Fragment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Call of the Shadows",
+    "dropLevel": 1
+   },
+   {
+    "name": "Faded Crisis Fragment",
+    "dropLevel": 1
+   },
+   {
+    "name": "Origin Core",
+    "dropLevel": 1
+   },
+   {
+    "name": "Origin Cradle",
+    "dropLevel": 1
+   },
+   {
+    "name": "Origin Spark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Weathered Crisis Fragment",
+    "dropLevel": 1
+   }
+  ],
+  "Quarterstaff": [
+   {
+    "name": "Wrapped Quarterstaff",
+    "dropLevel": 1
+   },
+   {
+    "name": "Long Quarterstaff",
+    "dropLevel": 4
+   },
+   {
+    "name": "Gothic Quarterstaff",
+    "dropLevel": 11
+   },
+   {
+    "name": "Crackling Quarterstaff",
+    "dropLevel": 16
+   },
+   {
+    "name": "Crescent Quarterstaff",
+    "dropLevel": 20
+   },
+   {
+    "name": "Steelpoint Quarterstaff",
+    "dropLevel": 28
+   },
+   {
+    "name": "Slicing Quarterstaff",
+    "dropLevel": 33
+   },
+   {
+    "name": "Barrier Quarterstaff",
+    "dropLevel": 37
+   },
+   {
+    "name": "Hefty Quarterstaff",
+    "dropLevel": 45
+   },
+   {
+    "name": "Smooth Quarterstaff",
+    "dropLevel": 49
+   },
+   {
+    "name": "Waxing Quarterstaff",
+    "dropLevel": 54
+   },
+   {
+    "name": "Bladed Quarterstaff",
+    "dropLevel": 59
+   },
+   {
+    "name": "Guardian Quarterstaff",
+    "dropLevel": 62
+   },
+   {
+    "name": "Sinister Quarterstaff",
+    "dropLevel": 67
+   },
+   {
+    "name": "Lunar Quarterstaff",
+    "dropLevel": 72
+   },
+   {
+    "name": "Skullcrusher Quarterstaff",
+    "dropLevel": 75
+   },
+   {
+    "name": "Razor Quarterstaff",
+    "dropLevel": 77
+   },
+   {
+    "name": "Striking Quarterstaff",
+    "dropLevel": 77
+   },
+   {
+    "name": "Bolting Quarterstaff",
+    "dropLevel": 78
+   },
+   {
+    "name": "Dreaming Quarterstaff",
+    "dropLevel": 78
+   },
+   {
+    "name": "Aegis Quarterstaff",
+    "dropLevel": 79
+   }
+  ],
+  "Quest Item": [
+   {
+    "name": "Asinia&#039;s Memorial Key Piece",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blank Rune",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blank Tattoo of Ngamahu",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blank Tattoo of Tasalio",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blank Tattoo of Tawhoa",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blue Mushroom",
+    "dropLevel": 1
+   },
+   {
+    "name": "Boat Charter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Book of Specialisation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Breachstone",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brittle Arm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Candlemass&#039; Essence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chimeral Inscribed Ultimatum",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cold Tattoo of Tasalio",
+    "dropLevel": 1
+   },
+   {
+    "name": "Corpse-snake Venom",
+    "dropLevel": 1
+   },
+   {
+    "name": "Count Lachlann&#039;s Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dexterity Tattoo of Tawhoa",
+    "dropLevel": 1
+   },
+   {
+    "name": "Draven&#039;s Memorial Key Piece",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elegant Idol",
+    "dropLevel": 1
+   },
+   {
+    "name": "Exceptional Idol",
+    "dropLevel": 1
+   },
+   {
+    "name": "Exquisite Idol",
+    "dropLevel": 1
+   },
+   {
+    "name": "Final Letter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fire Tattoo of Ngamahu",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frayed Cloth",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frayed Map Piece",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gembloom Skull",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gemcrust Skull",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gemrot Skull",
+    "dropLevel": 1
+   },
+   {
+    "name": "Glorious Idol",
+    "dropLevel": 1
+   },
+   {
+    "name": "Golden Idol",
+    "dropLevel": 1
+   },
+   {
+    "name": "Grand Idol",
+    "dropLevel": 1
+   },
+   {
+    "name": "Green Mushroom",
+    "dropLevel": 1
+   },
+   {
+    "name": "Head of the Winter Wolf",
+    "dropLevel": 1
+   },
+   {
+    "name": "Humming Pearl",
+    "dropLevel": 1
+   },
+   {
+    "name": "Icy Tusks",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ignagduk&#039;s Ghastly Spear",
+    "dropLevel": 1
+   },
+   {
+    "name": "Intelligence Tattoo of Tasalio",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kabala Clan Relic",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kachelofen/Quest Item Page Template",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kaom&#039;s Lesson",
+    "dropLevel": 1
+   },
+   {
+    "name": "Large Soul Core",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Tattoo of Tawhoa",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mastodon Tusks",
+    "dropLevel": 1
+   },
+   {
+    "name": "Medved&#039;s Boon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mist-shrouded Tome",
+    "dropLevel": 1
+   },
+   {
+    "name": "Molten One&#039;s Gift",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mossy Arm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Olroth&#039;s Boon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ragged Cloth",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ragged Map Piece",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rakiata&#039;s Lesson",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rangeen&#039;s Barya",
+    "dropLevel": 1
+   },
+   {
+    "name": "Raven&#039;s Reflection",
+    "dropLevel": 1
+   },
+   {
+    "name": "Red Mushroom",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ripped Map Piece",
+    "dropLevel": 1
+   },
+   {
+    "name": "Runed Girdle",
+    "dropLevel": 1
+   },
+   {
+    "name": "Runed Guard",
+    "dropLevel": 1
+   },
+   {
+    "name": "Runed Skull Cap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Runed Spikes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sacrificial Dagger",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sacrificial Heart",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shark Fin",
+    "dropLevel": 1
+   },
+   {
+    "name": "Silver Coin",
+    "dropLevel": 1
+   },
+   {
+    "name": "Smithing Tools",
+    "dropLevel": 1
+   },
+   {
+    "name": "Strength Tattoo of Ngamahu",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sun Clan Relic",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tangled Torso",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tattoo of Hinekora",
+    "dropLevel": 1
+   },
+   {
+    "name": "Temple Door Idol",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Essence of Water",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Flame Core",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Flame Ruby",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Hammer of Kamasa",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Head of Vruun",
+    "dropLevel": 1
+   },
+   {
+    "name": "The Horn of the Vastiri",
+    "dropLevel": 1
+   },
+   {
+    "name": "Torn Map Piece",
+    "dropLevel": 1
+   },
+   {
+    "name": "Uhtred&#039;s Boon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Una&#039;s Lute",
+    "dropLevel": 1
+   },
+   {
+    "name": "Venom Draught of Clarity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Venom Draught of Stone",
+    "dropLevel": 1
+   },
+   {
+    "name": "Venom Draught of the Veil",
+    "dropLevel": 1
+   },
+   {
+    "name": "Verisium Ingots",
+    "dropLevel": 1
+   },
+   {
+    "name": "Verisium Spikes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vial of Sacred Water",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vorana&#039;s Boon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Warden&#039;s Ledger",
+    "dropLevel": 1
+   },
+   {
+    "name": "Yoon&#039;s Barya",
+    "dropLevel": 1
+   },
+   {
+    "name": "Balbala&#039;s Barya",
+    "dropLevel": 22
+   },
+   {
+    "name": "Blank Greater Rune",
+    "dropLevel": 52
+   },
+   {
+    "name": "Depleted Mana Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Infused Mana Rune",
+    "dropLevel": 65
+   },
+   {
+    "name": "Journey to the East",
+    "dropLevel": 65
+   },
+   {
+    "name": "Makoru&#039;s Logbook",
+    "dropLevel": 65
+   },
+   {
+    "name": "Olroth&#039;s Logbook",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uhtred&#039;s Logbook",
+    "dropLevel": 65
+   },
+   {
+    "name": "Vorana&#039;s Logbook",
+    "dropLevel": 65
+   }
+  ],
+  "Quiver": [
+   {
+    "name": "Broadhead Quiver",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fire Quiver",
+    "dropLevel": 8
+   },
+   {
+    "name": "Sacral Quiver",
+    "dropLevel": 16
+   },
+   {
+    "name": "Two-Point Quiver",
+    "dropLevel": 24
+   },
+   {
+    "name": "Blunt Quiver",
+    "dropLevel": 33
+   },
+   {
+    "name": "Toxic Quiver",
+    "dropLevel": 39
+   },
+   {
+    "name": "Serrated Quiver",
+    "dropLevel": 44
+   },
+   {
+    "name": "Primed Quiver",
+    "dropLevel": 51
+   },
+   {
+    "name": "Penetrating Quiver",
+    "dropLevel": 55
+   },
+   {
+    "name": "Volant Quiver",
+    "dropLevel": 61
+   },
+   {
+    "name": "Visceral Quiver",
+    "dropLevel": 65
+   }
+  ],
+  "Relic": [
+   {
+    "name": "Amphora Relic",
+    "dropLevel": 1
+   },
+   {
+    "name": "Seal Relic",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tapestry Relic",
+    "dropLevel": 1
+   },
+   {
+    "name": "Urn Relic",
+    "dropLevel": 1
+   },
+   {
+    "name": "Incense Relic",
+    "dropLevel": 65
+   },
+   {
+    "name": "Vase Relic",
+    "dropLevel": 65
+   },
+   {
+    "name": "Coffer Relic",
+    "dropLevel": 78
+   }
+  ],
+  "Ring": [
+   {
+    "name": "Dusk Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gloam Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Iron Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lazuli Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Penumbra Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tenebrous Ring",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ruby Ring",
+    "dropLevel": 8
+   },
+   {
+    "name": "Sapphire Ring",
+    "dropLevel": 12
+   },
+   {
+    "name": "Topaz Ring",
+    "dropLevel": 16
+   },
+   {
+    "name": "Amethyst Ring",
+    "dropLevel": 20
+   },
+   {
+    "name": "Emerald Ring",
+    "dropLevel": 26
+   },
+   {
+    "name": "Pearl Ring",
+    "dropLevel": 32
+   },
+   {
+    "name": "Prismatic Ring",
+    "dropLevel": 35
+   },
+   {
+    "name": "Breach Ring",
+    "dropLevel": 40
+   },
+   {
+    "name": "Gold Ring",
+    "dropLevel": 40
+   },
+   {
+    "name": "Grasping Ring",
+    "dropLevel": 40
+   },
+   {
+    "name": "Kinetic Ring",
+    "dropLevel": 40
+   },
+   {
+    "name": "Mnemonic Ring",
+    "dropLevel": 40
+   },
+   {
+    "name": "Refined Breach Ring",
+    "dropLevel": 40
+   },
+   {
+    "name": "Vitalic Ring",
+    "dropLevel": 40
+   },
+   {
+    "name": "Unset Ring",
+    "dropLevel": 44
+   },
+   {
+    "name": "Oneiric Ring",
+    "dropLevel": 47
+   },
+   {
+    "name": "Biostatic Ring",
+    "dropLevel": 52
+   }
+  ],
+  "Sceptre": [
+   {
+    "name": "Rattling Sceptre",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stoic Sceptre",
+    "dropLevel": 3
+   },
+   {
+    "name": "Omen Sceptre",
+    "dropLevel": 16
+   },
+   {
+    "name": "Shrine Sceptre",
+    "dropLevel": 24
+   },
+   {
+    "name": "Wrath Sceptre",
+    "dropLevel": 47
+   }
+  ],
+  "Shield": [
+   {
+    "name": "Blazon Crest Shield",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hardwood Targe",
+    "dropLevel": 1
+   },
+   {
+    "name": "Splintered Tower Shield",
+    "dropLevel": 1
+   },
+   {
+    "name": "Painted Tower Shield",
+    "dropLevel": 6
+   },
+   {
+    "name": "Sigil Crest Shield",
+    "dropLevel": 7
+   },
+   {
+    "name": "Pelage Targe",
+    "dropLevel": 8
+   },
+   {
+    "name": "Braced Tower Shield",
+    "dropLevel": 12
+   },
+   {
+    "name": "Barricade Tower Shield",
+    "dropLevel": 16
+   },
+   {
+    "name": "Emblem Crest Shield",
+    "dropLevel": 16
+   },
+   {
+    "name": "Studded Targe",
+    "dropLevel": 16
+   },
+   {
+    "name": "Effigial Tower Shield",
+    "dropLevel": 21
+   },
+   {
+    "name": "Crescent Targe",
+    "dropLevel": 26
+   },
+   {
+    "name": "Jingling Crest Shield",
+    "dropLevel": 28
+   },
+   {
+    "name": "Rampart Tower Shield",
+    "dropLevel": 28
+   },
+   {
+    "name": "Chiseled Targe",
+    "dropLevel": 33
+   },
+   {
+    "name": "Heraldric Tower Shield",
+    "dropLevel": 33
+   },
+   {
+    "name": "Sectarian Crest Shield",
+    "dropLevel": 33
+   },
+   {
+    "name": "Omen Crest Shield",
+    "dropLevel": 36
+   },
+   {
+    "name": "Stone Tower Shield",
+    "dropLevel": 36
+   },
+   {
+    "name": "Feathered Targe",
+    "dropLevel": 37
+   },
+   {
+    "name": "Crucible Tower Shield",
+    "dropLevel": 45
+   },
+   {
+    "name": "Wayward Crest Shield",
+    "dropLevel": 45
+   },
+   {
+    "name": "Stratified Targe",
+    "dropLevel": 46
+   },
+   {
+    "name": "Ancestor Tower Shield",
+    "dropLevel": 50
+   },
+   {
+    "name": "Seer Crest Shield",
+    "dropLevel": 50
+   },
+   {
+    "name": "Carved Targe",
+    "dropLevel": 51
+   },
+   {
+    "name": "Bulwark Tower Shield",
+    "dropLevel": 54
+   },
+   {
+    "name": "Dekharan Crest Shield",
+    "dropLevel": 54
+   },
+   {
+    "name": "Polished Targe",
+    "dropLevel": 54
+   },
+   {
+    "name": "Noble Tower Shield",
+    "dropLevel": 59
+   },
+   {
+    "name": "Quartered Crest Shield",
+    "dropLevel": 59
+   },
+   {
+    "name": "Stone Targe",
+    "dropLevel": 59
+   },
+   {
+    "name": "Goldworked Tower Shield",
+    "dropLevel": 61
+   },
+   {
+    "name": "Avian Targe",
+    "dropLevel": 62
+   },
+   {
+    "name": "Glowering Crest Shield",
+    "dropLevel": 62
+   },
+   {
+    "name": "Intricate Crest Shield",
+    "dropLevel": 65
+   },
+   {
+    "name": "Mammoth Targe",
+    "dropLevel": 65
+   },
+   {
+    "name": "Royal Tower Shield",
+    "dropLevel": 65
+   },
+   {
+    "name": "Baroque Targe",
+    "dropLevel": 70
+   },
+   {
+    "name": "Fortress Tower Shield",
+    "dropLevel": 70
+   },
+   {
+    "name": "Sekheman Crest Shield",
+    "dropLevel": 70
+   },
+   {
+    "name": "Soaring Targe",
+    "dropLevel": 75
+   },
+   {
+    "name": "Vaal Crest Shield",
+    "dropLevel": 75
+   },
+   {
+    "name": "Vaal Tower Shield",
+    "dropLevel": 75
+   },
+   {
+    "name": "Blacksteel Crest Shield",
+    "dropLevel": 80
+   },
+   {
+    "name": "Golden Targe",
+    "dropLevel": 80
+   },
+   {
+    "name": "Tawhoan Tower Shield",
+    "dropLevel": 80
+   }
+  ],
+  "Skill Gem": [
+   {
+    "name": "Alchemist&#039;s Boon",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancestral Cry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Animus Exchange",
+    "dropLevel": 1
+   },
+   {
+    "name": "Animus Splinters",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arc",
+    "dropLevel": 1
+   },
+   {
+    "name": "Archmage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arctic Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arctic Howl",
+    "dropLevel": 1
+   },
+   {
+    "name": "Armour Breaker",
+    "dropLevel": 1
+   },
+   {
+    "name": "Armour Piercing Rounds",
+    "dropLevel": 1
+   },
+   {
+    "name": "Artillery Ballista",
+    "dropLevel": 1
+   },
+   {
+    "name": "Attrition",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ball Lightning",
+    "dropLevel": 1
+   },
+   {
+    "name": "Barkskin",
+    "dropLevel": 1
+   },
+   {
+    "name": "Barrage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Berserk",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bind Spectre",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bitter Dead",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blade Conduit",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blink",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blood Hunt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodhound&#039;s Mark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bone Cage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bone Offering",
+    "dropLevel": 1
+   },
+   {
+    "name": "Boneshatter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bonestorm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bow Shot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Briarpatch",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charge Regulation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charged Staff",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cluster Grenade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Combat Frenzy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Comet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Conductive Runes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Contagion",
+    "dropLevel": 1
+   },
+   {
+    "name": "Convalescence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cross Slash",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cull The Weak",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dark Effigy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Defiance Banner",
+    "dropLevel": 1
+   },
+   {
+    "name": "Despair",
+    "dropLevel": 1
+   },
+   {
+    "name": "Detonate Dead",
+    "dropLevel": 1
+   },
+   {
+    "name": "Detonate Living",
+    "dropLevel": 1
+   },
+   {
+    "name": "Detonating Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Devour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Disengage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dread Banner",
+    "dropLevel": 1
+   },
+   {
+    "name": "Earthquake",
+    "dropLevel": 1
+   },
+   {
+    "name": "Earthshatter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Electrocuting Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Conflux",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Sundering",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Weakness",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ember Fusillade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Emergency Reload",
+    "dropLevel": 1
+   },
+   {
+    "name": "Enfeeble",
+    "dropLevel": 1
+   },
+   {
+    "name": "Engage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Entangle",
+    "dropLevel": 1
+   },
+   {
+    "name": "Escape Shot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence Drain",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eternal March",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eternal Rage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ethereal Knives",
+    "dropLevel": 1
+   },
+   {
+    "name": "Explosive Grenade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Explosive Shot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Explosive Spear",
+    "dropLevel": 1
+   },
+   {
+    "name": "Explosive Transmutation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eye of Winter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Falling Thunder",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fangs of Frost",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fireball",
+    "dropLevel": 1
+   },
+   {
+    "name": "Firestorm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Flame Breath",
+    "dropLevel": 1
+   },
+   {
+    "name": "Flame Wall",
+    "dropLevel": 1
+   },
+   {
+    "name": "Flameblast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Flash Grenade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Flicker Strike",
+    "dropLevel": 1
+   },
+   {
+    "name": "Forge Hammer",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fortifying Cry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fragmentation Rounds",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fragments Of The Past",
+    "dropLevel": 1
+   },
+   {
+    "name": "Freezing Mark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Freezing Salvo",
+    "dropLevel": 1
+   },
+   {
+    "name": "Freezing Trap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frost Bomb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frost Darts",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frost Wall",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frostbolt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frostflame Nova",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frozen Locus",
+    "dropLevel": 1
+   },
+   {
+    "name": "Furious Slam",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fury of the Mountain",
+    "dropLevel": 1
+   },
+   {
+    "name": "Galvanic Shards",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gas Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gas Grenade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gathering Storm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ghost Dance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Glacial Bolt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Glacial Cascade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Glacial Lance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Grim Feast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Grim Pillars",
+    "dropLevel": 1
+   },
+   {
+    "name": "Haemorrhage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hailstorm Rounds",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hammer of the Gods",
+    "dropLevel": 1
+   },
+   {
+    "name": "Herald of Ash",
+    "dropLevel": 1
+   },
+   {
+    "name": "Herald of Blood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Herald of Ice",
+    "dropLevel": 1
+   },
+   {
+    "name": "Herald of Plague",
+    "dropLevel": 1
+   },
+   {
+    "name": "Herald of Thunder",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hexblast",
+    "dropLevel": 1
+   },
+   {
+    "name": "High Velocity Rounds",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hollow Shell",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice Nova",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice Shards",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice Shot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice Strike",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice-Tipped Arrows",
+    "dropLevel": 1
+   },
+   {
+    "name": "Incendiary Shot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Incinerate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Infernal Cry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Intimidate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Iron Ward",
+    "dropLevel": 1
+   },
+   {
+    "name": "Killing Palm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Leap Slam",
+    "dropLevel": 1
+   },
+   {
+    "name": "Leylines",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Conduit",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Rod",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Spear",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Warp",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lingering Illusion",
+    "dropLevel": 1
+   },
+   {
+    "name": "Living Bomb",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lunar Assault",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lunar Blessing",
+    "dropLevel": 1
+   },
+   {
+    "name": "Magma Barrier",
+    "dropLevel": 1
+   },
+   {
+    "name": "Magnetic Salvo",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mana Remnants",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mana Tempest",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mantra of Destruction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Molten Blast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Oil Barrage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Oil Grenade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Orb of Storms",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overwhelming Presence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pain Offering",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfect Strike",
+    "dropLevel": 1
+   },
+   {
+    "name": "Permafrost Bolts",
+    "dropLevel": 1
+   },
+   {
+    "name": "Plague Bearer",
+    "dropLevel": 1
+   },
+   {
+    "name": "Plasma Blast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Poisonburst Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Powered by Verisium",
+    "dropLevel": 1
+   },
+   {
+    "name": "Primal Strikes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Profane Ritual",
+    "dropLevel": 1
+   },
+   {
+    "name": "Raging Spirits",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rain of Arrows",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rain of Blades",
+    "dropLevel": 1
+   },
+   {
+    "name": "Raise Shield",
+    "dropLevel": 1
+   },
+   {
+    "name": "Raise Zombie",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rake",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rampage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rapid Assault",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rapid Shot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ravenous Swarm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Remnants of Kalguur",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rending Dash",
+    "dropLevel": 1
+   },
+   {
+    "name": "Repulsion",
+    "dropLevel": 1
+   },
+   {
+    "name": "Resonating Shield",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rhoa Mount",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rolling Magma",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rolling Slam",
+    "dropLevel": 1
+   },
+   {
+    "name": "Runic Reprieve",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sacrifice",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sand Blink",
+    "dropLevel": 1
+   },
+   {
+    "name": "Savage Fury",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scavenged Plating",
+    "dropLevel": 1
+   },
+   {
+    "name": "Seismic Cry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shard Scavenger",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shattering Palm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shield Charge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shield Wall",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shockburst Rounds",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shockchain Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shockwave Totem",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shroud",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siege Ballista",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siege Cascade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siphon Elements",
+    "dropLevel": 1
+   },
+   {
+    "name": "Siphoning Strike",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skeletal Arsonist",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skeletal Brute",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skeletal Cleric",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skeletal Frost Mage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skeletal Reaver",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skeletal Sniper",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skeletal Storm Mage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skyfall",
+    "dropLevel": 1
+   },
+   {
+    "name": "Smash to Smithereens",
+    "dropLevel": 1
+   },
+   {
+    "name": "Snap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Snipe",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sniper&#039;s Mark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Soul Offering",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spear of Solaris",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spearfield",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spiral Volley",
+    "dropLevel": 1
+   },
+   {
+    "name": "Staggering Palm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stampede",
+    "dropLevel": 1
+   },
+   {
+    "name": "Storm Lance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Storm Wave",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stormblast Bolts",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stormcaller Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sunder",
+    "dropLevel": 1
+   },
+   {
+    "name": "Supercharged Slam",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tame Beast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tempest Bell",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tempest Flurry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Temporal Chains",
+    "dropLevel": 1
+   },
+   {
+    "name": "Thrashing Vines",
+    "dropLevel": 1
+   },
+   {
+    "name": "Thunderous Leap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Thunderstorm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Time of Need",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tornado",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tornado Shot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Toxic Domain",
+    "dropLevel": 1
+   },
+   {
+    "name": "Toxic Growth",
+    "dropLevel": 1
+   },
+   {
+    "name": "Trail of Caltrops",
+    "dropLevel": 1
+   },
+   {
+    "name": "Trinity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Triskelion Cascade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Twister",
+    "dropLevel": 1
+   },
+   {
+    "name": "Unearth",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vaulting Impact",
+    "dropLevel": 1
+   },
+   {
+    "name": "Verisium Manifestations",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vine Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Viper Strike",
+    "dropLevel": 1
+   },
+   {
+    "name": "Volcanic Fissure",
+    "dropLevel": 1
+   },
+   {
+    "name": "Volcano",
+    "dropLevel": 1
+   },
+   {
+    "name": "Voltaic Barrier",
+    "dropLevel": 1
+   },
+   {
+    "name": "Voltaic Grenade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Voltaic Mark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vulnerability",
+    "dropLevel": 1
+   },
+   {
+    "name": "Walking Calamity",
+    "dropLevel": 1
+   },
+   {
+    "name": "War Banner",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wardbound Minions",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wave of Frost",
+    "dropLevel": 1
+   },
+   {
+    "name": "Whirling Assault",
+    "dropLevel": 1
+   },
+   {
+    "name": "Whirling Slash",
+    "dropLevel": 1
+   },
+   {
+    "name": "Whirlwind Lance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wind Blast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wind Dancer",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wind Serpent&#039;s Fury",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wing Blast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Withering Presence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wolf Pack",
+    "dropLevel": 1
+   }
+  ],
+  "Spear": [
+   {
+    "name": "Hardwood Spear",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ironhead Spear",
+    "dropLevel": 5
+   },
+   {
+    "name": "Hunting Spear",
+    "dropLevel": 10
+   },
+   {
+    "name": "Winged Spear",
+    "dropLevel": 16
+   },
+   {
+    "name": "War Spear",
+    "dropLevel": 21
+   },
+   {
+    "name": "Forked Spear",
+    "dropLevel": 26
+   },
+   {
+    "name": "Barbed Spear",
+    "dropLevel": 33
+   },
+   {
+    "name": "Broad Spear",
+    "dropLevel": 40
+   },
+   {
+    "name": "Crossblade Spear",
+    "dropLevel": 45
+   },
+   {
+    "name": "Seaglass Spear",
+    "dropLevel": 51
+   },
+   {
+    "name": "Branched Spear",
+    "dropLevel": 54
+   },
+   {
+    "name": "Jagged Spear",
+    "dropLevel": 59
+   },
+   {
+    "name": "Helix Spear",
+    "dropLevel": 65
+   },
+   {
+    "name": "Orichalcum Spear",
+    "dropLevel": 67
+   },
+   {
+    "name": "Soaring Spear",
+    "dropLevel": 70
+   },
+   {
+    "name": "Pronged Spear",
+    "dropLevel": 72
+   },
+   {
+    "name": "Guardian Spear",
+    "dropLevel": 75
+   },
+   {
+    "name": "Spiked Spear",
+    "dropLevel": 77
+   },
+   {
+    "name": "Stalking Spear",
+    "dropLevel": 77
+   },
+   {
+    "name": "Akoyan Spear",
+    "dropLevel": 78
+   },
+   {
+    "name": "Flying Spear",
+    "dropLevel": 78
+   },
+   {
+    "name": "Grand Spear",
+    "dropLevel": 79
+   }
+  ],
+  "Staff": [
+   {
+    "name": "Ashen Staff",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gelid Staff",
+    "dropLevel": 2
+   },
+   {
+    "name": "Voltaic Staff",
+    "dropLevel": 2
+   },
+   {
+    "name": "Pyrophyte Staff",
+    "dropLevel": 16
+   },
+   {
+    "name": "Chiming Staff",
+    "dropLevel": 22
+   },
+   {
+    "name": "Reaping Staff",
+    "dropLevel": 36
+   },
+   {
+    "name": "Roaring Staff",
+    "dropLevel": 46
+   },
+   {
+    "name": "Paralysing Staff",
+    "dropLevel": 49
+   },
+   {
+    "name": "Sanctified Staff",
+    "dropLevel": 54
+   }
+  ],
+  "Support Gem": [
+   {
+    "name": "Abiding Hex",
+    "dropLevel": 1
+   },
+   {
+    "name": "Accelerated Growth I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Acrimony",
+    "dropLevel": 1
+   },
+   {
+    "name": "Acute Affliction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Adhesive Grenades I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Adhesive Grenades II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Advancing Storm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Aftershock I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Aftershock II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ambrosia I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ambrosia II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ammo Conservation I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ammo Conservation II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancestral Call I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancestral Call II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancestral Crescendo",
+    "dropLevel": 1
+   },
+   {
+    "name": "Arcane Surge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Armour Demolisher I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Armour Demolisher II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Armour Explosion",
+    "dropLevel": 1
+   },
+   {
+    "name": "Astral Projection",
+    "dropLevel": 1
+   },
+   {
+    "name": "Barbs I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Barbs II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Battershout",
+    "dropLevel": 1
+   },
+   {
+    "name": "Behead I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Behead II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bidding I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bidding II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Biting Frost I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Biting Frost II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blazing Critical",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blinding Potency",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bone Shrapnel",
+    "dropLevel": 1
+   },
+   {
+    "name": "Boundless Energy I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Boundless Energy II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bounty I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brambleslam",
+    "dropLevel": 1
+   },
+   {
+    "name": "Break Posture",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brink I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brink II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brittle Armour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brutality I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brutality II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Burgeon I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Burgeon II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Burning Inscription",
+    "dropLevel": 1
+   },
+   {
+    "name": "Burst Nova",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bursting Plague",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cadence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Caltrops",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cannibalism I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cannibalism II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Catalysing Elements",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chain I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chain II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chain III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chaos Attunement",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chaos Mastery",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chaotic Freeze",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charge Inhibitor",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charge Profusion I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charge Profusion II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charged Mark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charged Shots I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charged Shots II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charged Sparks",
+    "dropLevel": 1
+   },
+   {
+    "name": "Clarity I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Clarity II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Clash",
+    "dropLevel": 1
+   },
+   {
+    "name": "Close Combat I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Close Combat II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cold Attunement",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cold Exposure",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cold Mastery",
+    "dropLevel": 1
+   },
+   {
+    "name": "Combo Finisher I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Combo Finisher II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Compressed Duration I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Compressed Duration II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Concentrated Area",
+    "dropLevel": 1
+   },
+   {
+    "name": "Concoct I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Concoct II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Concussive Runes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Concussive Spells",
+    "dropLevel": 1
+   },
+   {
+    "name": "Considered Casting",
+    "dropLevel": 1
+   },
+   {
+    "name": "Controlled Destruction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Controlled Hazard",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cool Headed",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cooldown Recovery I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cooldown Recovery II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Corpse Conservation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Corrosion",
+    "dropLevel": 1
+   },
+   {
+    "name": "Corrupting Cry I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Corrupting Cry II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Coursing Current",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crater",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crazed Minions",
+    "dropLevel": 1
+   },
+   {
+    "name": "Creeping Chill",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crescendo I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crescendo II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Crystalline Shards",
+    "dropLevel": 1
+   },
+   {
+    "name": "Culling Strike I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Culling Strike II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Culmination I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Culmination II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cursed Ground",
+    "dropLevel": 1
+   },
+   {
+    "name": "Danse Macabre",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deadly Herald",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deadly Poison I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deadly Poison II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deadly Resolve",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deathmarch",
+    "dropLevel": 1
+   },
+   {
+    "name": "Decaying Hex",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deep Cuts I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deep Cuts II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deep Freeze",
+    "dropLevel": 1
+   },
+   {
+    "name": "Defy I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Defy II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Delayed Gratification",
+    "dropLevel": 1
+   },
+   {
+    "name": "Delayed Reaction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deliberation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Derange",
+    "dropLevel": 1
+   },
+   {
+    "name": "Direstrike I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Direstrike II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Double Barrel I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Double Barrel II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Double Barrel III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Drain Ailments",
+    "dropLevel": 1
+   },
+   {
+    "name": "Durability",
+    "dropLevel": 1
+   },
+   {
+    "name": "Echoing Cry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Efficiency I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Efficiency II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Electrocute",
+    "dropLevel": 1
+   },
+   {
+    "name": "Electromagnetism",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Armament I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Armament II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Army",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Conflux",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Discharge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Focus",
+    "dropLevel": 1
+   },
+   {
+    "name": "Embitter",
+    "dropLevel": 1
+   },
+   {
+    "name": "Encroaching Ground",
+    "dropLevel": 1
+   },
+   {
+    "name": "Enduring Impact I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Enduring Impact II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Energy Capacitor",
+    "dropLevel": 1
+   },
+   {
+    "name": "Energy Retention",
+    "dropLevel": 1
+   },
+   {
+    "name": "Enraged Warcry I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Enraged Warcry II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Escalating Poison",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence Harvest",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eternal Flame I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eternal Flame II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eternal Mark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Execute I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Execute II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Execute III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Expand",
+    "dropLevel": 1
+   },
+   {
+    "name": "Expanse",
+    "dropLevel": 1
+   },
+   {
+    "name": "Exploit Weakness",
+    "dropLevel": 1
+   },
+   {
+    "name": "Exposing Cry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Extraction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fan The Flames I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fan The Flames II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Feeding Frenzy I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Feeding Frenzy II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fiery Death",
+    "dropLevel": 1
+   },
+   {
+    "name": "Find Weakness",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fire Attunement",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fire Exposure",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fire Mastery",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fist Of Kalguur",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fist of War I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fist of War II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fist of War III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fluke",
+    "dropLevel": 1
+   },
+   {
+    "name": "Focused Curse",
+    "dropLevel": 1
+   },
+   {
+    "name": "Font of Blood",
+    "dropLevel": 1
+   },
+   {
+    "name": "Font of Mana",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fork",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fortress I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fortress II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Freeze",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frenzied Riposte",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fresh Clip I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frost Nexus",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frostfire",
+    "dropLevel": 1
+   },
+   {
+    "name": "Frozen Spite",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gambleshot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Glacier",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gorge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Haemocrystals",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hardy Totems I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hardy Totems II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmonic Remnants I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Harmonic Remnants II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Healing Runes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heavy Projectiles I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heavy Projectiles II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heavy Swing",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heft",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heightened Accuracy I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heightened Accuracy II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heightened Charges",
+    "dropLevel": 1
+   },
+   {
+    "name": "Heightened Curse",
+    "dropLevel": 1
+   },
+   {
+    "name": "Herbalism I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Herbalism II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hex Bloom",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hit and Run",
+    "dropLevel": 1
+   },
+   {
+    "name": "Holy Descent",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hourglass",
+    "dropLevel": 1
+   },
+   {
+    "name": "Hulking Minions",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice Bite I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice Bite II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Icicle",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ignite I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ignite II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ignite III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Immolate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Impact Shockwave",
+    "dropLevel": 1
+   },
+   {
+    "name": "Impale",
+    "dropLevel": 1
+   },
+   {
+    "name": "Impending Doom",
+    "dropLevel": 1
+   },
+   {
+    "name": "Infernal Legion I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Infernal Legion II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Inferno",
+    "dropLevel": 1
+   },
+   {
+    "name": "Innervate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Intense Agony",
+    "dropLevel": 1
+   },
+   {
+    "name": "Jagged Ground I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Knockback",
+    "dropLevel": 1
+   },
+   {
+    "name": "Last Gasp",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lasting Shock",
+    "dropLevel": 1
+   },
+   {
+    "name": "Life Drain",
+    "dropLevel": 1
+   },
+   {
+    "name": "Life Leech I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Life Leech II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Life Leech III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lifetap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Attunement",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Exposure",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lightning Mastery",
+    "dropLevel": 1
+   },
+   {
+    "name": "Living Lightning I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Living Lightning II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Long Fuse I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Long Fuse II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Longshot I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Longshot II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Loyalty",
+    "dropLevel": 1
+   },
+   {
+    "name": "Magnified Area I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Magnified Area II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Maim",
+    "dropLevel": 1
+   },
+   {
+    "name": "Malignant Growth",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mana Flare",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mana Leech",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mark for Death I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mark for Death II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mark of Siphoning I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mark of Siphoning II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Master&#039;s Will",
+    "dropLevel": 1
+   },
+   {
+    "name": "Measured Ammo Conservation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Meat Shield I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Meat Shield II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Minion Instability",
+    "dropLevel": 1
+   },
+   {
+    "name": "Minion Mastery",
+    "dropLevel": 1
+   },
+   {
+    "name": "Minion Pact I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Minion Pact II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Minion Splash I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Minion Splash II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mobility",
+    "dropLevel": 1
+   },
+   {
+    "name": "Momentum",
+    "dropLevel": 1
+   },
+   {
+    "name": "Multishot I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Multishot II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Muster",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mysticism I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Mysticism II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Neural Overload",
+    "dropLevel": 1
+   },
+   {
+    "name": "Nimble Reload",
+    "dropLevel": 1
+   },
+   {
+    "name": "Nova Projectiles I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Opening Move",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overabundance I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overabundance II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overamplification",
+    "dropLevel": 1
+   },
+   {
+    "name": "Payload",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfected Endurance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perfection",
+    "dropLevel": 1
+   },
+   {
+    "name": "Perpetual Charge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Persistent Ground I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Persistent Ground II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pervasive Profanity",
+    "dropLevel": 1
+   },
+   {
+    "name": "Phasing",
+    "dropLevel": 1
+   },
+   {
+    "name": "Physical Mastery",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pierce I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pierce II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pierce III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pin I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Poison Spores",
+    "dropLevel": 1
+   },
+   {
+    "name": "Polar Sparks",
+    "dropLevel": 1
+   },
+   {
+    "name": "Potent Exposure",
+    "dropLevel": 1
+   },
+   {
+    "name": "Practical Magic I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Practiced Combo",
+    "dropLevel": 1
+   },
+   {
+    "name": "Precision I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Precision II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Profanity I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Projectile Acceleration I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Projectile Acceleration III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Prolonged Duration I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Prolonged Duration II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Punch Through",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pure Brutality",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pursuit I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pursuit II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pursuit III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Quill Burst",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rage I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rage II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rage III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rageforged I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rageforged II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Raging Cry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rapid Attacks I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rapid Attacks II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rapid Casting I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rapid Casting II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rapid Casting III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rapid Clip",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rearm I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rearm II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Refraction I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Refraction II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Relentless Stun",
+    "dropLevel": 1
+   },
+   {
+    "name": "Remnant Potency I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Remnant Resonance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Retaliate I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Retaliate II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Retreat I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Retreat II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Retreat III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ricochet I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ricochet II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ricochet III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rip",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rising Tempest",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ritualistic Curse",
+    "dropLevel": 1
+   },
+   {
+    "name": "Runeforged Blades",
+    "dropLevel": 1
+   },
+   {
+    "name": "Runic Extraction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Runic Infusion",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rupture",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sacrificial Lamb I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sacrificial Lamb II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sacrificial Offering",
+    "dropLevel": 1
+   },
+   {
+    "name": "Salvo",
+    "dropLevel": 1
+   },
+   {
+    "name": "Scouring Flame",
+    "dropLevel": 1
+   },
+   {
+    "name": "Searing Flame I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Searing Flame II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Second Wind I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Second Wind II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Second Wind III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Seismic Upheaval",
+    "dropLevel": 1
+   },
+   {
+    "name": "Selfless Remnants",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shock",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shock Conduction",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shocking Leap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Short Fuse I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Short Fuse II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skittering Stone I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skittering Stone II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Slow Potency",
+    "dropLevel": 1
+   },
+   {
+    "name": "Soul Drain",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spectral Volley",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spell Cascade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spell Echo",
+    "dropLevel": 1
+   },
+   {
+    "name": "Splinter Totem I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Splinter Totem II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Static Shocks",
+    "dropLevel": 1
+   },
+   {
+    "name": "Steadfast I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Steadfast II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stoicism I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stoicism II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stomping Ground",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stormfire",
+    "dropLevel": 1
+   },
+   {
+    "name": "Streamlined Rounds",
+    "dropLevel": 1
+   },
+   {
+    "name": "Strong Hearted",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stun I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stun II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Subjugation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Supercritical",
+    "dropLevel": 1
+   },
+   {
+    "name": "Surprise Attack",
+    "dropLevel": 1
+   },
+   {
+    "name": "Swift Affliction I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Swift Affliction II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tear",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tectonic Ground",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tectonic Slams",
+    "dropLevel": 1
+   },
+   {
+    "name": "Thornskin I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Thornskin II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Thrill of the Kill I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Thrill of the Kill II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tireless",
+    "dropLevel": 1
+   },
+   {
+    "name": "Unleash",
+    "dropLevel": 1
+   },
+   {
+    "name": "Upheaval I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Urgent Totems I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Urgent Totems II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vanguard I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vanguard II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Verglas",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vitality I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vitality II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Volcanic Eruption",
+    "dropLevel": 1
+   },
+   {
+    "name": "Volt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Warm Blooded",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wildfire",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wildshards I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wildshards II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Window of Opportunity I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Window of Opportunity II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Withering Touch",
+    "dropLevel": 1
+   },
+   {
+    "name": "Zarokh&#039;s Revolt",
+    "dropLevel": 1
+   },
+   {
+    "name": "Zenith I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Zenith II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Amanamu&#039;s Tithe",
+    "dropLevel": 25
+   },
+   {
+    "name": "Kulemak&#039;s Dominion",
+    "dropLevel": 25
+   },
+   {
+    "name": "Kurgal&#039;s Leash",
+    "dropLevel": 25
+   },
+   {
+    "name": "Atziri&#039;s Communion",
+    "dropLevel": 52
+   },
+   {
+    "name": "Ahn&#039;s Citadel",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ailith&#039;s Chimes",
+    "dropLevel": 65
+   },
+   {
+    "name": "Arakaali&#039;s Lust",
+    "dropLevel": 65
+   },
+   {
+    "name": "Arbiter&#039;s Ignition",
+    "dropLevel": 65
+   },
+   {
+    "name": "Arbiter&#039;s Reach",
+    "dropLevel": 65
+   },
+   {
+    "name": "Arjun&#039;s Medal",
+    "dropLevel": 65
+   },
+   {
+    "name": "Atalui&#039;s Bloodletting",
+    "dropLevel": 65
+   },
+   {
+    "name": "Atziri&#039;s Allure",
+    "dropLevel": 65
+   },
+   {
+    "name": "Atziri&#039;s Impatience",
+    "dropLevel": 65
+   },
+   {
+    "name": "Bhatair&#039;s Vengeance",
+    "dropLevel": 65
+   },
+   {
+    "name": "Breachlord&#039;s Amalgam",
+    "dropLevel": 65
+   },
+   {
+    "name": "Breachlord&#039;s Rift",
+    "dropLevel": 65
+   },
+   {
+    "name": "Cirel&#039;s Cultivation",
+    "dropLevel": 65
+   },
+   {
+    "name": "Daresso&#039;s Passion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Dialla&#039;s Desire",
+    "dropLevel": 65
+   },
+   {
+    "name": "Doedre&#039;s Undoing",
+    "dropLevel": 65
+   },
+   {
+    "name": "Dominus&#039; Grasp",
+    "dropLevel": 65
+   },
+   {
+    "name": "Einhar&#039;s Beastrite",
+    "dropLevel": 65
+   },
+   {
+    "name": "Eonyr&#039;s Thunder",
+    "dropLevel": 65
+   },
+   {
+    "name": "Esh&#039;s Prowess",
+    "dropLevel": 65
+   },
+   {
+    "name": "Esh&#039;s Radiance",
+    "dropLevel": 65
+   },
+   {
+    "name": "Garukhan&#039;s Resolve",
+    "dropLevel": 65
+   },
+   {
+    "name": "Guatelitzi&#039;s Ablation",
+    "dropLevel": 65
+   },
+   {
+    "name": "Hayoxi&#039;s Fulmination",
+    "dropLevel": 65
+   },
+   {
+    "name": "Helbrym&#039;s Hide",
+    "dropLevel": 65
+   },
+   {
+    "name": "Her Declaration",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ixchel&#039;s Torment",
+    "dropLevel": 65
+   },
+   {
+    "name": "Kalisa&#039;s Crescendo",
+    "dropLevel": 65
+   },
+   {
+    "name": "Kaom&#039;s Madness",
+    "dropLevel": 65
+   },
+   {
+    "name": "Khatal&#039;s Rejuvenation",
+    "dropLevel": 65
+   },
+   {
+    "name": "Medved&#039;s Felling",
+    "dropLevel": 65
+   },
+   {
+    "name": "Morgana&#039;s Tempest",
+    "dropLevel": 65
+   },
+   {
+    "name": "Mórrigan&#039;s Insight",
+    "dropLevel": 65
+   },
+   {
+    "name": "Oisín&#039;s Oath",
+    "dropLevel": 65
+   },
+   {
+    "name": "Olroth&#039;s Conviction",
+    "dropLevel": 65
+   },
+   {
+    "name": "Olroth&#039;s Hubris",
+    "dropLevel": 65
+   },
+   {
+    "name": "Paquate&#039;s Pact",
+    "dropLevel": 65
+   },
+   {
+    "name": "Prototype Seventeen",
+    "dropLevel": 65
+   },
+   {
+    "name": "Rakiata&#039;s Flow",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ratha&#039;s Assault",
+    "dropLevel": 65
+   },
+   {
+    "name": "Rigwald&#039;s Ferocity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Romira&#039;s Requital",
+    "dropLevel": 65
+   },
+   {
+    "name": "Seraph&#039;s Heart",
+    "dropLevel": 65
+   },
+   {
+    "name": "Sione&#039;s Temper",
+    "dropLevel": 65
+   },
+   {
+    "name": "Styrn&#039;s Ferocity",
+    "dropLevel": 65
+   },
+   {
+    "name": "Styrn&#039;s Mountain",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tacati&#039;s Ire",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tangmazu&#039;s Thurible",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tasalio&#039;s Rhythm",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tawhoa&#039;s Tending",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tecrod&#039;s Revenge",
+    "dropLevel": 65
+   },
+   {
+    "name": "Trickster&#039;s Shard",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tul&#039;s Avalanche",
+    "dropLevel": 65
+   },
+   {
+    "name": "Tul&#039;s Stillness",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uhtred&#039;s Augury",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uhtred&#039;s Constellation",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uhtred&#039;s Exodus",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uhtred&#039;s Omen",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uhtred&#039;s Rite",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uruk&#039;s Smelting",
+    "dropLevel": 65
+   },
+   {
+    "name": "Uul-Netol&#039;s Embrace",
+    "dropLevel": 65
+   },
+   {
+    "name": "Varashta&#039;s Blessing",
+    "dropLevel": 65
+   },
+   {
+    "name": "Vilenta&#039;s Propulsion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Vorana&#039;s Siege",
+    "dropLevel": 65
+   },
+   {
+    "name": "Vruun&#039;s Aftermath",
+    "dropLevel": 65
+   },
+   {
+    "name": "Vruun&#039;s Inevitability",
+    "dropLevel": 65
+   },
+   {
+    "name": "Xibaqua&#039;s Rending",
+    "dropLevel": 65
+   },
+   {
+    "name": "Xoph&#039;s Pyre",
+    "dropLevel": 65
+   },
+   {
+    "name": "Zarokh&#039;s Refrain",
+    "dropLevel": 65
+   },
+   {
+    "name": "Zerphi&#039;s Infamy",
+    "dropLevel": 65
+   }
+  ],
+  "Tablet": [
+   {
+    "name": "Abyss Tablet",
+    "dropLevel": 65
+   },
+   {
+    "name": "Breach Tablet",
+    "dropLevel": 65
+   },
+   {
+    "name": "Delirium Tablet",
+    "dropLevel": 65
+   },
+   {
+    "name": "Expedition Tablet",
+    "dropLevel": 65
+   },
+   {
+    "name": "Irradiated Tablet",
+    "dropLevel": 65
+   },
+   {
+    "name": "Overseer Tablet",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ritual Tablet",
+    "dropLevel": 65
+   },
+   {
+    "name": "Temple Tablet",
+    "dropLevel": 65
+   }
+  ],
+  "Talisman": [
+   {
+    "name": "Changeling Talisman",
+    "dropLevel": 1
+   },
+   {
+    "name": "Nettle Talisman",
+    "dropLevel": 5
+   },
+   {
+    "name": "Cinderbark Talisman",
+    "dropLevel": 10
+   },
+   {
+    "name": "Familial Talisman",
+    "dropLevel": 16
+   },
+   {
+    "name": "Frenzied Talisman",
+    "dropLevel": 22
+   },
+   {
+    "name": "Primal Talisman",
+    "dropLevel": 28
+   },
+   {
+    "name": "Rabid Talisman",
+    "dropLevel": 34
+   },
+   {
+    "name": "Vicious Talisman",
+    "dropLevel": 40
+   },
+   {
+    "name": "Voltfang Talisman",
+    "dropLevel": 46
+   },
+   {
+    "name": "Lumbering Talisman",
+    "dropLevel": 52
+   },
+   {
+    "name": "Howling Talisman",
+    "dropLevel": 55
+   },
+   {
+    "name": "Fury Talisman",
+    "dropLevel": 59
+   },
+   {
+    "name": "Cruel Talisman",
+    "dropLevel": 63
+   },
+   {
+    "name": "Condemned Talisman",
+    "dropLevel": 65
+   },
+   {
+    "name": "Wingbeat Talisman",
+    "dropLevel": 65
+   },
+   {
+    "name": "Spiny Talisman",
+    "dropLevel": 67
+   },
+   {
+    "name": "Wildwood Talisman",
+    "dropLevel": 70
+   },
+   {
+    "name": "Ashbark Talisman",
+    "dropLevel": 72
+   },
+   {
+    "name": "Alpha Talisman",
+    "dropLevel": 75
+   },
+   {
+    "name": "Fang Talisman",
+    "dropLevel": 77
+   },
+   {
+    "name": "Thunder Talisman",
+    "dropLevel": 77
+   },
+   {
+    "name": "Fungal Talisman",
+    "dropLevel": 78
+   },
+   {
+    "name": "Jade Talisman",
+    "dropLevel": 78
+   },
+   {
+    "name": "Maji Talisman",
+    "dropLevel": 79
+   }
+  ],
+  "Trap": [
+   {
+    "name": "Basket Trap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Brazier Trap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bladed Trap",
+    "dropLevel": 26
+   },
+   {
+    "name": "Spike Trap",
+    "dropLevel": 38
+   }
+  ],
+  "Trial Coin": [
+   {
+    "name": "Djinn Barya",
+    "dropLevel": 24
+   },
+   {
+    "name": "Test of Cunning Barya",
+    "dropLevel": 65
+   },
+   {
+    "name": "Test of Strength Barya",
+    "dropLevel": 65
+   },
+   {
+    "name": "Test of Time Barya",
+    "dropLevel": 65
+   },
+   {
+    "name": "Test of Will Barya",
+    "dropLevel": 65
+   }
+  ],
+  "Two Hand Axe": [
+   {
+    "name": "Jagged Greataxe",
+    "dropLevel": 40
+   },
+   {
+    "name": "Ember Greataxe",
+    "dropLevel": 50
+   },
+   {
+    "name": "Ceremonial Halberd",
+    "dropLevel": 52
+   },
+   {
+    "name": "Monument Greataxe",
+    "dropLevel": 57
+   }
+  ],
+  "Two Hand Mace": [
+   {
+    "name": "Felled Greatclub",
+    "dropLevel": 1
+   },
+   {
+    "name": "Oak Greathammer",
+    "dropLevel": 4
+   },
+   {
+    "name": "Forge Maul",
+    "dropLevel": 11
+   },
+   {
+    "name": "Studded Greatclub",
+    "dropLevel": 16
+   },
+   {
+    "name": "Cultist Greathammer",
+    "dropLevel": 22
+   },
+   {
+    "name": "Temple Maul",
+    "dropLevel": 28
+   },
+   {
+    "name": "Leaden Greathammer",
+    "dropLevel": 33
+   },
+   {
+    "name": "Crumbling Maul",
+    "dropLevel": 38
+   },
+   {
+    "name": "Pointed Maul",
+    "dropLevel": 45
+   },
+   {
+    "name": "Totemic Greatclub",
+    "dropLevel": 50
+   },
+   {
+    "name": "Solemn Maul",
+    "dropLevel": 54
+   },
+   {
+    "name": "Heavy Greathammer",
+    "dropLevel": 59
+   },
+   {
+    "name": "Disintegrating Maul",
+    "dropLevel": 62
+   },
+   {
+    "name": "Anvil Maul",
+    "dropLevel": 67
+   },
+   {
+    "name": "Sacred Maul",
+    "dropLevel": 72
+   },
+   {
+    "name": "Ironwood Greathammer",
+    "dropLevel": 77
+   },
+   {
+    "name": "Massive Greathammer",
+    "dropLevel": 77
+   },
+   {
+    "name": "Fanatic Greathammer",
+    "dropLevel": 78
+   },
+   {
+    "name": "Tawhoan Greatclub",
+    "dropLevel": 78
+   },
+   {
+    "name": "Ruination Maul",
+    "dropLevel": 79
+   }
+  ],
+  "Two Hand Sword": [
+   {
+    "name": "Claymore",
+    "dropLevel": 1
+   },
+   {
+    "name": "Obsidian Greatsword",
+    "dropLevel": 36
+   },
+   {
+    "name": "Keen Greatsword",
+    "dropLevel": 45
+   },
+   {
+    "name": "Ancient Greatblade",
+    "dropLevel": 49
+   },
+   {
+    "name": "Regalia Longsword",
+    "dropLevel": 54
+   },
+   {
+    "name": "Twilight Longsword",
+    "dropLevel": 54
+   },
+   {
+    "name": "Flourished Longsword",
+    "dropLevel": 56
+   },
+   {
+    "name": "Chieftain Sword",
+    "dropLevel": 60
+   }
+  ],
+  "Uncut Skill Gem": [
+   {
+    "name": "Uncut Skill Gem",
+    "dropLevel": 1
+   }
+  ],
+  "Uncut Spirit Gem": [
+   {
+    "name": "Uncut Spirit Gem",
+    "dropLevel": 11
+   }
+  ],
+  "Uncut Support Gem": [
+   {
+    "name": "Uncut Support Gem",
+    "dropLevel": 1
+   }
+  ],
+  "Vault Key": [
+   {
+    "name": "Azmeri Reliquary Key",
+    "dropLevel": 35
+   },
+   {
+    "name": "Olroth&#039;s Reliquary Key",
+    "dropLevel": 35
+   },
+   {
+    "name": "Ritualistic Reliquary Key",
+    "dropLevel": 35
+   },
+   {
+    "name": "Tangmazu&#039;s Reliquary Key",
+    "dropLevel": 35
+   },
+   {
+    "name": "The Arbiter&#039;s Reliquary Key",
+    "dropLevel": 35
+   },
+   {
+    "name": "The Trialmaster&#039;s Reliquary Key",
+    "dropLevel": 35
+   },
+   {
+    "name": "Xesht&#039;s Reliquary Key",
+    "dropLevel": 35
+   },
+   {
+    "name": "Zarokh&#039;s Reliquary Key: Against the Darkness",
+    "dropLevel": 35
+   },
+   {
+    "name": "Zarokh&#039;s Reliquary Key: Sandstorm Visage",
+    "dropLevel": 35
+   },
+   {
+    "name": "Zarokh&#039;s Reliquary Key: Sekhema&#039;s Resolve",
+    "dropLevel": 35
+   },
+   {
+    "name": "Zarokh&#039;s Reliquary Key: Temporalis",
+    "dropLevel": 35
+   },
+   {
+    "name": "Twilight Reliquary Key",
+    "dropLevel": 65
+   }
+  ],
+  "Wand": [
+   {
+    "name": "Withered Wand",
+    "dropLevel": 1
+   },
+   {
+    "name": "Attuned Wand",
+    "dropLevel": 2
+   },
+   {
+    "name": "Bone Wand",
+    "dropLevel": 2
+   },
+   {
+    "name": "Siphoning Wand",
+    "dropLevel": 8
+   },
+   {
+    "name": "Volatile Wand",
+    "dropLevel": 16
+   },
+   {
+    "name": "Galvanic Wand",
+    "dropLevel": 22
+   },
+   {
+    "name": "Dueling Wand",
+    "dropLevel": 62
+   }
+  ],
+  "Waystone": [
+   {
+    "name": "Waystone (Tier 1)",
+    "dropLevel": 58
+   },
+   {
+    "name": "Waystone (Tier 2)",
+    "dropLevel": 66
+   },
+   {
+    "name": "Waystone (Tier 3)",
+    "dropLevel": 67
+   },
+   {
+    "name": "Waystone (Tier 4)",
+    "dropLevel": 68
+   },
+   {
+    "name": "Waystone (Tier 5)",
+    "dropLevel": 69
+   },
+   {
+    "name": "Waystone (Tier 6)",
+    "dropLevel": 70
+   },
+   {
+    "name": "Waystone (Tier 7)",
+    "dropLevel": 71
+   },
+   {
+    "name": "Waystone (Tier 8)",
+    "dropLevel": 72
+   },
+   {
+    "name": "Waystone (Tier 9)",
+    "dropLevel": 73
+   },
+   {
+    "name": "Waystone (Tier 10)",
+    "dropLevel": 74
+   },
+   {
+    "name": "Waystone (Tier 11)",
+    "dropLevel": 75
+   },
+   {
+    "name": "Waystone (Tier 12)",
+    "dropLevel": 76
+   },
+   {
+    "name": "Waystone (Tier 13)",
+    "dropLevel": 77
+   },
+   {
+    "name": "Waystone (Tier 14)",
+    "dropLevel": 78
+   },
+   {
+    "name": "Waystone (Tier 15)",
+    "dropLevel": 79
+   },
+   {
+    "name": "Waystone (Tier 16)",
+    "dropLevel": 80
+   }
+  ],
+  "Wombgift": [
+   {
+    "name": "Banded Wombgift",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lavish Wombgift",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ornate Wombgift",
+    "dropLevel": 1
+   },
+   {
+    "name": "Signet Wombgift",
+    "dropLevel": 1
+   },
+   {
+    "name": "Revelatory Wombgift",
+    "dropLevel": 80
+   }
+  ]
+ }
+}
