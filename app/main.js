@@ -4,8 +4,8 @@
 
 import { app, BrowserWindow, clipboard, dialog, globalShortcut, ipcMain, net, Notification, screen, shell } from "electron";
 import { appendFileSync, existsSync } from "node:fs";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { dirname, join } from "node:path";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildFilter, validateBuild } from "../src/filter.js";
 import { applyGameData, basesByFilterClass, validateGameData } from "../src/gamedata.js";
@@ -15,6 +15,7 @@ import { checkItem, looksLikeItem, parseItemText } from "../src/itemcheck.js";
 import { validateTree } from "../src/tree.js";
 import { createClipboardWatcher } from "../src/clipwatch.js";
 import { validatePobData } from "../src/pobdata.js";
+import { findLinksInPage, looksLikeBuildFile, parseBuildFile } from "../src/buildfile.js";
 import { openRewards, resolveZone, rewardId, rewardsInZone } from "../src/campaign.js";
 import { findBuildLinks, libraryOptions, rememberBuild, validateBuilds } from "../src/library.js";
 import { decodeBuild, encodeBuild, isFriendCode } from "../src/presets.js";
@@ -286,6 +287,72 @@ ipcMain.handle("share-build", (_e, build) => {
 // Import from a friend code, a Path of Building code, or a build link from
 // Maxroll, pob.codes or pobb.in. Returns the build for the player to review;
 // nothing is saved until they press Save.
+const UA = { "User-Agent": "poe2-helper (github.com/blake-mcneer/poe2-helper)" };
+// Sites the importer may download from: build hosts and guide sites.
+const IMPORT_HOSTS = /^https:\/\/([\w-]+\.)*(maxroll\.gg|mobalytics\.gg|poe\.ninja|pobb\.in|pob\.codes|pathofexile2?\.com)\//i;
+const buildPlannerDir = () => join(app.getPath("documents"), "My Games", "Path of Exile 2", "BuildPlanner");
+
+async function fetchText(url) {
+  if (!IMPORT_HOSTS.test(url)) {
+    throw new Error("That site isn't supported. Use a link from Maxroll, Mobalytics, poe.ninja, pob.codes or pobb.in, a Path of Building code, or a build file.");
+  }
+  const res = await net.fetch(url, { headers: UA, signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error(`The site answered with an error (${res.status}). Check the link.`);
+  return res.text();
+}
+
+function summarize(g) {
+  return `${g.gear.length} gear slots, ${g.specs.length} tree stage${g.specs.length === 1 ? "" : "s"}, ${g.skills.reduce((n, s) => n + s.gems.length, 0)} gems`;
+}
+
+function importPob(code, from, source) {
+  const xml = decodePobCode(code);
+  const pob = parsePobXml(xml);
+  const basesByClass = basesByFilterClass(gameData());
+  const build = pobToBuild(pob, { basesByClass, strictness: settings.build.strictness });
+  // The full guide (gear, tree, gems) is kept until the player saves.
+  pendingGuide = {
+    className: build.className,
+    ascendancy: build.ascendancy,
+    from,
+    importedAt: new Date().toISOString(),
+    ...parseGuide(xml, { tree: tree(), basesByClass, classForBase, className: build.className, ascendancy: build.ascendancy }),
+  };
+  pendingLibraryEntry = { name: `${build.ascendancy} (${from})`, className: build.className, ascendancy: build.ascendancy, source };
+  return { ok: true, build, from, pobLevel: pob.level, guideSummary: summarize(pendingGuide) };
+}
+
+function importBuildFile(text, from, source) {
+  const { build, guide, info } = parseBuildFile(text, { tree: tree(), pobData: pobData() });
+  build.strictness = settings.build.strictness;
+  pendingGuide = { className: build.className, ascendancy: build.ascendancy, from: `${info.name} (${from})`, importedAt: new Date().toISOString(), ...guide };
+  pendingLibraryEntry = { name: info.name, className: build.className, ascendancy: build.ascendancy, source };
+  const unknown = info.unknownPassives ? ` ${info.unknownPassives} passives aren't in the tree data yet.` : "";
+  return { ok: true, build, from: `${info.name}${info.author ? ` by ${info.author}` : ""} (${from})`, guideSummary: summarize(guide) + unknown };
+}
+
+// Follows a link: a Path of Building host, a build file, or a guide page that
+// links to one of those.
+async function importLink(url, source, depth = 0) {
+  const pob = linkToDownload(url);
+  if (pob) return importPob(await fetchText(pob.url), pob.site, source);
+  const body = await fetchText(url);
+  if (looksLikeBuildFile(body)) return importBuildFile(body, new URL(url).hostname, source);
+  if (depth === 0) {
+    for (const found of findLinksInPage(body)) {
+      try {
+        return await importLink(found, source, depth + 1);
+      } catch (err) {
+        trace("guide page link failed", found, err.message);
+      }
+    }
+  }
+  throw new Error(
+    "That's a guide page, and the app couldn't find a build link in it. On the guide, use its \"Download Build File\" button " +
+      "(save the file into your Build Planner folder and it shows up in the Build library), or copy its Path of Building / pobb.in link.",
+  );
+}
+
 ipcMain.handle("import-build", async (_e, text) => {
   try {
     const input = String(text ?? "").trim();
@@ -295,42 +362,13 @@ ipcMain.handle("import-build", async (_e, text) => {
       pendingLibraryEntry = { name: `${b.ascendancy} (friend code)`, className: b.className, ascendancy: b.ascendancy, source: input };
       return { ok: true, build: b, from: "friend code" };
     }
-
-    let code = input;
-    let from = "Path of Building code";
-    const link = linkToDownload(input);
-    if (link) {
-      const res = await net.fetch(link.url, {
-        headers: { "User-Agent": "poe2-helper (github.com/blake-mcneer/poe2-helper)" },
-        signal: AbortSignal.timeout(15000),
-      });
-      if (!res.ok) throw new Error(`${link.site} answered with an error (${res.status}). Check the link.`);
-      code = await res.text();
-      from = link.site;
-    } else if (/^https?:\/\//i.test(input)) {
-      throw new Error("That site isn't supported. Use a link from Maxroll, pob.codes or pobb.in, or paste the Path of Building code.");
+    if (input.startsWith("buildfile:")) {
+      const name = basename(input.slice("buildfile:".length));
+      return importBuildFile(await readFile(join(buildPlannerDir(), name), "utf8"), "Build Planner folder", input);
     }
-    const xml = decodePobCode(code);
-    const pob = parsePobXml(xml);
-    const basesByClass = basesByFilterClass(gameData());
-    const build = pobToBuild(pob, { basesByClass, strictness: settings.build.strictness });
-    // The full guide (gear, tree, gems) is kept until the player saves.
-    pendingGuide = {
-      className: build.className,
-      ascendancy: build.ascendancy,
-      from,
-      importedAt: new Date().toISOString(),
-      ...parseGuide(xml, { tree: tree(), basesByClass, classForBase, className: build.className, ascendancy: build.ascendancy }),
-    };
-    const g = pendingGuide;
-    pendingLibraryEntry = { name: `${build.ascendancy} (${from})`, className: build.className, ascendancy: build.ascendancy, source: input };
-    return {
-      ok: true,
-      build,
-      from,
-      pobLevel: pob.level,
-      guideSummary: `${g.gear.length} gear slots, ${g.specs.length} tree stage${g.specs.length === 1 ? "" : "s"}, ${g.skills.reduce((n, s) => n + s.gems.length, 0)} gems`,
-    };
+    if (looksLikeBuildFile(input)) return importBuildFile(input, "pasted build file", input);
+    if (/^https?:\/\//i.test(input)) return await importLink(input, input);
+    return importPob(input, "Path of Building code", input);
   } catch (err) {
     return { ok: false, error: err.message };
   }
@@ -536,10 +574,34 @@ function registerHotkey() {
 
 ipcMain.handle("guide-state", () => guidePayload());
 
-ipcMain.handle("library", (_e, className) => ({
-  ...libraryOptions(datasets.builds.value?.builds ?? [], settings.myBuilds ?? [], className),
-  find: findBuildLinks(className),
-}));
+ipcMain.handle("library", async (_e, className) => {
+  // Build files in the game's Build Planner folder.
+  let files = [];
+  try {
+    files = (await readdir(buildPlannerDir())).filter((f) => f.toLowerCase().endsWith(".build"));
+  } catch {
+    // folder doesn't exist yet
+  }
+  const planner = [];
+  for (const f of files) {
+    try {
+      const { build, info } = parseBuildFile(await readFile(join(buildPlannerDir(), f), "utf8"), { tree: tree(), pobData: pobData() });
+      planner.push({ label: `${build.className} / ${build.ascendancy}: ${info.name}`, source: `buildfile:${f}`, className: build.className });
+    } catch {
+      planner.push({ label: `${f} (can't read)`, source: `buildfile:${f}`, className: null });
+    }
+  }
+  planner.sort((a, b) => (a.className === className ? 0 : 1) - (b.className === className ? 0 : 1) || a.label.localeCompare(b.label));
+  return {
+    ...libraryOptions(datasets.builds.value?.builds ?? [], settings.myBuilds ?? [], className),
+    planner,
+    find: findBuildLinks(className),
+  };
+});
+ipcMain.handle("open-build-planner-folder", async () => {
+  await mkdir(buildPlannerDir(), { recursive: true });
+  return shell.openPath(buildPlannerDir());
+});
 ipcMain.handle("library-forget", async (_e, source) => {
   settings.myBuilds = (settings.myBuilds ?? []).filter((b) => b.source !== source);
   await saveSettings();
@@ -547,7 +609,7 @@ ipcMain.handle("library-forget", async (_e, source) => {
 });
 // Only the build sites the app lists can be opened.
 ipcMain.handle("open-external", (_e, url) => {
-  if (/^https:\/\/(poe\.ninja|maxroll\.gg|mobalytics\.gg|pobb\.in|pob\.codes)\//.test(String(url))) shell.openExternal(url);
+  if (IMPORT_HOSTS.test(String(url))) shell.openExternal(url);
 });
 ipcMain.handle("guide-toggle", async (_e, { kind, id }) => {
   settings.guideProgress ??= { nodes: {}, gear: {}, gems: {}, rewards: {} };

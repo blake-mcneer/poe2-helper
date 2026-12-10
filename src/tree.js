@@ -40,7 +40,19 @@ export function summarizeTree(trees, { now = new Date() } = {}) {
     for (const cls of n.classesStart ?? []) starts[cls] = Number(id);
     if (n.isAscendancyStart && n.ascendancyName) ascStarts[n.ascendancyName] = Number(id);
   }
-  return { generatedAt: now.toISOString(), source: "Path of Building (PoE2)", latest: versions[0], versions, nodes, edges, starts, ascStarts };
+  // The game's own build files name passives by string id ("strength89") and
+  // ascendancies by internal id ("Warrior1").
+  const stringIds = {};
+  for (const v of [...versions].reverse()) {
+    for (const [id, n] of Object.entries(trees[v].nodes ?? {})) if (n.stringId) stringIds[n.stringId] = Number(id);
+  }
+  const ascendancyIds = {};
+  for (const cls of trees[versions[0]]?.classes ?? []) {
+    for (const a of cls.ascendancies ?? []) {
+      if (a.internalId) ascendancyIds[a.internalId] = { className: cls.name, ascendancy: a.name ?? a.id };
+    }
+  }
+  return { generatedAt: now.toISOString(), source: "Path of Building (PoE2)", latest: versions[0], versions, nodes, edges, starts, ascStarts, stringIds, ascendancyIds };
 }
 
 // Distance of each allocated node from the class start (and ascendancy

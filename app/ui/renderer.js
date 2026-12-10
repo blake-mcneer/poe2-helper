@@ -147,11 +147,16 @@ async function renderLibrary() {
   g1.label = lib.group.length ? "Group builds" : "Group builds (none yet; add them to data/builds.json on GitHub)";
   lib.group.forEach((b) => g1.append(opt(b.source, b.label + (b.addedBy ? ` (from ${b.addedBy})` : ""))));
   groups.push(g1);
+  const g0 = document.createElement("optgroup");
+  g0.label = lib.planner.length ? "Build Planner folder (build files)" : "Build Planner folder (no .build files yet)";
+  lib.planner.forEach((b) => g0.append(opt(b.source, b.label)));
+  groups.unshift(g0);
   const g2 = document.createElement("optgroup");
   g2.label = lib.mine.length ? "My builds" : "My builds (your imports are saved here)";
   lib.mine.forEach((b) => g2.append(opt(b.source, b.label)));
   groups.push(g2);
-  sel.replaceChildren(opt("", lib.group.length + lib.mine.length ? "Pick a build to load…" : "No saved builds yet"), ...groups);
+  const total = lib.group.length + lib.mine.length + lib.planner.length;
+  sel.replaceChildren(opt("", total ? "Pick a build to load…" : "No saved builds yet"), ...groups);
   const links = lib.find.map((f) => {
     const b = document.createElement("button");
     b.type = "button";
@@ -160,9 +165,15 @@ async function renderLibrary() {
     b.addEventListener("click", () => window.poe2.openExternal(f.url));
     return b;
   });
+  const folder = document.createElement("button");
+  folder.type = "button";
+  folder.textContent = "Build Planner folder";
+  folder.title = "Open the folder where build files go (Documents\\My Games\\Path of Exile 2\\BuildPlanner). Build files saved there appear in this list.";
+  folder.addEventListener("click", () => window.poe2.openBuildPlannerFolder());
   const wrap = $("findLinks");
   wrap.replaceChildren("Find builds: ");
   links.forEach((l, i) => wrap.append(...(i ? [" · ", l] : [l])));
+  wrap.append(" · ", folder);
 }
 
 function renderOverlay() {
@@ -372,6 +383,7 @@ $("baseInput").addEventListener("keydown", (e) => {
   if (e.key === "Enter") addBase();
 });
 
+window.addEventListener("focus", () => renderLibrary());
 $("library").addEventListener("change", (e) => {
   if (!e.target.value) return;
   $("importInput").value = e.target.value;

@@ -68,6 +68,16 @@ export function parseWorldAreas(lua) {
   return areas;
 }
 
+// Gem game ids ("Metadata/Items/Gems/SkillGemEarthquake") -> names.
+export function parseGemIds(lua) {
+  const ids = {};
+  for (const m of lua.matchAll(/\["(Metadata\/Items\/Gems\/[^"]+)"\]\s*=\s*\{([\s\S]*?)\n\t\},/g)) {
+    const name = str(m[2], "name");
+    if (name) ids[m[1]] = name;
+  }
+  return ids;
+}
+
 // Gems: name -> tier, type, tags and weapon requirements.
 export function parseGems(lua) {
   const gems = {};
@@ -109,6 +119,7 @@ export function summarizePobData({ questRewards, worldAreas, gems, uniqueFiles }
     questRewards: parseQuestRewards(questRewards),
     areas: parseWorldAreas(worldAreas),
     gems: parseGems(gems),
+    gemIds: parseGemIds(gems),
     uniquesByBase,
   };
 }

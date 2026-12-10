@@ -15,8 +15,18 @@ and keeps it up to date as you level.
 
 ### Find a build
 
-The **Build library** dropdown has two lists:
+The easiest way: on a build guide (Mobalytics, Maxroll, poe.ninja and others),
+use its **Download Build File** button and save the `.build` file into
+`Documents\My Games\Path of Exile 2\BuildPlanner` (the **Build Planner folder**
+link opens it). The game shows that build on your passive tree, and the app
+lists it in the **Build library** dropdown. This is the game's own build format.
 
+You can also paste a guide page link; the app looks inside it for a build file
+or Path of Building link.
+
+The **Build library** dropdown has three lists:
+
+- **Build Planner folder**: every `.build` file in the game's Build Planner folder.
 - **Group builds**: a shared list in this repo (`data/builds.json`). Everyone's
   app downloads it, so a build added there shows up for the whole group.
 - **My builds**: every build you import and save is kept here.
@@ -39,7 +49,9 @@ Paste into the **Use someone's build** box at the top and press **Import**:
 
 - a **friend code** (a friend presses **Share my build** and sends you what it copies),
 - a **Path of Building code**, or
-- a build link from **Maxroll**, **pob.codes** or **pobb.in** (most build guides have one).
+- a build link from **Maxroll**, **pob.codes** or **pobb.in** (most build guides have one),
+- a guide page from **Maxroll**, **Mobalytics** or **poe.ninja** (the app looks for a build link in it),
+- a game **build file** (`.build`), pasted or picked from the Build Planner folder.
 
 The app reads the class, ascendancy, weapons, armour defences and weapon bases
 from it. Check it over, then press **Save filter to game**.

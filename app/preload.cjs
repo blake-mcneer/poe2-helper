@@ -14,6 +14,7 @@ contextBridge.exposeInMainWorld("poe2", {
   library: (className) => ipcRenderer.invoke("library", className),
   libraryForget: (source) => ipcRenderer.invoke("library-forget", source),
   openExternal: (url) => ipcRenderer.invoke("open-external", url),
+  openBuildPlannerFolder: () => ipcRenderer.invoke("open-build-planner-folder"),
   // Overlay
   overlaySettings: (changes) => ipcRenderer.invoke("overlay-settings", changes),
   tryItemCheck: () => ipcRenderer.invoke("try-item-check"),
