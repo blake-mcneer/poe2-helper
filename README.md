@@ -63,8 +63,10 @@ npm start         # run the app
 npm run dist      # build the Windows .exe into dist/
 ```
 
-Publish a release on GitHub (Releases › Draft a new release, tag `v0.2.0`) and
-GitHub Actions builds the Windows app and attaches it to that release.
+To release, bump `version` in `package.json` and push to `main`. GitHub Actions
+sees the new version, builds the Windows app, and publishes a release tagged
+`v<version>` with the `.exe` files attached. (Publishing a release by hand on
+GitHub also works: the app gets built and attached to it.)
 
 ### Game data from the wiki
 
