@@ -1,11 +1,13 @@
-# Builds the Windows app. Push a tag like v0.2.0 to publish a GitHub Release
-# your friends can download from; any other push just runs the tests.
+# Builds the Windows app. Publish a release on GitHub (Releases > Draft a new
+# release, with a tag like v0.2.0) and this attaches the .exe to it.
+# Pushes to main just run the tests.
 name: Build
 
 on:
   push:
     branches: [main]
-    tags: ["v*"]
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +28,7 @@ jobs:
 
   windows:
     needs: test
-    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'release' || github.event_name == 'workflow_dispatch'
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -41,8 +43,8 @@ jobs:
           name: poe2-helper-windows
           path: |
             dist/*.exe
-      - if: startsWith(github.ref, 'refs/tags/v')
+      - if: github.event_name == 'release'
         uses: softprops/action-gh-release@v2
         with:
           files: dist/*.exe
-          generate_release_notes: true
+          tag_name: ${{ github.event.release.tag_name }}

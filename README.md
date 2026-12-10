@@ -63,8 +63,8 @@ npm start         # run the app
 npm run dist      # build the Windows .exe into dist/
 ```
 
-Push a tag like `v0.2.0` and GitHub Actions builds the Windows app and attaches
-it to a Release.
+Publish a release on GitHub (Releases › Draft a new release, tag `v0.2.0`) and
+GitHub Actions builds the Windows app and attaches it to that release.
 
 Class data lives in `src/profiles.js`. Item class names there must match the
 game exactly; anything marked `confirmed: false` is never used in hide rules.
