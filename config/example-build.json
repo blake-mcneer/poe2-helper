@@ -1,8 +1,10 @@
 {
-  "name": "Example Ranger (bow)",
+  "className": "Shadow",
+  "ascendancy": "Assassin",
+  "weaponClasses": ["Daggers"],
+  "defences": ["evasion", "energyShield"],
   "strictness": "regular",
-  "weaponClasses": ["Bows", "Quivers"],
-  "armourClasses": ["Body Armours", "Helmets", "Gloves", "Boots"],
+  "characterLevel": 1,
   "highlightBaseTypes": [],
-  "hideNormalAndMagicAfterAreaLevel": 65
+  "showSalvage": true
 }

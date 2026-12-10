@@ -1,59 +1,80 @@
-# poe2-helper
+# PoE2 Helper
 
-Helper tools for Path of Exile 2 that stay inside the game's terms of service.
-Version 0.1 generates loot filters from a small build config.
+A Windows app that makes a Path of Exile 2 loot filter for your class and build,
+and keeps it up to date as you level.
 
-## Ground rules
+## For players
 
-This project only uses what Grinding Gear Games allows:
+1. Download `PoE2-Helper-…-portable.exe` from the repo's **Releases** page and run it.
+   Nothing to install. Windows may warn that the app is from an unknown publisher:
+   click **More info**, then **Run anyway**.
+2. Pick your class and ascendancy. Weapon types and armour defences fill in for
+   you; change them if your build is different.
+3. Choose how much to hide (Soft, Regular, Strict) and press **Save filter to game**.
+4. In game: **Options › Game › Item Filter**, choose `poe2-helper`.
 
-- **Loot filters**: plain text files the game loads from your Documents folder.
-- **Item text**: what the game copies to the clipboard when you press Ctrl+C on an item (planned).
-- **Client.txt log**: zone changes and chat, read-only (planned).
-- **Official OAuth APIs**: character and stash data, if the app is approved (maybe later).
+Leave the app open, even minimized, while you play. It reads the game's log to see when
+you level up, and it rewrites the filter when you reach a new stage:
 
-It will never read game memory, inject code, sniff network traffic, or send
-more than one game action per keypress.
+| Stage | Levels | What changes |
+| --- | --- | --- |
+| Early campaign | 1–29 | Every weapon of your type is shown, since any upgrade helps |
+| Late campaign | 30–64 | Plain off-build gear starts to hide |
+| Endgame maps | 65+ | Normal and magic gear hides in maps; high item level bases of your weapon type are marked for crafting |
 
-## Quick start
+When it changes the filter you'll get a Windows notification; press the reload
+button next to the filter in the game's options to pick it up.
 
-Requires Node 20 or newer. There are no dependencies.
+If "Game log" shows **Not found**, press **Find game log…** and pick `Client.txt`
+from the game's `logs` folder, for example
+`C:\Program Files (x86)\Steam\steamapps\common\Path of Exile 2\logs\Client.txt`.
+
+### What the colours mean
+
+- **Orange, big, with a sound**: unique
+- **Black on yellow, with a sound**: rare weapon of your type
+- **Yellow border**: rare armour with your defences, or rare jewellery (often worth selling)
+- **Gold**: currency
+- **Green border**: worth salvaging (has quality or sockets) or a crafting base
+- **Teal**: skill gems, magic weapons of your type while leveling, or chase bases you listed
+
+### If the game says the filter has an error
+
+Path of Exile 2 1.0 adds new item types (daggers, swords, traps, talismans). They're
+marked **new** in the app because their exact names haven't been checked in game
+yet. If the game rejects the filter, untick those and save again, and tell Blake.
+
+## Staying inside the rules
+
+The app only uses what Grinding Gear Games provides on purpose: it writes a
+filter file into `Documents\My Games\Path of Exile 2` and reads the game's
+`Client.txt` log. It never reads game memory, injects code, watches network
+traffic or presses keys for you.
+
+## For developers
+
+Node 22 and npm. The filter engine (`src/`) is plain JavaScript with no
+dependencies; the app (`app/`) is Electron.
 
 ```bash
-npm test
-npm run build:filter   # writes out/poe2-helper.filter
+npm install
+npm test          # filter engine and log watcher tests
+npm start         # run the app
+npm run dist      # build the Windows .exe into dist/
 ```
 
-Copy the output to `Documents/My Games/Path of Exile 2/` and select it in
-Options > Game > Item Filter.
+Push a tag like `v0.2.0` and GitHub Actions builds the Windows app and attaches
+it to a Release.
 
-## Build config
-
-See `config/example-build.json`:
-
-| Field | Meaning |
-| --- | --- |
-| `strictness` | `soft` hides nothing, `regular` hides normal/magic items in maps, `strict` also hides off-build rares in maps |
-| `weaponClasses`, `armourClasses` | Item classes your build uses; their rares and magics get highlighted |
-| `highlightBaseTypes` | Specific bases you're chasing, shown loudly |
-| `hideNormalAndMagicAfterAreaLevel` | Area level where hiding starts (default 65, roughly endgame maps) |
-
-Item class names follow the game's own names. Check them in game, since PoE2
-patches sometimes rename classes.
+Class data lives in `src/profiles.js`. Item class names there must match the
+game exactly; anything marked `confirmed: false` is never used in hide rules.
 
 ## Roadmap
 
-The goal is a filter that follows you: pick your class and ascendancy, and the
-filter changes as you level and as your build comes together.
-
-- [x] Filter generator from a build config
-- [x] Salvage highlights (quality and socketed normal/magic items)
-- [ ] Class and ascendancy profiles with known-good weapon and armour bases
-- [ ] Leveling phases: early campaign, late campaign, early maps, endgame
-- [ ] Auto-regenerate on level-up by watching Client.txt for "is now level N"
-- [ ] "Worth selling" tier: valuable bases, high item level, good currency
-- [ ] Crafting tier: bases worth keeping to craft on
-- [ ] Clipboard item checker (Ctrl+C on an item, tells you if it fits your build)
-- [ ] Client.txt watcher (zone tracking, filter reload reminders)
-- [ ] Build import from Path of Building
-- [ ] Desktop UI
+- [x] Class and ascendancy picker with default weapons and defences
+- [x] Leveling stages driven by the game log
+- [x] Salvage, crafting base and sellable jewellery highlights
+- [ ] Confirm the 1.0 item class names in game
+- [ ] Ascendancy-specific tweaks once their passives are known
+- [ ] Price-aware "worth selling" tier
+- [ ] Overlay that checks a hovered item (Ctrl+C) against your build

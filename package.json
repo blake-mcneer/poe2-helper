@@ -1,17 +1,52 @@
 {
   "name": "poe2-helper",
   "version": "0.1.0",
-  "description": "Terms-of-service-safe helper tools for Path of Exile 2: loot filter generation, with build tools to come.",
+  "description": "Desktop helper for Path of Exile 2: a loot filter that follows your class, build and level. Stays inside the game's terms of service.",
   "type": "module",
   "bin": {
     "poe2-filter": "src/cli.js"
   },
   "scripts": {
+    "start": "electron .",
+    "test": "node --test",
     "build:filter": "node src/cli.js config/example-build.json out/poe2-helper.filter",
-    "test": "node --test"
+    "dist": "electron-builder --win"
   },
   "engines": {
     "node": ">=20"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "main": "app/main.js",
+  "productName": "PoE2 Helper",
+  "build": {
+    "appId": "com.blakemcneer.poe2helper",
+    "productName": "PoE2 Helper",
+    "files": [
+      "app/**",
+      "src/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false
+    },
+    "portable": {
+      "artifactName": "PoE2-Helper-${version}-portable.exe"
+    }
+  }
 }

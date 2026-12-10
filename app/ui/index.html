@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'" />
+  <title>PoE2 Helper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>PoE2 Helper</h1>
+      <p>Loot filter that follows your build</p>
+    </div>
+    <div class="status" id="status">
+      <div class="stat"><span class="k">Character</span><span class="v" id="char">—</span></div>
+      <div class="stat"><span class="k">Level</span><span class="v" id="level">1</span></div>
+      <div class="stat"><span class="k">Phase</span><span class="v" id="phase">—</span></div>
+      <div class="stat log"><span class="k">Game log</span><span class="v" id="log">Not found</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2><span class="n">1</span>Class</h2>
+      <div class="classes" id="classes"></div>
+      <h3>Ascendancy</h3>
+      <div class="chips" id="ascendancies"></div>
+    </section>
+
+    <section class="panel">
+      <h2><span class="n">2</span>Gear to highlight</h2>
+      <h3>Weapon types</h3>
+      <div class="chips" id="weapons"></div>
+      <p class="hint">Marked <em>new</em>: names arrive with 1.0. If the game says the filter has an error, untick these.</p>
+      <h3>Armour defences</h3>
+      <div class="chips" id="defences"></div>
+      <h3>Chase bases <small>(optional, one per line, exact name)</small></h3>
+      <textarea id="chase" rows="3" placeholder="Moon Dagger"></textarea>
+    </section>
+
+    <section class="panel">
+      <h2><span class="n">3</span>How much to hide</h2>
+      <div class="segmented" id="strictness"></div>
+      <p class="hint" id="strictHint"></p>
+      <label class="check"><input type="checkbox" id="salvage" /> Highlight gear worth salvaging (quality or sockets)</label>
+      <h3>Level <small>(updates by itself from the game log)</small></h3>
+      <input type="number" id="levelInput" min="1" max="100" />
+    </section>
+  </main>
+
+  <footer class="bar">
+    <button class="primary" id="save">Save filter to game</button>
+    <div class="result" id="result">Pick your class, then save.</div>
+    <div class="actions">
+      <button class="ghost" id="findLog">Find game log…</button>
+      <button class="ghost" id="openFolder">Open filter folder</button>
+    </div>
+  </footer>
+
+  <aside class="howto" id="howto" hidden>
+    <strong>Turn it on in game:</strong> Options › Game › Item Filter › choose <code>poe2-helper</code>.
+    When the app updates the filter as you level, press the reload button next to it.
+  </aside>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
