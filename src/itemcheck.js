@@ -4,6 +4,7 @@
 
 import { statKey } from "./guide.js";
 import { phaseForLevel } from "./profiles.js";
+import { formatPrice, formatRange } from "./prices.js";
 
 export function looksLikeItem(text) {
   return typeof text === "string" && /^Item Class: .+\r?\nRarity: /m.test(text.slice(0, 200));
@@ -83,23 +84,33 @@ export function checkItem(item, build, { guide = null, prices = null, basesByCla
 
   // 1. Price
   if (prices) {
+    const ex = prices.exaltedDivines;
     const c = prices.currency?.find((x) => x.name === item.baseType);
     if (c?.divines !== null && c?.divines !== undefined) {
       const total = c.divines * item.stackSize;
-      reasons.push(`Worth about ${fmt(total)} divine${total === 1 ? "" : "s"}${item.stackSize > 1 ? ` (${item.stackSize} at ${fmt(c.divines)})` : ""}`);
-      if (total >= 1) return { verdict: "valuable", headline: "Valuable: keep or sell", reasons };
+      const each = item.stackSize > 1 ? ` (${item.stackSize} at ${formatPrice(c.divines, ex)} each)` : "";
+      reasons.push(`Worth about ${formatPrice(total, ex)}${each}`);
+      const range = Number.isFinite(c.low) && Number.isFinite(c.high) ? formatRange(c.low * item.stackSize, c.high * item.stackSize, ex) : null;
+      if (range) reasons.push(range);
+      if (total >= 1) return { verdict: "valuable", headline: `Valuable: about ${formatPrice(total, ex)}`, reasons };
+      if (total >= 0.1) return { verdict: "sell", headline: `Worth about ${formatPrice(total, ex)}`, reasons };
     }
     if (item.rarity === "Unique") {
-      const u = prices.uniqueBases?.find((x) => x.baseType === base);
-      const exact = u?.names?.includes(item.name);
-      if (u && u.divines !== null) {
-        reasons.push(
-          exact && u.names[0] === item.name
-            ? `${item.name}: about ${fmt(u.divines)} divines`
-            : `Uniques on this base go up to ${fmt(u.divines)} divines (${u.names[0]})`,
-        );
-        if (exact && u.names[0] === item.name && u.divines >= 0.5) {
-          return { verdict: "valuable", headline: "Valuable unique", reasons };
+      const matches = (prices.uniques ?? []).filter((x) => x.name === item.name && x.divines !== null);
+      if (matches.length) {
+        const best = matches[0];
+        const low = Math.min(...matches.map((m) => m.low ?? m.divines));
+        const high = Math.max(...matches.map((m) => m.high ?? m.divines));
+        reasons.push(`${item.name}: about ${formatPrice(best.divines, ex)}${matches.length > 1 ? " (depends on variant)" : ""}`);
+        const range = formatRange(low, high, ex);
+        if (range) reasons.push(range);
+        const listed = matches.reduce((n, m) => n + m.listings, 0);
+        if (listed < 10) reasons.push(`Only ${listed} listed, so the price is rough`);
+        if (best.divines >= 0.5) return { verdict: "valuable", headline: `Valuable unique: about ${formatPrice(best.divines, ex)}`, reasons };
+      } else {
+        const u = prices.uniqueBases?.find((x) => x.baseType === base);
+        if (u && u.divines !== null) {
+          reasons.push(`No price yet for this unique; on this base they go up to ${formatPrice(u.divines, ex)} (${u.names[0]})`);
         }
       }
     }

@@ -89,10 +89,11 @@ test("item verdicts", () => {
   assert.equal(checkItem(parseItemText(RARE_BOW), ranger).verdict, "build");
   assert.equal(checkItem(parseItemText(RARE_BOW), defaultBuild("Witch")).verdict, "skip");
   assert.equal(checkItem(parseItemText(QUALITY_BOOTS), defaultBuild("Witch")).verdict, "salvage");
-  const prices = { currency: [{ name: "Divine Orb", divines: 1 }], uniqueBases: [] };
+  const prices = { currency: [{ name: "Divine Orb", divines: 1, low: 0.9, high: 1.2 }], uniqueBases: [], uniques: [] };
   const v = checkItem(parseItemText(DIVINES), ranger, { prices });
   assert.equal(v.verdict, "valuable");
-  assert.match(v.reasons[0], /about 3 divines/);
+  assert.equal(v.reasons[0], "Worth about 3 div (3 at 1 div each)");
+  assert.equal(v.reasons[1], "2.7 div to 3.6 div this week");
 });
 
 // A build with two leveling trees, gear and gems.
@@ -143,4 +144,29 @@ test("copied rare matching the build's target mods is an upgrade", () => {
   const v = checkItem(parseItemText(RARE_BOW), ranger, { guide: g, basesByClass: BASES });
   assert.equal(v.verdict, "upgrade");
   assert.match(v.reasons[0], /Weapon 1: the build's base, 2 of 3 target mods/);
+});
+
+const UNIQUE_RING = `Item Class: Rings
+Rarity: Unique
+Blackheart
+Iron Ring
+--------
+Item Level: 50
+--------
++2 to maximum Life
+`;
+
+test("unique price with a range, in exalted when under a divine", () => {
+  const prices = {
+    exaltedDivines: 0.01,
+    currency: [],
+    uniqueBases: [],
+    uniques: [{ name: "Blackheart", baseType: "Iron Ring", divines: 0.05, low: 0.04, high: 0.08, listings: 4 }],
+  };
+  const v = checkItem(parseItemText(UNIQUE_RING), defaultBuild("Witch"), { prices });
+  assert.deepEqual(v.reasons.slice(0, 3), [
+    "Blackheart: about 5 ex",
+    "4 ex to 8 ex this week",
+    "Only 4 listed, so the price is rough",
+  ]);
 });

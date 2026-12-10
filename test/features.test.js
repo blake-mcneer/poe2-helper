@@ -154,7 +154,7 @@ const ninja = {
             { id: "annul", name: "Orb of Annulment" },
         ],
         lines: [
-          { id: "divine", primaryValue: 200 },
+          { id: "divine", primaryValue: 200, sparkline: { data: [0, 10, -10, 0] } },
           { id: "mirror", primaryValue: 90000 },
           { id: "chaos", primaryValue: 10 },
           { id: "regal", primaryValue: 0.5 },
@@ -170,7 +170,7 @@ const ninja = {
       body: {
         lines: [
           { name: "Cheap Ring", baseType: "Iron Ring", primaryValue: 2 },
-          { name: "Great Ring", baseType: "Gold Ring", primaryValue: 400 },
+          { name: "Great Ring", baseType: "Gold Ring", primaryValue: 400, listingCount: 12, sparkLine: { data: [0, 25, 0] } },
           { name: "Meh Ring", baseType: "Gold Ring", primaryValue: 5 },
         ],
       },
@@ -186,6 +186,12 @@ test("price tiers are worked out in divines", () => {
   assert.deepEqual(p.tiers.goodCurrency, ["Orb of Annulment"]);
   assert.deepEqual(p.tiers.valuableUniqueBases, ["Gold Ring"]);
   assert.deepEqual(p.uniqueBases[0].names, ["Great Ring", "Meh Ring"]);
+  // Week ranges from the sparkline
+  const divine = p.currency.find((c) => c.name === "Divine Orb");
+  assert.equal(divine.low, 0.9);
+  assert.equal(divine.high, 1.1);
+  const great = p.uniques.find((u) => u.name === "Great Ring");
+  assert.deepEqual([great.divines, great.low, great.high, great.listings], [2, 2, 2.5, 12]);
 });
 
 test("price data without a divine price is rejected", () => {

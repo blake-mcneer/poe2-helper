@@ -14,6 +14,17 @@ export const TIERS = {
 
 const round = (n) => Math.round(n * 1000) / 1000;
 
+// poe.ninja's sparkline holds the last week as percent change, ending with
+// today. Turn it into the week's low and high around the current value.
+export function weekRange(value, sparkline) {
+  const data = (sparkline?.data ?? []).filter((d) => Number.isFinite(d));
+  if (data.length < 2 || !Number.isFinite(value)) return { low: value, high: value };
+  const now = 1 + data.at(-1) / 100;
+  if (now <= 0) return { low: value, high: value };
+  const values = data.map((d) => (value * (1 + d / 100)) / now).filter((v) => v > 0);
+  return { low: Math.min(value, ...values), high: Math.max(value, ...values) };
+}
+
 // Exchange overviews list values by item id; names are in the top-level
 // items list (core.items only holds the reference currencies).
 function exchangeRows(body) {
@@ -21,7 +32,10 @@ function exchangeRows(body) {
     [...(body?.core?.items ?? []), ...(body?.items ?? [])].map((i) => [i.id, i.name ?? i.text]),
   );
   return (body?.lines ?? [])
-    .map((l) => ({ name: names.get(l.id) ?? l.name ?? null, value: Number(l.primaryValue) }))
+    .map((l) => {
+      const value = Number(l.primaryValue);
+      return { name: names.get(l.id) ?? l.name ?? null, value, ...weekRange(value, l.sparkline ?? l.sparkLine) };
+    })
     .filter((r) => r.name && Number.isFinite(r.value) && r.value > 0);
 }
 
@@ -33,14 +47,27 @@ export function summarizePrices({ league, exchange, uniques, now = new Date() })
 
   const toDiv = (v) => (divineValue ? round(v / divineValue) : null);
   const currency = rows
-    .map((r) => ({ name: r.name, value: round(r.value), divines: toDiv(r.value) }))
+    .map((r) => ({ name: r.name, value: round(r.value), divines: toDiv(r.value), low: toDiv(r.low), high: toDiv(r.high) }))
     .sort((a, b) => b.value - a.value);
 
+  // Each unique's price, week range and how many are listed (few listings
+  // means a shaky price).
+  const uniqueList = [];
   const byBase = new Map();
   for (const u of uniques) {
     for (const l of u.body?.lines ?? []) {
       const value = Number(l.primaryValue);
       if (!l.baseType || !Number.isFinite(value)) continue;
+      const range = weekRange(value, l.sparkLine ?? l.sparkline);
+      uniqueList.push({
+        name: l.name,
+        baseType: l.baseType,
+        ...(l.variant ? { variant: l.variant } : {}),
+        divines: toDiv(value),
+        low: toDiv(range.low),
+        high: toDiv(range.high),
+        listings: Number(l.listingCount) || 0,
+      });
       const entry = byBase.get(l.baseType) ?? { baseType: l.baseType, maxValue: 0, names: [] };
       if (value > entry.maxValue) {
         entry.maxValue = value;
@@ -56,6 +83,7 @@ export function summarizePrices({ league, exchange, uniques, now = new Date() })
     .sort((a, b) => b.maxValue - a.maxValue);
 
   const at = (list, min) => list.filter((x) => x.divines !== null && x.divines >= min);
+  const exalted = currency.find((c) => c.name === "Exalted Orb");
   return {
     generatedAt: now.toISOString(),
     source: "poe.ninja",
@@ -67,8 +95,10 @@ export function summarizePrices({ league, exchange, uniques, now = new Date() })
       goodCurrency: currency.filter((c) => c.divines !== null && c.divines >= TIERS.good && c.divines < TIERS.top).map((c) => c.name),
       valuableUniqueBases: at(uniqueBases, TIERS.unique).map((u) => u.baseType),
     },
+    exaltedDivines: exalted?.divines ?? null,
     currency,
     uniqueBases,
+    uniques: uniqueList.sort((a, b) => (b.divines ?? 0) - (a.divines ?? 0)),
   };
 }
 
@@ -78,4 +108,19 @@ export function validatePrices(data) {
   if (!Array.isArray(data.currency) || data.currency.length < 5) return "too few currency prices";
   if (!data.tiers) return "tiers missing";
   return null;
+}
+
+// A price for people: divines when it's at least one, otherwise exalted orbs.
+export function formatPrice(divines, exaltedDivines) {
+  if (divines === null || divines === undefined || !Number.isFinite(divines)) return "?";
+  const n = (x) => (x >= 100 ? Math.round(x).toLocaleString("en-US") : x >= 10 ? String(Math.round(x)) : String(Number(x.toPrecision(2))));
+  if (divines >= 1 || !exaltedDivines) return `${n(divines)} div`;
+  return `${n(divines / exaltedDivines)} ex`;
+}
+
+export function formatRange(low, high, exaltedDivines) {
+  if (low === null || high === null || low === undefined || high === undefined) return null;
+  const a = formatPrice(low, exaltedDivines);
+  const b = formatPrice(high, exaltedDivines);
+  return a === b ? null : `${a} to ${b} this week`;
 }
