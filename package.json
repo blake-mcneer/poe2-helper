@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build:filter": "node src/cli.js config/example-build.json out/poe2-helper.filter",
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "engines": {
     "node": ">=20"
