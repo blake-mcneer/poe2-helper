@@ -8,7 +8,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildFilter, validateBuild } from "../src/filter.js";
-import { applyGameData, validateGameData } from "../src/gamedata.js";
+import { applyGameData, basesByFilterClass, validateGameData } from "../src/gamedata.js";
 import { candidateLogPaths, lastLevelUp, readTail, watchLog } from "../src/logwatch.js";
 import { CLASSES, DEFENCES, ITEM_CLASSES, PHASES, defaultBuild, phaseForLevel } from "../src/profiles.js";
 
@@ -101,7 +101,7 @@ function publicState() {
     lastWritten: settings.lastWritten ?? null,
     data: { CLASSES, ITEM_CLASSES: itemClasses, DEFENCES, PHASES },
     gameData: gameData
-      ? { source: gameData.source, generatedAt: gameData.generatedAt, bases: gameData.bases }
+      ? { source: gameData.source, generatedAt: gameData.generatedAt, bases: basesByFilterClass(gameData) }
       : null,
   };
 }

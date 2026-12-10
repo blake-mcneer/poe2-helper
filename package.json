@@ -1,6 +1,6 @@
 {
   "name": "poe2-helper",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Desktop helper for Path of Exile 2: a loot filter that follows your class, build and level. Stays inside the game's terms of service.",
   "type": "module",
   "bin": {
@@ -40,8 +40,7 @@
         "nsis",
         "portable"
       ],
-      "icon": "build/icon.png",
-      "signAndEditExecutable": false
+      "icon": "build/icon.png"
     },
     "nsis": {
       "oneClick": true,

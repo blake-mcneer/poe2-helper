@@ -21,6 +21,9 @@ export const ITEM_CLASSES = {
   "Traps": { kind: "weapon", confirmed: false },
   "One Hand Swords": { kind: "weapon", confirmed: false },
   "Two Hand Swords": { kind: "weapon", confirmed: false },
+  "One Hand Axes": { kind: "weapon", confirmed: false },
+  "Two Hand Axes": { kind: "weapon", confirmed: false },
+  "Flails": { kind: "weapon", confirmed: false },
   // Off-hands
   "Quivers": { kind: "offhand", confirmed: true },
   "Foci": { kind: "offhand", confirmed: true },

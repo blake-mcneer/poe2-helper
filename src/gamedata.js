@@ -5,11 +5,31 @@
 export const DATA_FILE = "data/game-data.json";
 export const MIN_CLASSES = 10; // sanity check: a real data set has many more
 
-// Turns wiki rows ({ name, class, drop_level }) into the app's data shape.
+// The wiki names item classes in the singular ("Dagger", "Staff"); loot
+// filters use the plural ("Daggers", "Staves"). Already-plural names pass
+// through unchanged, so this is safe to apply twice.
+const PLURALS = { Staff: "Staves", Quarterstaff: "Quarterstaves", Focus: "Foci", Foci: "Foci" };
+export function toFilterClass(name) {
+  if (PLURALS[name]) return PLURALS[name];
+  return name.endsWith("s") ? name : `${name}s`;
+}
+
+// Data keyed by filter class names, whichever form the file uses.
+function filterView(data) {
+  const bases = {};
+  for (const [cls, list] of Object.entries(data.bases)) {
+    (bases[toFilterClass(cls)] ??= []).push(...list);
+  }
+  return { classes: new Set(data.itemClasses.map(toFilterClass)), bases };
+}
+
+// Turns wiki rows ({ name, class, drop_level }) into the app's data shape,
+// keyed by filter class names.
 export function normalizeRows(rows, { source, now = new Date() } = {}) {
   const bases = {};
   for (const row of rows) {
-    const cls = String(row.class ?? "").trim();
+    const raw = String(row.class ?? "").trim();
+    const cls = raw && toFilterClass(raw);
     const name = String(row.name ?? "").trim();
     if (!cls || !name) continue;
     const dropLevel = Number(row.drop_level ?? row["drop level"]) || 1;
@@ -41,7 +61,7 @@ export function validateGameData(data) {
 // Classes the wiki doesn't list keep their built-in flag.
 export function applyGameData(itemClasses, data) {
   if (validateGameData(data)) return { ...itemClasses };
-  const known = new Set(data.itemClasses);
+  const known = filterView(data).classes;
   return Object.fromEntries(
     Object.entries(itemClasses).map(([name, info]) => [
       name,
@@ -54,7 +74,13 @@ export function applyGameData(itemClasses, data) {
 // chase-base suggestions.
 export function basesFor(data, classes) {
   if (validateGameData(data)) return [];
+  const { bases } = filterView(data);
   return classes
-    .flatMap((c) => (data.bases[c] ?? []).map((b) => ({ ...b, class: c })))
+    .flatMap((c) => (bases[c] ?? []).map((b) => ({ ...b, class: c })))
     .sort((a, b) => a.dropLevel - b.dropLevel || a.name.localeCompare(b.name));
+}
+
+// Bases keyed by filter class name, for sending to the window.
+export function basesByFilterClass(data) {
+  return validateGameData(data) ? {} : filterView(data).bases;
 }
