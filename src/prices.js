@@ -14,9 +14,12 @@ export const TIERS = {
 
 const round = (n) => Math.round(n * 1000) / 1000;
 
-// Exchange overviews list values by item id; names live in core.items.
+// Exchange overviews list values by item id; names are in the top-level
+// items list (core.items only holds the reference currencies).
 function exchangeRows(body) {
-  const names = new Map((body?.core?.items ?? []).map((i) => [i.id, i.name ?? i.text]));
+  const names = new Map(
+    [...(body?.core?.items ?? []), ...(body?.items ?? [])].map((i) => [i.id, i.name ?? i.text]),
+  );
   return (body?.lines ?? [])
     .map((l) => ({ name: names.get(l.id) ?? l.name ?? null, value: Number(l.primaryValue) }))
     .filter((r) => r.name && Number.isFinite(r.value) && r.value > 0);

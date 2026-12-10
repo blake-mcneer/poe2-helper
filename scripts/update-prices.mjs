@@ -63,13 +63,18 @@ async function main() {
     console.log("core.items[0]:", JSON.stringify(sample?.core?.items?.[0])?.slice(0, 400));
     console.log("lines[0]:", JSON.stringify(sample?.lines?.[0])?.slice(0, 400));
     console.log("lines count:", sample?.lines?.length, "items count:", sample?.core?.items?.length);
-    console.log("unique lines[0]:", JSON.stringify(uniques[0]?.body?.lines?.[0])?.slice(0, 400));
+    console.log("items[0]:", JSON.stringify(sample?.items?.[0])?.slice(0, 300));
+    const u = uniques[0]?.body;
+    console.log("unique types fetched:", uniques.map((x) => x.type).join(", "));
+    console.log("unique response keys:", u && Object.keys(u));
+    console.log("unique lines[0]:", JSON.stringify(u?.lines?.[0] ?? u?.items?.[0])?.slice(0, 400));
     throw new Error(`Refusing to save suspicious prices: ${problem}`);
   }
   console.log(
     `${data.currency.length} priced currency items, ${data.uniqueBases.length} unique bases; ` +
       `1 divine = ${data.divineValue} ${data.unit}`,
   );
+  console.log("unique types fetched:", uniques.map((x) => x.type).join(", "), "keys:", uniques[0] && Object.keys(uniques[0].body ?? {}));
   console.log("Top currency:", data.currency.slice(0, 8).map((c) => `${c.name} ${c.divines}d`).join(", "));
   if (dryRun) return;
 

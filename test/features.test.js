@@ -142,15 +142,17 @@ const ninja = {
       body: {
         core: {
           primary: "exalted",
-          items: [
+          items: [{ id: "divine", name: "Divine Orb" }],
+        },
+        // As poe.ninja sends it: names in the top-level items list.
+        items: [
             { id: "divine", name: "Divine Orb" },
             { id: "mirror", name: "Mirror of Kalandra" },
             { id: "chaos", name: "Chaos Orb" },
             { id: "regal", name: "Regal Orb" },
             { id: "alch", name: "Orb of Alchemy" },
             { id: "annul", name: "Orb of Annulment" },
-          ],
-        },
+        ],
         lines: [
           { id: "divine", primaryValue: 200 },
           { id: "mirror", primaryValue: 90000 },
