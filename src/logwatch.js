@@ -12,6 +12,28 @@ export function parseLevelUp(line) {
   return { character: m[1], className: m[2], level: Number(m[3]) };
 }
 
+// Zone changes. The log has both a "Generating level N area "ID"" line and a
+// "You have entered NAME." line; either is enough.
+const GENERATING = /Generating level (\d+) area "([^"]+)"/;
+const ENTERED = /\] : You have entered (.+?)\.\s*$/;
+
+export function parseZone(line) {
+  let m = GENERATING.exec(line);
+  if (m) return { areaId: m[2], level: Number(m[1]) };
+  m = ENTERED.exec(line);
+  if (m) return { name: m[1] };
+  return null;
+}
+
+export function lastZone(text) {
+  const lines = text.split(/\r?\n/);
+  for (let i = lines.length - 1; i >= 0; i--) {
+    const hit = parseZone(lines[i]);
+    if (hit) return hit;
+  }
+  return null;
+}
+
 // Finds the most recent level-up in a chunk of log text.
 export function lastLevelUp(text) {
   const lines = text.split(/\r?\n/);
@@ -57,7 +79,7 @@ export async function readTail(path, maxBytes = 2 * 1024 * 1024) {
 // Polls the log for new lines and calls onLevelUp for each level-up.
 // Polling (every couple of seconds) is used because file-change events are
 // unreliable for a file the game keeps open.
-export function watchLog(path, onLevelUp, { intervalMs = 2000, onError = () => {} } = {}) {
+export function watchLog(path, onLevelUp, { intervalMs = 2000, onError = () => {}, onZone = () => {} } = {}) {
   let offset = null;
   let busy = false;
   let partial = "";
@@ -76,6 +98,8 @@ export function watchLog(path, onLevelUp, { intervalMs = 2000, onError = () => {
         for (const line of lines) {
           const hit = parseLevelUp(line);
           if (hit) onLevelUp(hit);
+          const zone = parseZone(line);
+          if (zone) onZone(zone);
         }
       }
     } catch (err) {

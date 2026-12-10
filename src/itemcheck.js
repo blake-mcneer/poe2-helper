@@ -68,7 +68,7 @@ const fmt = (d) => String(d >= 10 ? Math.round(d) : d >= 1 ? Number(d.toFixed(1)
 
 // Returns { verdict, headline, reasons[] }.
 // verdict: "valuable" | "upgrade" | "build" | "sell" | "salvage" | "craft" | "skip"
-export function checkItem(item, build, { guide = null, prices = null, basesByClass = {} } = {}) {
+export function checkItem(item, build, { guide = null, prices = null, basesByClass = {}, uniquesByBase = null } = {}) {
   const reasons = [];
   const base = resolveBase(item, basesByClass);
   const ownWeapon = build.weaponClasses?.includes(item.itemClass);
@@ -114,6 +114,24 @@ export function checkItem(item, build, { guide = null, prices = null, basesByCla
         }
       }
     }
+  }
+
+  // Unidentified unique: the game only shows the base, so list what it could be.
+  if (item.rarity === "Unique" && item.unidentified && uniquesByBase?.[base]?.length) {
+    const ex = prices?.exaltedDivines;
+    const options = uniquesByBase[base].map((name) => {
+      const p = prices?.uniques?.find((x) => x.name === name && x.divines !== null);
+      return { name, divines: p?.divines ?? null };
+    });
+    options.sort((a, b) => (b.divines ?? -1) - (a.divines ?? -1));
+    const list = options.slice(0, 4).map((o) => (o.divines !== null ? `${o.name} (${formatPrice(o.divines, ex)})` : o.name));
+    const more = options.length > 4 ? ` and ${options.length - 4} more` : "";
+    const top = options[0];
+    return {
+      verdict: top?.divines >= 0.5 ? "valuable" : "sell",
+      headline: options.length === 1 ? `Unidentified: ${top.name}` : `Unidentified: one of ${options.length} uniques`,
+      reasons: [`Could be ${list.join(", ")}${more}`, "Identify it to know which"],
+    };
   }
 
   // 2. Build guide gear targets

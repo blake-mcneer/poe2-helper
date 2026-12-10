@@ -14,10 +14,13 @@ import { parseGuide, specForLevel } from "../src/guide.js";
 import { checkItem, looksLikeItem, parseItemText } from "../src/itemcheck.js";
 import { validateTree } from "../src/tree.js";
 import { createClipboardWatcher } from "../src/clipwatch.js";
+import { validatePobData } from "../src/pobdata.js";
+import { openRewards, resolveZone, rewardId, rewardsInZone } from "../src/campaign.js";
+import { findBuildLinks, libraryOptions, rememberBuild, validateBuilds } from "../src/library.js";
 import { decodeBuild, encodeBuild, isFriendCode } from "../src/presets.js";
 import { previewDrops, sampleDrops } from "../src/preview.js";
 import { validatePrices } from "../src/prices.js";
-import { candidateLogPaths, lastLevelUp, readTail, watchLog } from "../src/logwatch.js";
+import { candidateLogPaths, lastLevelUp, lastZone, readTail, watchLog } from "../src/logwatch.js";
 import { CLASSES, DEFENCES, ITEM_CLASSES, PHASES, defaultBuild, phaseForLevel } from "../src/profiles.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -31,6 +34,7 @@ let settings = null;
 let stopWatching = null;
 let itemClasses = ITEM_CLASSES;
 let pendingGuide = null;
+let pendingLibraryEntry = null;
 let popup = null;
 let guideWin = null;
 let popupTimer = null;
@@ -51,10 +55,15 @@ const datasets = {
   },
   prices: { file: "prices.json", validate: validatePrices, value: null, onChange: () => {} },
   tree: { file: "tree.json", validate: validateTree, value: null, onChange: () => {} },
+  pobData: { file: "pob-data.json", validate: validatePobData, value: null, onChange: () => {} },
+  // The shared build list: the copy on GitHub always wins, even if someone
+  // edited it without touching its date.
+  builds: { file: "builds.json", validate: validateBuilds, value: null, onChange: () => {}, preferRemote: true },
 };
 const gameData = () => datasets.gameData.value;
 const prices = () => datasets.prices.value;
 const tree = () => datasets.tree.value;
+const pobData = () => datasets.pobData.value;
 
 async function readJson(path) {
   try {
@@ -64,10 +73,11 @@ async function readJson(path) {
   }
 }
 
-function useData(key, candidate) {
+function useData(key, candidate, { force = false } = {}) {
   const ds = datasets[key];
   if (ds.validate(candidate)) return false;
-  if (ds.value && candidate.generatedAt <= ds.value.generatedAt) return false;
+  if (force && JSON.stringify(candidate) === JSON.stringify(ds.value)) return false;
+  if (!force && ds.value && candidate.generatedAt <= ds.value.generatedAt) return false;
   ds.value = candidate;
   ds.onChange(candidate);
   return true;
@@ -87,7 +97,7 @@ async function refreshData() {
       const res = await net.fetch(`${RAW}/${ds.file}`, { signal: AbortSignal.timeout(8000) });
       if (!res.ok) continue; // offline, not published yet, or the repo is private
       const fresh = await res.json();
-      if (useData(key, fresh)) {
+      if (useData(key, fresh, { force: !!ds.preferRemote })) {
         await mkdir(app.getPath("userData"), { recursive: true });
         await writeFile(join(app.getPath("userData"), ds.file), JSON.stringify(fresh));
         changed = true;
@@ -182,6 +192,31 @@ async function onLevelUp(hit) {
   sendGuide();
 }
 
+// Entering a zone: remember it, and if it has a quest reward the player
+// hasn't ticked off, show a reminder by the cursor.
+function onZone(z) {
+  try {
+    const zone = resolveZone(z, pobData()?.areas);
+    if (!zone || zone.name === settings.zone?.name) return;
+    settings.zone = zone;
+    trace("zone", zone.name, zone.act ?? "", zone.level ?? "");
+    const done = settings.guideProgress?.rewards ?? {};
+    const here = rewardsInZone(pobData()?.questRewards, zone.name).filter((r) => !done[rewardId(r)]);
+    if (here.length && overlaySettings().zoneReminders) {
+      showItemResult({
+        verdict: "zone",
+        item: { rarity: `Act ${zone.act ?? "?"}`, name: zone.name, baseType: null, itemLevel: null },
+        headline: "Don't skip: permanent reward here",
+        reasons: here.map((r) => `${r.from}: ${r.reward}`),
+      });
+    }
+    saveSettings().catch(() => {});
+    sendGuide();
+  } catch (err) {
+    trace("zone error", err.message);
+  }
+}
+
 async function startWatching() {
   stopWatching?.();
   stopWatching = null;
@@ -197,8 +232,15 @@ async function startWatching() {
   } catch (err) {
     console.error("Could not read log:", err);
   }
+  try {
+    const z = lastZone(await readTail(settings.logPath));
+    if (z) settings.zone = resolveZone(z, pobData()?.areas);
+  } catch {
+    // no zone yet
+  }
   stopWatching = watchLog(settings.logPath, (hit) => onLevelUp(hit).catch(console.error), {
     onError: (err) => console.error("Log watch:", err.message),
+    onZone: (z) => onZone(z),
   });
 }
 
@@ -212,9 +254,13 @@ ipcMain.handle("save-build", async (_e, build) => {
   const classChanged = build.className !== settings.build.className;
   settings.build = build;
   if (classChanged) settings.character = null;
+  if (pendingLibraryEntry && pendingLibraryEntry.className === build.className) {
+    settings.myBuilds = rememberBuild(settings.myBuilds, pendingLibraryEntry);
+    pendingLibraryEntry = null;
+  }
   if (pendingGuide && pendingGuide.className === build.className) {
     settings.guide = pendingGuide;
-    settings.guideProgress = { nodes: {}, gear: {}, gems: {} };
+    settings.guideProgress = { ...(settings.guideProgress ?? {}), nodes: {}, gear: {}, gems: {} };
     pendingGuide = null;
     sendGuide();
   } else if (classChanged) {
@@ -244,7 +290,11 @@ ipcMain.handle("import-build", async (_e, text) => {
   try {
     const input = String(text ?? "").trim();
     if (!input) throw new Error("Paste a build code or link first.");
-    if (isFriendCode(input)) return { ok: true, build: decodeBuild(input), from: "friend code" };
+    if (isFriendCode(input)) {
+      const b = decodeBuild(input);
+      pendingLibraryEntry = { name: `${b.ascendancy} (friend code)`, className: b.className, ascendancy: b.ascendancy, source: input };
+      return { ok: true, build: b, from: "friend code" };
+    }
 
     let code = input;
     let from = "Path of Building code";
@@ -270,9 +320,10 @@ ipcMain.handle("import-build", async (_e, text) => {
       ascendancy: build.ascendancy,
       from,
       importedAt: new Date().toISOString(),
-      ...parseGuide(xml, { tree: tree(), basesByClass, classForBase }),
+      ...parseGuide(xml, { tree: tree(), basesByClass, classForBase, className: build.className, ascendancy: build.ascendancy }),
     };
     const g = pendingGuide;
+    pendingLibraryEntry = { name: `${build.ascendancy} (${from})`, className: build.className, ascendancy: build.ascendancy, source: input };
     return {
       ok: true,
       build,
@@ -345,6 +396,7 @@ function overlaySettings() {
     itemCheck: settings.overlay.itemCheck !== false,
     hotkey: settings.overlay.hotkey ?? "CommandOrControl+Shift+G",
     seconds: settings.overlay.seconds ?? 6,
+    zoneReminders: settings.overlay.zoneReminders !== false,
   };
 }
 
@@ -396,6 +448,7 @@ function checkText(text) {
     guide: settings.guide,
     prices: prices(),
     basesByClass: basesByFilterClass(gameData()),
+    uniquesByBase: pobData()?.uniquesByBase,
   });
   return { item: { name: item.name, baseType: item.baseType, itemClass: item.itemClass, rarity: item.rarity, itemLevel: item.itemLevel }, ...verdict };
 }
@@ -415,17 +468,33 @@ function startClipboardWatch() {
 function guidePayload() {
   const g = settings.guide;
   const level = settings.build.characterLevel;
-  if (!g) return { guide: null, level };
+  const progress = settings.guideProgress ?? { nodes: {}, gear: {}, gems: {}, rewards: {} };
+  const rewards = pobData()?.questRewards ?? [];
+  const campaign = {
+    zone: settings.zone ?? null,
+    rewards: rewards.map((r) => ({ ...r, id: rewardId(r), done: !!progress.rewards?.[rewardId(r)], here: settings.zone ? r.area.toLowerCase() === settings.zone.name?.toLowerCase() : false })),
+    open: openRewards(rewards, progress.rewards ?? {}, settings.zone?.act).length,
+  };
+  if (!g) return { guide: null, level, campaign, progress };
   const auto = specForLevel(g.specs, level);
   const idx = settings.guideSpecIndex ?? g.specs.indexOf(auto);
   return {
     level,
     character: settings.character,
-    guide: { from: g.from, className: g.className, ascendancy: g.ascendancy, gear: g.gear, skills: g.skills, specs: g.specs.map((s) => ({ title: s.title, level: s.level, nodeCount: s.nodeCount })) },
+    guide: {
+      from: g.from,
+      className: g.className,
+      ascendancy: g.ascendancy,
+      gear: g.gear,
+      skills: g.skills.map((sk) => ({ ...sk, gems: sk.gems.map((gem) => ({ ...gem, info: pobData()?.gems?.[gem.name] ?? null })) })),
+      specs: g.specs.map((s) => ({ title: s.title, level: s.level, nodeCount: s.nodeCount })),
+    },
+    campaign,
+    weaponClasses: settings.build.weaponClasses,
     specIndex: idx,
     autoSpecIndex: g.specs.indexOf(auto),
     spec: g.specs[idx] ?? null,
-    progress: settings.guideProgress ?? { nodes: {}, gear: {}, gems: {} },
+    progress,
     treeLoaded: !!tree(),
   };
 }
@@ -466,8 +535,22 @@ function registerHotkey() {
 }
 
 ipcMain.handle("guide-state", () => guidePayload());
+
+ipcMain.handle("library", (_e, className) => ({
+  ...libraryOptions(datasets.builds.value?.builds ?? [], settings.myBuilds ?? [], className),
+  find: findBuildLinks(className),
+}));
+ipcMain.handle("library-forget", async (_e, source) => {
+  settings.myBuilds = (settings.myBuilds ?? []).filter((b) => b.source !== source);
+  await saveSettings();
+  return true;
+});
+// Only the build sites the app lists can be opened.
+ipcMain.handle("open-external", (_e, url) => {
+  if (/^https:\/\/(poe\.ninja|maxroll\.gg|mobalytics\.gg|pobb\.in|pob\.codes)\//.test(String(url))) shell.openExternal(url);
+});
 ipcMain.handle("guide-toggle", async (_e, { kind, id }) => {
-  settings.guideProgress ??= { nodes: {}, gear: {}, gems: {} };
+  settings.guideProgress ??= { nodes: {}, gear: {}, gems: {}, rewards: {} };
   const bucket = (settings.guideProgress[kind] ??= {});
   if (bucket[id]) delete bucket[id];
   else bucket[id] = true;
@@ -484,7 +567,7 @@ ipcMain.handle("guide-spec", async (_e, index) => {
 ipcMain.handle("guide-show", (_e, show) => toggleGuide(show));
 ipcMain.handle("guide-clear", async () => {
   settings.guide = null;
-  settings.guideProgress = null;
+  settings.guideProgress = { rewards: settings.guideProgress?.rewards ?? {} };
   await saveSettings();
   sendGuide();
   return publicState();

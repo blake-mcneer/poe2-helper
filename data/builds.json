@@ -1,0 +1,5 @@
+{
+  "about": "Shared build library for PoE2 Helper. Every copy of the app downloads this list. Add a build by adding an entry: name, className (Warrior, Huntress, Sorceress, Mercenary, Monk, Druid, Ranger, Witch, Shadow, Duelist), ascendancy, source (a Maxroll, pob.codes or pobb.in link, a Path of Building code, or a PoE2 Helper friend code), and optional notes and addedBy.",
+  "generatedAt": "2026-12-10T00:00:00.000Z",
+  "builds": []
+}

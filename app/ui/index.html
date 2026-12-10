@@ -26,6 +26,11 @@
     <button class="ghost" id="importBtn" type="button">Import</button>
     <button class="ghost" id="shareBtn" type="button">Share my build</button>
   </section>
+  <section class="librarybar">
+    <label for="library">Build library</label>
+    <select id="library"></select>
+    <span class="find" id="findLinks"></span>
+  </section>
   <p class="importmsg" id="importMsg" hidden></p>
 
   <main>
@@ -80,6 +85,7 @@
       <div>
         <h3>Item check</h3>
         <label class="check"><input type="checkbox" id="itemCheck" /> Check items I copy in game (Ctrl+C)</label>
+        <label class="check"><input type="checkbox" id="zoneReminders" /> Remind me of permanent rewards when I enter a zone</label>
         <p class="hint">Hover an item and press Ctrl+C; a note pops up by your cursor saying if it fits your build, is worth selling, or should be salvaged. On a controller, bind Ctrl+C to a button in Steam Input. Play in <b>Windowed Fullscreen</b> so overlays can show on top.</p>
         <button class="ghost" id="tryCheck" type="button">Try it</button>
       </div>

@@ -80,6 +80,36 @@ function renderGear() {
   return parts;
 }
 
+function renderCampaign() {
+  const c = data.campaign;
+  if (!c?.rewards?.length) return [el("div", { className: "empty", textContent: "Campaign data isn't loaded yet." })];
+  const parts = [];
+  if (c.zone) {
+    parts.push(el("div", { className: "progress" }, "You're in ", el("b", { textContent: c.zone.name }), c.zone.act ? ` (Act ${c.zone.act}${c.zone.level ? `, area level ${c.zone.level}` : ""})` : ""));
+  }
+  const done = c.rewards.filter((r) => r.done).length;
+  parts.push(progressLine(done, c.rewards.length, "permanent rewards"));
+  const here = c.rewards.filter((r) => r.here && !r.done);
+  if (here.length) {
+    parts.push(el("div", { className: "group", textContent: "In this zone" }));
+    for (const r of here) parts.push(checkRow("rewards", r.id, r.reward, `${r.from}, ${r.area}`));
+  }
+  const open = c.rewards.filter((r) => !r.done && !r.here);
+  const currentAct = c.zone?.act;
+  const acts = [...new Set(open.map((r) => r.act))].sort((a, b) => (a === currentAct ? -1 : b === currentAct ? 1 : a - b));
+  for (const act of acts) {
+    parts.push(el("div", { className: "group", textContent: `Act ${act}${act === currentAct ? " (you're here)" : ""}` }));
+    for (const r of open.filter((x) => x.act === act)) parts.push(checkRow("rewards", r.id, r.reward, `${r.from}, ${r.area}`));
+  }
+  const finished = c.rewards.filter((r) => r.done);
+  if (finished.length) {
+    parts.push(el("div", { className: "group", textContent: "Done" }));
+    for (const r of finished) parts.push(checkRow("rewards", r.id, r.reward, null));
+  }
+  parts.push(el("div", { className: "tip", textContent: "When you enter a zone with a reward you haven't ticked, a reminder pops up by your cursor." }));
+  return parts;
+}
+
 function renderGems() {
   const skills = data.guide.skills;
   if (!skills.length) return [el("div", { className: "empty", textContent: "This build lists no gems." })];
@@ -90,7 +120,16 @@ function renderGems() {
     parts.push(el("div", { className: "group", textContent: s.label }));
     for (const g of s.gems) {
       const tag = g.support ? el("span", { className: "kind support", textContent: "support" }) : null;
-      parts.push(checkRow("gems", g.name, g.name, null, tag));
+      const info = g.info;
+      const bits = [];
+      if (info?.tier) bits.push(`Uncut gem tier ${info.tier}`);
+      if (info?.tags) bits.push(info.tags);
+      if (info?.weapons) {
+        const plural = (w) => ({ Staff: "Staves", Quarterstaff: "Quarterstaves", "Talisman": "Talismans" })[w] ?? (w.endsWith("s") ? w : `${w}s`);
+        const ok = info.weapons.split(/,\s*/).some((w) => (data.weaponClasses ?? []).includes(plural(w.trim())));
+        bits.push(`Needs: ${info.weapons}${ok ? "" : " (not your weapon type!)"}`);
+      }
+      parts.push(checkRow("gems", g.name, g.name, bits.join(" · ") || null, tag));
     }
   }
   return parts;
@@ -112,16 +151,15 @@ function renderLoot() {
 
 function render() {
   const body = $("body");
-  if (!data?.guide) {
+  document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === tab)));
+  $("sub").textContent = data ? `Lv ${data.level}` : "";
+  if (!data?.guide && tab !== "campaign") {
     $("title").textContent = "Build guide";
-    $("sub").textContent = "";
-    body.replaceChildren(el("div", { className: "empty", innerHTML: "No build guide yet.<br><br>In PoE2 Helper, paste a build link from <b>Maxroll</b>, <b>pobb.in</b> or <b>pob.codes</b> (or a Path of Building code), press Import, then Save." }));
+    body.replaceChildren(el("div", { className: "empty", innerHTML: "No build guide yet.<br><br>In PoE2 Helper, pick a build from the library or paste a build link from <b>Maxroll</b>, <b>pobb.in</b> or <b>pob.codes</b> (or a Path of Building code), press Import, then Save.<br><br>The <b>Campaign</b> tab works without a build." }));
     return;
   }
-  $("title").textContent = `${data.guide.ascendancy ?? data.guide.className}`;
-  $("sub").textContent = `Lv ${data.level}`;
-  document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === tab)));
-  const content = { tree: renderTree, gear: renderGear, gems: renderGems, loot: renderLoot }[tab]();
+  $("title").textContent = data.guide ? `${data.guide.ascendancy ?? data.guide.className}` : "Campaign";
+  const content = { campaign: renderCampaign, tree: renderTree, gear: renderGear, gems: renderGems, loot: renderLoot }[tab]();
   const scroll = body.scrollTop;
   body.replaceChildren(...content);
   body.scrollTop = scroll;
@@ -141,5 +179,7 @@ window.poe2.onGuide((g) => {
 });
 (async () => {
   data = await window.poe2.guideState();
+  // Campaign first while leveling without a build; tree otherwise.
+  if (!data?.guide || (data.level < 65 && data.campaign?.open)) tab = "campaign";
   render();
 })();

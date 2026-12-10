@@ -12,6 +12,9 @@ on:
       - scripts/update-data.mjs
       - scripts/update-prices.mjs
       - scripts/update-tree.mjs
+      - scripts/update-pob-data.mjs
+      - src/pobdata.js
+      - data/builds.json
       - src/gamedata.js
       - src/prices.js
   workflow_dispatch:
@@ -40,6 +43,11 @@ jobs:
       - name: Passive tree names from Path of Building
         run: node scripts/update-tree.mjs
         continue-on-error: true
+      - name: Quest rewards, zones, gems and uniques from Path of Building
+        run: node scripts/update-pob-data.mjs
+        continue-on-error: true
+      - name: Check the shared build list
+        run: node scripts/check-builds.mjs
       - name: Commit if changed
         run: |
           if [ -n "$(git status --porcelain data/)" ]; then

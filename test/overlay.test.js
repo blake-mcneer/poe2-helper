@@ -170,3 +170,19 @@ test("unique price with a range, in exalted when under a divine", () => {
     "Only 4 listed, so the price is rough",
   ]);
 });
+
+test("unidentified uniques list what they could be, priciest first", () => {
+  const text = `Item Class: Rings
+Rarity: Unique
+Gold Ring
+--------
+Item Level: 70
+--------
+Unidentified
+`;
+  const prices = { exaltedDivines: 0.01, currency: [], uniqueBases: [], uniques: [{ name: "Andvarius", baseType: "Gold Ring", divines: 3, listings: 50 }] };
+  const v = checkItem(parseItemText(text), defaultBuild("Witch"), { prices, uniquesByBase: { "Gold Ring": ["Perandus Seal", "Andvarius", "Ventor's Gamble"] } });
+  assert.equal(v.verdict, "valuable");
+  assert.equal(v.headline, "Unidentified: one of 3 uniques");
+  assert.equal(v.reasons[0], "Could be Andvarius (3 div), Perandus Seal, Ventor's Gamble");
+});

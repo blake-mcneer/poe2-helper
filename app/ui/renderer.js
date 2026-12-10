@@ -123,11 +123,51 @@ function render() {
   renderStatus();
   renderPhaseToggle();
   renderOverlay();
+  if (libraryCache === null || libraryClass !== build.className) {
+    libraryClass = build.className;
+    renderLibrary();
+  }
   schedulePreview();
+}
+
+let libraryCache = null;
+let libraryClass = null;
+async function renderLibrary() {
+  const lib = await window.poe2.library(build.className);
+  libraryCache = lib;
+  const sel = $("library");
+  const opt = (value, text) => {
+    const o = document.createElement("option");
+    o.value = value;
+    o.textContent = text;
+    return o;
+  };
+  const groups = [];
+  const g1 = document.createElement("optgroup");
+  g1.label = lib.group.length ? "Group builds" : "Group builds (none yet; add them to data/builds.json on GitHub)";
+  lib.group.forEach((b) => g1.append(opt(b.source, b.label + (b.addedBy ? ` (from ${b.addedBy})` : ""))));
+  groups.push(g1);
+  const g2 = document.createElement("optgroup");
+  g2.label = lib.mine.length ? "My builds" : "My builds (your imports are saved here)";
+  lib.mine.forEach((b) => g2.append(opt(b.source, b.label)));
+  groups.push(g2);
+  sel.replaceChildren(opt("", lib.group.length + lib.mine.length ? "Pick a build to load…" : "No saved builds yet"), ...groups);
+  const links = lib.find.map((f) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = f.site;
+    b.title = `Open ${f.site} (${f.what}) in your browser. Copy a build link there and paste it above.`;
+    b.addEventListener("click", () => window.poe2.openExternal(f.url));
+    return b;
+  });
+  const wrap = $("findLinks");
+  wrap.replaceChildren("Find builds: ");
+  links.forEach((l, i) => wrap.append(...(i ? [" · ", l] : [l])));
 }
 
 function renderOverlay() {
   $("itemCheck").checked = state.overlay.itemCheck;
+  $("zoneReminders").checked = state.overlay.zoneReminders;
   if (document.activeElement !== $("hotkey")) $("hotkey").value = state.overlay.hotkey.replace("CommandOrControl", "Ctrl");
   const g = state.guide;
   $("guideSummary").textContent = g
@@ -316,6 +356,7 @@ $("save").addEventListener("click", async () => {
       state = res.state;
       build = structuredClone(state.build);
       setResult(`Saved to ${res.path}`, "ok");
+      renderLibrary();
       $("howto").hidden = false;
       render();
     } else {
@@ -331,6 +372,15 @@ $("baseInput").addEventListener("keydown", (e) => {
   if (e.key === "Enter") addBase();
 });
 
+$("library").addEventListener("change", (e) => {
+  if (!e.target.value) return;
+  $("importInput").value = e.target.value;
+  e.target.value = "";
+  $("importBtn").click();
+});
+$("zoneReminders").addEventListener("change", async (e) => {
+  state = await window.poe2.overlaySettings({ zoneReminders: e.target.checked });
+});
 $("itemCheck").addEventListener("change", async (e) => {
   state = await window.poe2.overlaySettings({ itemCheck: e.target.checked });
 });

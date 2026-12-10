@@ -11,6 +11,9 @@ contextBridge.exposeInMainWorld("poe2", {
   pickLog: () => ipcRenderer.invoke("pick-log"),
   openFilterFolder: () => ipcRenderer.invoke("open-filter-folder"),
   onState: (fn) => ipcRenderer.on("state", (_e, state) => fn(state)),
+  library: (className) => ipcRenderer.invoke("library", className),
+  libraryForget: (source) => ipcRenderer.invoke("library-forget", source),
+  openExternal: (url) => ipcRenderer.invoke("open-external", url),
   // Overlay
   overlaySettings: (changes) => ipcRenderer.invoke("overlay-settings", changes),
   tryItemCheck: () => ipcRenderer.invoke("try-item-check"),

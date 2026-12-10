@@ -13,6 +13,26 @@ and keeps it up to date as you level.
 3. Choose how much to hide (Soft, Regular, Strict) and press **Save filter to game**.
 4. In game: **Options › Game › Item Filter**, choose `poe2-helper`.
 
+### Find a build
+
+The **Build library** dropdown has two lists:
+
+- **Group builds**: a shared list in this repo (`data/builds.json`). Everyone's
+  app downloads it, so a build added there shows up for the whole group.
+- **My builds**: every build you import and save is kept here.
+
+**Find builds** opens poe.ninja (most played builds), Maxroll (guides for your
+class) or Mobalytics in your browser. Copy a build link there and paste it into
+the box. (These sites don't offer their build lists to other apps, so the app
+can't list them itself.)
+
+To add a group build, edit `data/builds.json` on GitHub and add an entry:
+
+```json
+{ "name": "Lightning Arrow", "className": "Ranger", "ascendancy": "Deadeye",
+  "source": "https://pobb.in/abc123", "addedBy": "Blake", "notes": "League starter" }
+```
+
 ### Use someone else's build
 
 Paste into the **Use someone's build** box at the top and press **Import**:
@@ -46,14 +66,21 @@ Play in **Windowed Fullscreen** so the overlay can show on top of the game.
   bind Ctrl+C to a button in Steam Input). A note pops up by your cursor for a
   few seconds: valuable, an upgrade for a slot in your build, your weapon type,
   worth selling, a crafting base, salvage it, or not for your build.
+- **Zone reminders:** when you enter a zone with a permanent quest reward
+  (passive points, resistances, life, spirit) that you haven't ticked off, a
+  reminder pops up by your cursor.
 - **Build guide:** press **Ctrl+Shift+G** (change it in the app) to show or hide
-  a small window with your imported build's goals. It has four tabs:
-  - **Tree:** the build's keystones, notables and ascendancy nodes, for the stage
+  a small window with your imported build's goals. It has five tabs:
+  - **Campaign:** all 29 permanent quest rewards by act, with the zone you're in
+    (read from the game log). Works without an imported build.
+  - **Tree:** the build's keystones, notables and ascendancy nodes, in the order
+    you reach them along the build's path from your class start, for the stage
     that matches your level when the build has leveling trees. Tick them off as
     you take them; the app can't see your real tree.
   - **Gear:** each slot's target item and its key modifiers. Copy items with
     Ctrl+C to compare them.
-  - **Gems:** skill and support gems, grouped by skill.
+  - **Gems:** skill and support gems, grouped by skill, with the uncut gem tier
+    and the weapon each needs (flagged when it's not your weapon type).
   - **Loot:** what to keep for crafting and what to salvage.
 
 The overlay never presses keys or clicks for you; it only reads what you copy.
@@ -135,6 +162,11 @@ nodes) from Path of Building's PoE2 tree data, refreshed by the same daily job.
 If the overlay misbehaves, create an empty `debug.txt` in the app's settings
 folder (`%APPDATA%\PoE2 Helper`); the app then logs what the overlay does there.
 
+`data/pob-data.json` holds campaign quest rewards, zones, gems and the uniques
+on each base, read from [Path of Building (PoE2)](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)'s
+data files (MIT licensed; game data © Grinding Gear Games), refreshed by the same
+daily job. `data/builds.json` is the shared build library; the daily job checks it.
+
 Class data lives in `src/profiles.js`. Item class names there must match the
 game exactly; anything marked `confirmed: false` is never used in hide rules.
 
@@ -151,3 +183,6 @@ game exactly; anything marked `confirmed: false` is never used in hide rules.
 - [x] Filter preview
 - [x] Overlay that checks a copied item (Ctrl+C) against your build
 - [x] Build guide overlay: tree, gear, gems and loot goals
+- [x] Campaign reward checklist and zone reminders
+- [x] Shared build library
+- [ ] Rare price checks via the trade site

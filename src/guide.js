@@ -40,7 +40,7 @@ function titleLevel(title) {
   return n && n <= 100 ? n : null;
 }
 
-export function parseGuide(xml, { tree = null, basesByClass = {}, classForBase = () => null } = {}) {
+export function parseGuide(xml, { tree = null, basesByClass = {}, classForBase = () => null, className = null, ascendancy = null } = {}) {
   const unescape = (s) =>
     s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, "&");
   const attrs = (tag) => Object.fromEntries([...tag.matchAll(/(\w+)="([^"]*)"/g)].map((m) => [m[1], unescape(m[2])]));
@@ -82,7 +82,7 @@ export function parseGuide(xml, { tree = null, basesByClass = {}, classForBase =
       treeVersion: a.treeVersion ?? null,
       active: i + 1 === activeSpec,
       nodeCount: ids.length,
-      nodes: namedNodes(tree, ids),
+      nodes: namedNodes(tree, ids, { className, ascendancy }),
     };
   });
 

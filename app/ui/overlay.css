@@ -30,6 +30,7 @@ html, body { margin: 0; background: transparent; color: var(--text); font: 13px/
 .card.build { border-left-color: var(--gold-hi); } .card.build .headline { color: var(--gold-hi); }
 .card.sell { border-left-color: #e0c060; } .card.sell .headline { color: #f0d890; }
 .card.craft, .card.salvage { border-left-color: #3ddc84; } .card.craft .headline, .card.salvage .headline { color: #7ef0b0; }
+.card.zone { border-left-color: #b48cff; } .card.zone .headline { color: #d2b8ff; }
 .card.skip { border-left-color: #6b645a; opacity: 0.92; } .card.skip .headline { color: var(--muted); }
 
 /* ---------- Build guide ---------- */
