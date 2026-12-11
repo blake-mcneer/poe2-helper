@@ -176,7 +176,24 @@ async function renderLibrary() {
   wrap.append(" · ", folder);
 }
 
+function renderClip(c) {
+  const el = $("clipStatus");
+  if (!state.overlay.itemCheck) {
+    el.textContent = "Item check is off.";
+    return;
+  }
+  if (!c) {
+    el.textContent = "Waiting: nothing copied since the app started. Hover an item in game and press Ctrl+C.";
+    return;
+  }
+  const when = new Date(c.at).toLocaleTimeString();
+  if (c.error) el.textContent = `Last copy at ${when}: couldn't read the clipboard (${c.error}).`;
+  else if (c.isItem) el.textContent = `Last copy at ${when}: an item ✓ (${c.preview})`;
+  else el.textContent = `Last copy at ${when}: not an item, so no popup. It started with: "${c.preview}"`;
+}
+
 function renderOverlay() {
+  renderClip(state.lastClip);
   $("itemCheck").checked = state.overlay.itemCheck;
   $("zoneReminders").checked = state.overlay.zoneReminders;
   if (document.activeElement !== $("hotkey")) $("hotkey").value = state.overlay.hotkey.replace("CommandOrControl", "Ctrl");
@@ -402,6 +419,10 @@ $("hotkey").addEventListener("change", async (e) => {
   render();
 });
 $("tryCheck").addEventListener("click", () => window.poe2.tryItemCheck());
+window.poe2.onClip((c) => {
+  state.lastClip = c;
+  renderClip(c);
+});
 $("showGuide").addEventListener("click", () => window.poe2.showGuide(true));
 $("clearGuide").addEventListener("click", async () => {
   state = await window.poe2.clearGuide();

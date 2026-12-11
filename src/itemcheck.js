@@ -7,13 +7,22 @@ import { phaseForLevel } from "./profiles.js";
 import { formatPrice, formatRange } from "./prices.js";
 import { rateMods, ratingSummary } from "./mods.js";
 
+// Clipboard text can carry a byte-order mark, zero-width characters or
+// leading blank lines, and line endings vary; tidy that up first.
+export function normalizeItemText(text) {
+  return String(text ?? "")
+    .replace(/^[\uFEFF\u200B\u200E\u200F\s]+/, "")
+    .replace(/\r\n?/g, "\n");
+}
+
 export function looksLikeItem(text) {
-  return typeof text === "string" && /^Item Class: .+\r?\nRarity: /m.test(text.slice(0, 200));
+  if (typeof text !== "string") return false;
+  const head = normalizeItemText(text).slice(0, 400);
+  return /^Item Class: *.+\n *Rarity: */m.test(head) || (/^Rarity: *\w+/.test(head) && head.includes("--------"));
 }
 
 export function parseItemText(text) {
-  const sections = text
-    .replace(/\r/g, "")
+  const sections = normalizeItemText(text)
     .split(/\n-{4,}\n/)
     .map((s) => s.split("\n").map((l) => l.trim()).filter(Boolean));
   const head = sections[0] ?? [];

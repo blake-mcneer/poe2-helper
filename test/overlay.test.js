@@ -186,3 +186,11 @@ Unidentified
   assert.equal(v.headline, "Unidentified: one of 3 uniques");
   assert.equal(v.reasons[0], "Could be Andvarius (3 div), Perandus Seal, Ventor's Gamble");
 });
+
+test("item detection tolerates odd clipboard formatting", () => {
+  assert.ok(looksLikeItem("﻿\r\n" + RARE_BOW.replace(/\n/g, "\r\n")));
+  assert.ok(looksLikeItem("  " + RARE_BOW));
+  assert.ok(looksLikeItem("Item Class: Bows\rRarity: Rare\rX\rRider Bow\r--------\r"));
+  assert.equal(parseItemText("﻿" + RARE_BOW.replace(/\n/g, "\r\n")).baseType, "Rider Bow");
+  assert.ok(!looksLikeItem("Rarity is a word in this sentence"));
+});

@@ -24,5 +24,6 @@ contextBridge.exposeInMainWorld("poe2", {
   guideToggle: (kind, id) => ipcRenderer.invoke("guide-toggle", { kind, id }),
   guideSpec: (index) => ipcRenderer.invoke("guide-spec", index),
   onGuide: (fn) => ipcRenderer.on("guide", (_e, g) => fn(g)),
+  onClip: (fn) => ipcRenderer.on("clip", (_e, c) => fn(c)),
   onItemResult: (fn) => ipcRenderer.on("item-result", (_e, r) => fn(r)),
 });

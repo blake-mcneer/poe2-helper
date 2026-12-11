@@ -41,6 +41,7 @@ let popup = null;
 let guideWin = null;
 let popupTimer = null;
 let clipWatcher = null;
+let lastClip = null;
 
 // Downloaded data sets: item data from the wiki and prices from poe.ninja.
 // Each comes from three places, newest valid copy wins: the copy built into
@@ -147,6 +148,7 @@ function publicState() {
     lastWritten: settings.lastWritten ?? null,
     data: { CLASSES, ITEM_CLASSES: itemClasses, DEFENCES, PHASES },
     overlay: overlaySettings(),
+    lastClip,
     guide: settings.guide
       ? {
           from: settings.guide.from,
@@ -511,8 +513,17 @@ function startClipboardWatch() {
   trace("clipboard watch", overlaySettings().itemCheck ? "on" : "off");
   if (!overlaySettings().itemCheck) return;
   clipWatcher = createClipboardWatcher(() => clipboard.readText(), (text) => showItemResult(checkText(text)), {
-    onChange: (text, isItem) => trace("clipboard changed", JSON.stringify(text.slice(0, 30)), isItem),
-    onError: (err) => trace("clipboard error", err?.message ?? String(err)),
+    onChange: (text, isItem) => {
+      trace("clipboard changed", JSON.stringify(text.slice(0, 60)), isItem);
+      // Shown in the app so players can see what the check last saw.
+      lastClip = { at: new Date().toISOString(), isItem, preview: text.replace(/\s+/g, " ").trim().slice(0, 70) };
+      send("clip", lastClip);
+    },
+    onError: (err) => {
+      trace("clipboard error", err?.message ?? String(err));
+      lastClip = { at: new Date().toISOString(), isItem: false, error: err?.message ?? String(err) };
+      send("clip", lastClip);
+    },
   });
 }
 
