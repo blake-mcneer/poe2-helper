@@ -5,6 +5,7 @@
 import { statKey } from "./guide.js";
 import { phaseForLevel } from "./profiles.js";
 import { formatPrice, formatRange } from "./prices.js";
+import { rateMods, ratingSummary } from "./mods.js";
 
 export function looksLikeItem(text) {
   return typeof text === "string" && /^Item Class: .+\r?\nRarity: /m.test(text.slice(0, 200));
@@ -68,7 +69,21 @@ const fmt = (d) => String(d >= 10 ? Math.round(d) : d >= 1 ? Number(d.toFixed(1)
 
 // Returns { verdict, headline, reasons[] }.
 // verdict: "valuable" | "upgrade" | "build" | "sell" | "salvage" | "craft" | "skip"
-export function checkItem(item, build, { guide = null, prices = null, basesByClass = {}, uniquesByBase = null } = {}) {
+export function checkItem(item, build, opts = {}) {
+  const result = verdictFor(item, build, opts);
+  // Modifier ratings for rares and magic items: tier, range, roll, build fit.
+  if (opts.modsData && ["Rare", "Magic"].includes(item.rarity) && !item.unidentified) {
+    const guideMods = (opts.guide?.gear ?? []).filter((g) => g.itemClass === item.itemClass).flatMap((g) => g.mods ?? []);
+    const mods = rateMods(item, opts.modsData, { build, guideMods });
+    if (mods.length) {
+      result.mods = mods;
+      result.ratingSummary = ratingSummary(mods);
+    }
+  }
+  return result;
+}
+
+function verdictFor(item, build, { guide = null, prices = null, basesByClass = {}, uniquesByBase = null } = {}) {
   const reasons = [];
   const base = resolveBase(item, basesByClass);
   const ownWeapon = build.weaponClasses?.includes(item.itemClass);

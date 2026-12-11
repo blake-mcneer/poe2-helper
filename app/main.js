@@ -15,6 +15,7 @@ import { checkItem, looksLikeItem, parseItemText } from "../src/itemcheck.js";
 import { validateTree } from "../src/tree.js";
 import { createClipboardWatcher } from "../src/clipwatch.js";
 import { validatePobData } from "../src/pobdata.js";
+import { bestTierFor, validateMods } from "../src/mods.js";
 import { findLinksInPage, looksLikeBuildFile, parseBuildFile } from "../src/buildfile.js";
 import { openRewards, resolveZone, rewardId, rewardsInZone } from "../src/campaign.js";
 import { findBuildLinks, libraryOptions, rememberBuild, validateBuilds } from "../src/library.js";
@@ -57,6 +58,7 @@ const datasets = {
   prices: { file: "prices.json", validate: validatePrices, value: null, onChange: () => {} },
   tree: { file: "tree.json", validate: validateTree, value: null, onChange: () => {} },
   pobData: { file: "pob-data.json", validate: validatePobData, value: null, onChange: () => {} },
+  mods: { file: "mods.json", validate: validateMods, value: null, onChange: () => {} },
   // The shared build list: the copy on GitHub always wins, even if someone
   // edited it without touching its date.
   builds: { file: "builds.json", validate: validateBuilds, value: null, onChange: () => {}, preferRemote: true },
@@ -457,7 +459,7 @@ function overlayWindow(opts) {
 
 function ensurePopup() {
   if (popup && !popup.isDestroyed()) return popup;
-  popup = overlayWindow({ width: 340, height: 220, focusable: false });
+  popup = overlayWindow({ width: 420, height: 400, focusable: false });
   popup.setIgnoreMouseEvents(true);
   popup.loadFile(join(here, "ui", "popup.html"));
   return popup;
@@ -487,8 +489,19 @@ function checkText(text) {
     prices: prices(),
     basesByClass: basesByFilterClass(gameData()),
     uniquesByBase: pobData()?.uniquesByBase,
+    modsData: datasets.mods.value,
   });
   return { item: { name: item.name, baseType: item.baseType, itemClass: item.itemClass, rarity: item.rarity, itemLevel: item.itemLevel }, ...verdict };
+}
+
+// Cheat sheet for the guide: the best tier of each target modifier.
+function withBestTiers(gear) {
+  const data = datasets.mods.value;
+  if (!data) return gear;
+  return gear.map((g) => ({
+    ...g,
+    hints: (g.mods ?? []).map((m) => bestTierFor(m, data, g.itemClass)).filter(Boolean).slice(0, 4),
+  }));
 }
 
 // Electron has no clipboard-change event, so poll it while the check is on.
@@ -523,7 +536,7 @@ function guidePayload() {
       from: g.from,
       className: g.className,
       ascendancy: g.ascendancy,
-      gear: g.gear,
+      gear: withBestTiers(g.gear),
       skills: g.skills.map((sk) => ({ ...sk, gems: sk.gems.map((gem) => ({ ...gem, info: pobData()?.gems?.[gem.name] ?? null })) })),
       specs: g.specs.map((s) => ({ title: s.title, level: s.level, nodeCount: s.nodeCount })),
     },
@@ -649,9 +662,10 @@ ${basesByFilterClass(gameData())[settings.build.weaponClasses[0]]?.at(-1)?.name 
 --------
 Item Level: 81
 --------
-Adds 10 to 20 Physical Damage
-+30 to Dexterity
-10% increased Attack Speed`;
+Adds 1 to 70 Lightning Damage
++57 to Accuracy Rating
+15% increased Light Radius
+12% increased Attack Speed`;
   showItemResult(checkText(sample));
   return true;
 });

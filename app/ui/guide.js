@@ -75,8 +75,11 @@ function renderGear() {
     const what = g.rarity === "UNIQUE" ? `${g.title} (unique, ${g.base})` : `${g.rarity === "RARE" ? "Rare" : g.rarity.toLowerCase()} ${g.base}`;
     const detail = g.rarity === "UNIQUE" ? null : g.mods.slice(0, 4).join(" · ");
     parts.push(checkRow("gear", g.slot, `${g.slot}: ${what}`, detail));
+    if (g.hints?.length && !data.progress.gear?.[g.slot]) {
+      parts.push(el("div", { className: "hint", textContent: `Best tiers: ${g.hints.map((h) => `${h.text} (ilvl ${h.level}+)`).join(" · ")}` }));
+    }
   }
-  parts.push(el("div", { className: "tip", innerHTML: "Press <b>Ctrl+C</b> on an item in game to check it against these." }));
+  parts.push(el("div", { className: "tip", innerHTML: "Press <b>Ctrl+C</b> on an item in game to check it against these. The popup rates each modifier: <b>tier</b> (T1 is best), its <b>range</b>, how high it <b>rolled</b>, and a star when it matters for your build." }));
   return parts;
 }
 

@@ -101,5 +101,22 @@ select {
 .kind.keystone { color: #ff9b5a; } .kind.asc { color: #b48cff; } .kind.support { color: #7fe9ff; }
 .group { margin: 10px 2px 2px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
 .empty { color: var(--muted); padding: 14px 6px; line-height: 1.5; }
+.hint { color: #9fd8a9; font-size: 11px; margin: -2px 4px 4px 31px; line-height: 1.4; }
 .tip { color: var(--muted); font-size: 11.5px; margin: 10px 4px 0; line-height: 1.45; }
 .tip b { color: var(--text); }
+
+/* Modifier ratings in the item popup */
+.mods { margin-top: 8px; padding-top: 7px; border-top: 1px solid rgba(201, 164, 92, 0.25); }
+.modsum { color: var(--muted); font-size: 11.5px; margin-bottom: 4px; }
+.mod { display: grid; grid-template-columns: 12px 30px 1fr auto; gap: 6px; align-items: baseline; padding: 1px 0; font-size: 12.5px; }
+.mod .mt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mod.low .mt { color: var(--muted); }
+.mod .mr { color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t { display: inline-block; min-width: 26px; text-align: center; border-radius: 4px; font: 700 10.5px var(--ui); padding: 0 3px; }
+.t.great { background: #2fb36b; color: #06180d; }
+.t.good { background: #d9b44a; color: #1d1606; }
+.t.low { background: #5a544b; color: #ddd5c8; }
+.star { color: #8fd3ff; text-align: center; }
+.star.guide { color: var(--gold-hi); }
+.legend { margin-top: 5px; color: var(--muted); font-size: 10.5px; }
+.legend .t { min-width: 0; margin: 0 2px; }

@@ -78,6 +78,13 @@ Play in **Windowed Fullscreen** so the overlay can show on top of the game.
   bind Ctrl+C to a button in Steam Input). A note pops up by your cursor for a
   few seconds: valuable, an upgrade for a slot in your build, your weapon type,
   worth selling, a crafting base, salvage it, or not for your build.
+  For rare and magic items it also rates every modifier:
+  - **Tier badge**: green T1 is the best tier (top quarter), gold is mid, grey is low.
+  - **Range and roll**: the range for that tier and how far up it rolled (e.g. `41-60 · 84%`).
+    Hover for the best tier the modifier can have.
+  - **Star**: blue when the stat matters for your build (life, resistances, your
+    defences, attack or spell damage for your weapons), gold when it's one your
+    imported build guide targets.
 - **Zone reminders:** when you enter a zone with a permanent quest reward
   (passive points, resistances, life, spirit) that you haven't ticked off, a
   reminder pops up by your cursor.
@@ -89,8 +96,9 @@ Play in **Windowed Fullscreen** so the overlay can show on top of the game.
     you reach them along the build's path from your class start, for the stage
     that matches your level when the build has leveling trees. Tick them off as
     you take them; the app can't see your real tree.
-  - **Gear:** each slot's target item and its key modifiers. Copy items with
-    Ctrl+C to compare them.
+  - **Gear:** each slot's target item and its key modifiers, with a cheat-sheet
+    line showing the best tier of each and the item level it needs. Copy items
+    with Ctrl+C to compare them.
   - **Gems:** skill and support gems, grouped by skill, with the uncut gem tier
     and the weapon each needs (flagged when it's not your weapon type).
   - **Loot:** what to keep for crafting and what to salvage.
@@ -173,6 +181,9 @@ nodes) from Path of Building's PoE2 tree data, refreshed by the same daily job.
 
 If the overlay misbehaves, create an empty `debug.txt` in the app's settings
 folder (`%APPDATA%\PoE2 Helper`); the app then logs what the overlay does there.
+
+`data/mods.json` holds item modifier tiers (wording, ranges, item level, which
+item types can roll them) from Path of Building's `ModItem.lua`, refreshed daily.
 
 `data/pob-data.json` holds campaign quest rewards, zones, gems and the uniques
 on each base, read from [Path of Building (PoE2)](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)'s
