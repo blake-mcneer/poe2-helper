@@ -1,3300 +1,659 @@
 {
- "generatedAt": "2026-12-11T01:57:23.119Z",
+ "generatedAt": "2026-12-12T02:29:04.845Z",
  "source": "poe.ninja",
- "league": "Standard",
- "unit": "divine",
- "divineValue": 1,
+ "league": "Conquerors of Wraeclast",
+ "unit": "exalted",
+ "divineValue": 29.29,
  "tiers": {
   "topCurrency": [
-   "Mirror of Kalandra",
-   "Hinekora's Lock",
-   "Aldur's Legacy",
-   "Aldur's Saga",
-   "Emergent Possibility",
-   "Raven-Touched Shard",
-   "Perfect Flux",
-   "Omen of Sinistral Erasure",
-   "Omen of Sinistral Annulment",
-   "Tangmazu's Reliquary Key",
-   "Emergent Vigour",
-   "Jiquani's Thesis",
-   "Breachlord Sac",
-   "Omen of Whittling",
-   "Perfect Desert Rune",
-   "Vaal Catalysing Infuser",
-   "Omen of Dextral Annulment",
-   "Omen of Dextral Erasure",
-   "Refined Sibilant Catalyst",
-   "Atziri's Soul Core of Devotion",
-   "Refined Reaver Catalyst",
-   "Perfect Storm Rune",
-   "Omen of Light",
-   "Origin Core",
-   "Perfect Vision Rune",
-   "Omen of Chance",
-   "Ancient Potent Liquid Contempt",
-   "Perfect Charging Rune",
-   "Serle's Triumph",
-   "Guatelitzi's Thesis",
-   "Perfect Resolve Rune",
-   "Perfect Mind Rune",
-   "Perfect Glacial Rune",
-   "Quipolatl's Thesis",
-   "Ancient Jawbone",
-   "Perfect Body Rune",
-   "Tecrod's Gaze",
-   "Ancient Rune of Shattering",
-   "Perfect Robust Rune",
-   "Perfect Ward Rune",
-   "Perfect Adept Rune",
-   "Perfect Iron Rune",
-   "Potent Liquid Ferocity",
-   "Perfect Inspiration Rune",
-   "Citaqualotl's Thesis",
-   "Xesht's Reliquary Key",
-   "Amanamu's Gaze",
-   "Warding Rune of Heart",
-   "Ancient Collarbone",
-   "Atziri's Soul Core of Vitality",
-   "Jiquani's Soul Core of Quaking",
-   "Greater Rune of Leadership",
-   "The Arbiter's Reliquary Key",
-   "Altered Collarbone",
-   "Atziri's Soul Core of Alacrity",
-   "Fracturing Orb",
-   "Astrid's Creativity",
-   "Jiquani's Soul Core of Squalls",
-   "Jiquani's Soul Core of Malediction",
-   "Jiquani's Soul Core of Munitions",
-   "Jiquani's Soul Core of Severing",
-   "Opiloti's Soul Core of Assault",
-   "Preserved Cranium",
-   "Ritualistic Reliquary Key",
-   "Refined Necrotic Catalyst",
-   "Origin Cradle",
-   "Jiquani's Soul Core of Rippling",
-   "Soul Core of Zantipi",
-   "Origin Spark",
-   "Lesser Essence of Abrasion",
-   "Guatelitzi's Soul Core of Endurance",
-   "Greater Rune of Alacrity",
-   "Cadigan's Epiphany",
-   "Deadly Fate",
-   "Kurgal's Gaze",
-   "Ancient Rib",
-   "Faded Crisis Fragment",
-   "Jiquani's Soul Core of Radiance",
-   "Kulemak's Invitation",
-   "Soul Core of Quipolatl",
-   "Vaal Blacksmith's Infuser",
-   "Emergent Instinct",
-   "Lesser Robust Rune",
-   "Masterwork Rune",
-   "Rune of Acrobatics",
-   "Lesser Ward Rune",
-   "Victorious Fate",
-   "Refined Esh's Catalyst",
-   "Omen of Sanctification",
-   "Emergent Protection",
-   "Cowardly Fate",
-   "Rune of Reach",
-   "Atziri's Soul Core of Inoculation",
-   "Simulacrum",
-   "Jiquani's Soul Core of Thundering",
-   "Soul Core of Cholotl",
-   "Orb of Extraction",
-   "Rune of the Blossom",
-   "Thane Grannell's Rune of Mastery",
-   "Greater Essence of Opulence",
-   "Thaumaturgic Flux (Level 20)",
-   "Warding Rune of Armature",
-   "Warding Rune of Equinox",
-   "Essence of Abrasion",
-   "Essence of Thawing",
-   "Soul Core of Azcapa",
-   "Crystallised Corruption",
-   "Courtesan Mannan's Rune of Cruelty",
-   "Iron Rune",
-   "Greater Ward Rune",
-   "Uhtred's Saga",
-   "Potent Liquid Contempt",
-   "Concentrated Liquid Isolation",
-   "Thrud's Might",
-   "Rune of Accumulation",
-   "Rune of Renown",
-   "Essence of Delirium",
-   "Lesser Iron Rune",
-   "Vorana's Saga",
-   "Zalatl's Soul Core of Insulation",
-   "Head of the King",
-   "Atmohua's Soul Core of Retreat",
-   "Greater Rune of Tithing",
-   "Jiquani's Soul Core of Abundance",
-   "Ancient Rune of the Titan",
-   "Warding Rune of Stability",
-   "Ward Rune",
-   "Rune of Vitality",
-   "Jiquani's Soul Core of Targeting",
-   "Essence of Hysteria",
-   "Countess Seske's Rune of Archery",
-   "Rune of the Hunt",
-   "Xipocado's Soul Core of Dominion",
-   "Refined Skittering Catalyst",
-   "Architect's Orb",
-   "Kolr's Hunt",
-   "Refined Tul's Catalyst",
-   "Rune of the Prism",
-   "Charging Rune",
-   "Farrul's Rune of the Chase",
-   "Weathered Crisis Fragment",
-   "Ancient Rune of Splinters",
-   "Betrayal of Aldur",
-   "Rune of Foundations",
-   "Saqawal's Rune of the Sky",
-   "Refined Chayula's Catalyst",
-   "Essence of Insulation",
-   "Lesser Essence of Haste",
-   "Jiquani's Soul Core of Rallying",
-   "Katla's Gloom",
-   "Kopec's Orb of Sacrifice",
-   "Tzamoto's Soul Core of Ferocity",
-   "The Triskelion Reforged",
-   "Soul Core of Jiquani",
-   "Essence of Horror",
-   "Warding Rune of Hollowing",
-   "Topotante's Soul Core of Dampening",
-   "Tacati's Soul Core of Affliction",
-   "Void Flux",
-   "Omen of the Blessed",
-   "Olroth's Saga",
-   "Shattered Triskelion",
-   "Expedition Logbook",
-   "Essence of the Breach",
-   "Kamasa's Orb of Sacrifice",
-   "Quipolatl's Soul Core of Flow",
-   "Medved's Tending",
-   "Rune of Confrontation",
-   "Saqawal's Rune of Memory",
-   "Omen of Answered Prayers",
-   "Perfect Chaos Orb",
-   "Refined Adaptive Catalyst",
-   "Fenumus' Rune of Draining",
-   "Perfect Essence of Seeking",
-   "Ulaman's Gaze",
-   "Refined Xoph's Catalyst",
-   "Fenumus' Rune of Agony",
-   "Blazing Flux",
-   "Fenumus' Rune of Spinning",
-   "Refined Carapace Catalyst",
-   "Refined Uul-Netol's Catalyst",
-   "Chilling Flux",
-   "Yugul's Orb of Sacrifice",
-   "Soul Core of Citaqualotl",
-   "Soul Core of Ticaba",
-   "Ancient Potent Liquid Melancholy",
-   "Craiceann's Rune of Recovery",
-   "Omen of Secret Compartments",
-   "Hayoxi's Soul Core of Heatproofing",
-   "Essence of Insanity",
-   "Estazunti's Soul Core of Convalescence",
-   "Thane Girt's Rune of Wildness",
-   "Uhtred's Sidereus",
-   "Warding Rune of Annihilation",
-   "Warding Rune of Nourishment",
-   "Warding Rune of Protection",
-   "Perfect Essence of Ice",
-   "Uromoti's Soul Core of Attenuation",
-   "Ancient Crisis Fragment",
-   "Omen of Chaotic Quantity",
-   "Perfect Essence of Battle",
-   "Yaomac's Orb of Sacrifice",
-   "Cryptic Key",
-   "The Greatwolf's Rune of Claws",
-   "Soul Core of Puhuarte",
-   "Call of the Shadows",
-   "Vaal Cultivation Orb",
-   "Soul Core of Zalatl",
-   "Gnawed Collarbone",
-   "Soul Core of Tzamoto",
-   "Vaal Armourer's Infuser",
-   "Soul Core of Tacati",
-   "Refined Flesh Catalyst",
-   "Perfect Jeweller's Orb",
-   "Ancient Infuser",
-   "Breath of Aldur",
-   "Reaver Catalyst",
-   "Omen of Dextral Crystallisation",
-   "Raven's Reflection",
-   "Omen of Sinistral Crystallisation",
-   "Twilight Reliquary Key",
-   "Greater Essence of Ice",
-   "Divine Orb",
-   "Ancient Rune of Animosity",
-   "Ancient Rune of Detonation",
-   "Craiceann's Rune of Warding",
-   "Ancient Rune of Witchcraft",
-   "Rune of Consistency",
-   "Vorana's Carnage",
-   "Farrul's Rune of the Hunt",
-   "Greater Charging Rune",
-   "Ire of Aldur",
-   "Passion of Aldur",
-   "Rune of Culmination",
-   "Greater Essence of Ruin",
-   "Perfect Essence of Ruin",
-   "Lesser Essence of Alacrity",
-   "Lesser Essence of Opulence",
-   "Perfect Essence of Electricity",
-   "Lesser Essence of Grounding",
-   "Lesser Essence of Sorcery",
-   "Perfect Essence of Enhancement",
-   "Soul Core of Opiloti",
-   "Jiquani's Soul Core of Automation",
-   "Jiquani's Soul Core of Snares",
-   "Soul Core of Atmohua",
-   "Gnawed Jawbone",
-   "Gnawed Rib",
-   "Ancient Concentrated Liquid Isolation",
-   "Ancient Liquid Disgust",
-   "Crackling Flux",
-   "Thaumaturgic Flux (Level 19)",
-   "Medved's Saga",
-   "Thaumaturgic Flux (Level 12)"
+   "Divine Orb"
   ],
   "goodCurrency": [
-   "Breachstone",
-   "Greater Essence of Abrasion",
-   "Omen of the Blackblooded",
-   "Hedgewitch Assandra's Rune of Wisdom",
-   "Perfect Essence of Abrasion",
-   "Omen of Chaotic Effectiveness",
-   "Refined Neural Catalyst",
-   "Soul Core of Topotante",
-   "Necrotic Catalyst",
-   "Greater Chaos Orb",
-   "Omen of Chaotic Rarity",
-   "Chayula's Catalyst",
-   "Concentrated Liquid Suffering",
-   "Sibilant Catalyst",
-   "Warding Rune of Reinforcement",
-   "Concentrated Liquid Fear",
-   "Perfect Essence of Haste",
-   "Omen of the Hunt",
-   "Omen of Dextral Exaltation",
-   "Thane Leld's Rune of Spring",
-   "Ancient Rune of Prowess",
-   "Farrul's Rune of Grace",
-   "Greater Essence of Command",
-   "Greater Essence of Seeking",
-   "Perfect Essence of Sorcery",
-   "Ancient Potent Liquid Ferocity",
-   "Thaumaturgic Flux (Level 18)",
-   "Omen of Catalysing Exaltation",
-   "Ancient Liquid Despair",
-   "Omen of Bartering",
-   "Potent Liquid Melancholy",
-   "Sacred Bloom",
-   "Perfect Exalted Orb",
-   "Esh's Catalyst",
-   "Omen of Abyssal Echoes",
-   "Thane Myrk's Rune of Summer",
-   "Skittering Catalyst",
-   "Preserved Vertebrae",
-   "Liquid Disgust",
-   "Lesser Storm Rune",
-   "Essence of the Abyss",
-   "Omen of Chaotic Monsters",
-   "Omen of Sinistral Exaltation",
-   "Perfect Orb of Augmentation",
-   "Vaal Arcanist's Infuser",
-   "Greater Essence of Grounding",
-   "Omen of Amelioration",
-   "Greater Robust Rune",
-   "Core Destabiliser",
-   "Lady Hestra's Rune of Winter",
-   "An Audience with the King",
-   "Greater Adept Rune",
-   "Preserved Collarbone",
-   "Chaos Orb",
-   "Saqawal's Rune of Erosion",
-   "Perfect Essence of the Body",
-   "Essence of Ice",
-   "Xopec's Soul Core of Power",
-   "Ancient Concentrated Liquid Fear",
-   "Ancient Concentrated Liquid Suffering",
-   "Perfect Essence of the Mind",
-   "Tul's Catalyst",
-   "Greater Essence of Electricity",
-   "Preserved Rib",
+   "Essence of Abrasion",
    "Orb of Annulment",
-   "Greater Iron Rune",
-   "Greater Desert Rune",
-   "Liquid Despair",
-   "Perfect Regal Orb",
-   "Preserved Jawbone",
-   "Greater Resolve Rune",
-   "Xoph's Catalyst",
-   "Citaqualotl's Soul Core of Foulness",
-   "Greater Essence of Insulation",
-   "Body Rune",
-   "Greater Inspiration Rune",
-   "Omen of the Ancients",
-   "Greater Exalted Orb",
-   "Lesser Mind Rune",
-   "Greater Essence of Sorcery"
+   "Greater Essence of Abrasion",
+   "Greater Jeweller's Orb",
+   "Lesser Essence of Abrasion",
+   "Greater Essence of Sorcery",
+   "Greater Essence of Enhancement",
+   "Greater Essence of Thawing",
+   "Essence of Enhancement",
+   "Essence of Ice",
+   "Greater Glacial Rune",
+   "Gnawed Jawbone",
+   "Rune of Liberation",
+   "Greater Essence of Opulence"
   ],
-  "valuableUniqueBases": []
+  "valuableUniqueBases": [
+   "Winged Spear",
+   "Wrapped Quarterstaff"
+  ]
  },
- "exaltedDivines": 0.001,
+ "exaltedDivines": 0.034,
  "currency": [
   {
-   "name": "Mirror of Kalandra",
-   "value": 12372,
-   "divines": 12372,
-   "low": 9697.942,
-   "high": 12372
-  },
-  {
-   "name": "Hinekora's Lock",
-   "value": 8530,
-   "divines": 8530,
-   "low": 5813.649,
-   "high": 8530
-  },
-  {
-   "name": "Aldur's Legacy",
-   "value": 3712,
-   "divines": 3712,
-   "low": 1951.398,
-   "high": 6473.545
-  },
-  {
-   "name": "Aldur's Saga",
-   "value": 467.1,
-   "divines": 467.1,
-   "low": 407.794,
-   "high": 467.1
-  },
-  {
-   "name": "Emergent Possibility",
-   "value": 432.7,
-   "divines": 432.7,
-   "low": 144.671,
-   "high": 1310.238
-  },
-  {
-   "name": "Raven-Touched Shard",
-   "value": 424.9,
-   "divines": 424.9,
-   "low": 399.833,
-   "high": 540.827
-  },
-  {
-   "name": "Perfect Flux",
-   "value": 337.5,
-   "divines": 337.5,
-   "low": 292.988,
-   "high": 431.547
-  },
-  {
-   "name": "Omen of Sinistral Erasure",
-   "value": 204.6,
-   "divines": 204.6,
-   "low": 124.637,
-   "high": 204.6
-  },
-  {
-   "name": "Omen of Sinistral Annulment",
-   "value": 188.9,
-   "divines": 188.9,
-   "low": 109.38,
-   "high": 188.9
-  },
-  {
-   "name": "Tangmazu's Reliquary Key",
-   "value": 172.3,
-   "divines": 172.3,
-   "low": 85.663,
-   "high": 249.964
-  },
-  {
-   "name": "Emergent Vigour",
-   "value": 151,
-   "divines": 151,
-   "low": 50,
-   "high": 190.8
-  },
-  {
-   "name": "Jiquani's Thesis",
-   "value": 134.2,
-   "divines": 134.2,
-   "low": 98.355,
-   "high": 146.117
-  },
-  {
-   "name": "Breachlord Sac",
-   "value": 133.4,
-   "divines": 133.4,
-   "low": 35.881,
-   "high": 133.4
-  },
-  {
-   "name": "Omen of Whittling",
-   "value": 118.4,
-   "divines": 118.4,
-   "low": 65.185,
-   "high": 118.4
-  },
-  {
-   "name": "Perfect Desert Rune",
-   "value": 93.5,
-   "divines": 93.5,
-   "low": 55.83,
-   "high": 93.5
-  },
-  {
-   "name": "Vaal Catalysing Infuser",
-   "value": 92.05,
-   "divines": 92.05,
-   "low": 41.659,
-   "high": 92.05
-  },
-  {
-   "name": "Omen of Dextral Annulment",
-   "value": 91.87,
-   "divines": 91.87,
-   "low": 80.316,
-   "high": 114.478
-  },
-  {
-   "name": "Omen of Dextral Erasure",
-   "value": 90.98,
-   "divines": 90.98,
-   "low": 72.017,
-   "high": 142.679
-  },
-  {
-   "name": "Refined Sibilant Catalyst",
-   "value": 89.29,
-   "divines": 89.29,
-   "low": 88.347,
-   "high": 106.432
-  },
-  {
-   "name": "Atziri's Soul Core of Devotion",
-   "value": 85.14,
-   "divines": 85.14,
-   "low": 85.14,
-   "high": 296.324
-  },
-  {
-   "name": "Refined Reaver Catalyst",
-   "value": 81.33,
-   "divines": 81.33,
-   "low": 48.985,
-   "high": 87.11
-  },
-  {
-   "name": "Perfect Storm Rune",
-   "value": 80.25,
-   "divines": 80.25,
-   "low": 51.516,
-   "high": 283.369
-  },
-  {
-   "name": "Omen of Light",
-   "value": 69.48,
-   "divines": 69.48,
-   "low": 48.501,
-   "high": 69.48
-  },
-  {
-   "name": "Origin Core",
-   "value": 66.51,
-   "divines": 66.51,
-   "low": 66.51,
-   "high": 93.551
-  },
-  {
-   "name": "Perfect Vision Rune",
-   "value": 65.42,
-   "divines": 65.42,
-   "low": 54.373,
-   "high": 137.473
-  },
-  {
-   "name": "Omen of Chance",
-   "value": 60.94,
-   "divines": 60.94,
-   "low": 1.001,
-   "high": 90.766
-  },
-  {
-   "name": "Ancient Potent Liquid Contempt",
-   "value": 60.93,
-   "divines": 60.93,
-   "low": 50.457,
-   "high": 175.9
-  },
-  {
-   "name": "Perfect Charging Rune",
-   "value": 60,
-   "divines": 60,
-   "low": 14.749,
-   "high": 60
-  },
-  {
-   "name": "Serle's Triumph",
-   "value": 58.44,
-   "divines": 58.44,
-   "low": 42.979,
-   "high": 190.394
-  },
-  {
-   "name": "Guatelitzi's Thesis",
-   "value": 57.5,
-   "divines": 57.5,
-   "low": 22.501,
-   "high": 125.227
-  },
-  {
-   "name": "Perfect Resolve Rune",
-   "value": 56.56,
-   "divines": 56.56,
-   "low": 56.56,
-   "high": 250.044
-  },
-  {
-   "name": "Perfect Mind Rune",
-   "value": 56.09,
-   "divines": 56.09,
-   "low": 52.411,
-   "high": 199.964
-  },
-  {
-   "name": "Perfect Glacial Rune",
-   "value": 53.33,
-   "divines": 53.33,
-   "low": 53.33,
-   "high": 124.979
-  },
-  {
-   "name": "Quipolatl's Thesis",
-   "value": 49.5,
-   "divines": 49.5,
-   "low": 4.002,
-   "high": 49.5
-  },
-  {
-   "name": "Ancient Jawbone",
-   "value": 49.47,
-   "divines": 49.47,
-   "low": 25.902,
-   "high": 51.73
-  },
-  {
-   "name": "Perfect Body Rune",
-   "value": 48.05,
-   "divines": 48.05,
-   "low": 48.05,
-   "high": 82.5
-  },
-  {
-   "name": "Tecrod's Gaze",
-   "value": 46.2,
-   "divines": 46.2,
-   "low": 11.378,
-   "high": 79.499
-  },
-  {
-   "name": "Ancient Rune of Shattering",
-   "value": 45,
-   "divines": 45,
-   "low": 2,
-   "high": 45
-  },
-  {
-   "name": "Perfect Robust Rune",
-   "value": 45,
-   "divines": 45,
-   "low": 45,
-   "high": 69.999
-  },
-  {
-   "name": "Perfect Ward Rune",
-   "value": 42,
-   "divines": 42,
-   "low": 38.328,
-   "high": 140.66
-  },
-  {
-   "name": "Perfect Adept Rune",
-   "value": 39.75,
-   "divines": 39.75,
-   "low": 39.75,
-   "high": 150
-  },
-  {
-   "name": "Perfect Iron Rune",
-   "value": 35.62,
-   "divines": 35.62,
-   "low": 29.014,
-   "high": 80.991
-  },
-  {
-   "name": "Potent Liquid Ferocity",
-   "value": 34.83,
-   "divines": 34.83,
-   "low": 34.83,
-   "high": 192.039
-  },
-  {
-   "name": "Perfect Inspiration Rune",
-   "value": 34.71,
-   "divines": 34.71,
-   "low": 29.994,
-   "high": 136.734
-  },
-  {
-   "name": "Citaqualotl's Thesis",
-   "value": 34.67,
-   "divines": 34.67,
-   "low": 10,
-   "high": 90
-  },
-  {
-   "name": "Xesht's Reliquary Key",
-   "value": 34,
-   "divines": 34,
-   "low": 34,
-   "high": 480.029
-  },
-  {
-   "name": "Amanamu's Gaze",
-   "value": 27.3,
-   "divines": 27.3,
-   "low": 15.575,
-   "high": 28.165
-  },
-  {
-   "name": "Warding Rune of Heart",
-   "value": 27,
-   "divines": 27,
-   "low": 7.75,
-   "high": 39.92
-  },
-  {
-   "name": "Ancient Collarbone",
-   "value": 26.35,
-   "divines": 26.35,
-   "low": 26.35,
-   "high": 33.985
-  },
-  {
-   "name": "Atziri's Soul Core of Vitality",
-   "value": 25.25,
-   "divines": 25.25,
-   "low": 25.25,
-   "high": 203.238
-  },
-  {
-   "name": "Jiquani's Soul Core of Quaking",
-   "value": 25,
-   "divines": 25,
-   "low": 13.333,
-   "high": 34.253
-  },
-  {
-   "name": "Greater Rune of Leadership",
-   "value": 24.5,
-   "divines": 24.5,
-   "low": 5.43,
-   "high": 24.5
-  },
-  {
-   "name": "The Arbiter's Reliquary Key",
-   "value": 23,
-   "divines": 23,
-   "low": 23,
-   "high": 287.932
-  },
-  {
-   "name": "Altered Collarbone",
-   "value": 22.68,
-   "divines": 22.68,
-   "low": 22.68,
-   "high": 64.322
-  },
-  {
-   "name": "Atziri's Soul Core of Alacrity",
-   "value": 22.5,
-   "divines": 22.5,
-   "low": 22.5,
-   "high": 97.769
-  },
-  {
-   "name": "Fracturing Orb",
-   "value": 22.32,
-   "divines": 22.32,
-   "low": 20.427,
-   "high": 39.731
-  },
-  {
-   "name": "Astrid's Creativity",
-   "value": 22.26,
-   "divines": 22.26,
-   "low": 21.633,
-   "high": 68.121
-  },
-  {
-   "name": "Jiquani's Soul Core of Squalls",
-   "value": 21.58,
-   "divines": 21.58,
-   "low": 12.001,
-   "high": 30.001
-  },
-  {
-   "name": "Jiquani's Soul Core of Malediction",
-   "value": 20.33,
-   "divines": 20.33,
-   "low": 20.33,
-   "high": 37.495
-  },
-  {
-   "name": "Jiquani's Soul Core of Munitions",
-   "value": 20,
-   "divines": 20,
-   "low": 20,
-   "high": 71.638
-  },
-  {
-   "name": "Jiquani's Soul Core of Severing",
-   "value": 20,
-   "divines": 20,
-   "low": 20,
-   "high": 51.333
-  },
-  {
-   "name": "Opiloti's Soul Core of Assault",
-   "value": 20,
-   "divines": 20,
-   "low": 20,
-   "high": 57.998
-  },
-  {
-   "name": "Preserved Cranium",
-   "value": 19.53,
-   "divines": 19.53,
-   "low": 19.028,
-   "high": 37.146
-  },
-  {
-   "name": "Ritualistic Reliquary Key",
-   "value": 19.39,
-   "divines": 19.39,
-   "low": 14.377,
-   "high": 20.002
-  },
-  {
-   "name": "Refined Necrotic Catalyst",
-   "value": 19.33,
-   "divines": 19.33,
-   "low": 6.287,
-   "high": 19.33
-  },
-  {
-   "name": "Origin Cradle",
-   "value": 18.91,
-   "divines": 18.91,
-   "low": 17.802,
-   "high": 26.778
-  },
-  {
-   "name": "Jiquani's Soul Core of Rippling",
-   "value": 17.33,
-   "divines": 17.33,
+   "name": "Divine Orb",
+   "value": 29.29,
+   "divines": 1,
    "low": 1,
-   "high": 35.54
-  },
-  {
-   "name": "Soul Core of Zantipi",
-   "value": 16.93,
-   "divines": 16.93,
-   "low": 13.71,
-   "high": 24
-  },
-  {
-   "name": "Origin Spark",
-   "value": 16.53,
-   "divines": 16.53,
-   "low": 16.53,
-   "high": 50.219
-  },
-  {
-   "name": "Lesser Essence of Abrasion",
-   "value": 16.2,
-   "divines": 16.2,
-   "low": 1,
-   "high": 16.2
-  },
-  {
-   "name": "Guatelitzi's Soul Core of Endurance",
-   "value": 16,
-   "divines": 16,
-   "low": 4.499,
-   "high": 49.005
-  },
-  {
-   "name": "Greater Rune of Alacrity",
-   "value": 15.58,
-   "divines": 15.58,
-   "low": 11.207,
-   "high": 34.675
-  },
-  {
-   "name": "Cadigan's Epiphany",
-   "value": 15.44,
-   "divines": 15.44,
-   "low": 14.636,
-   "high": 37.802
-  },
-  {
-   "name": "Deadly Fate",
-   "value": 13.61,
-   "divines": 13.61,
-   "low": 13.61,
-   "high": 24.537
-  },
-  {
-   "name": "Kurgal's Gaze",
-   "value": 13.5,
-   "divines": 13.5,
-   "low": 13.5,
-   "high": 47.664
-  },
-  {
-   "name": "Ancient Rib",
-   "value": 12.97,
-   "divines": 12.97,
-   "low": 6.691,
-   "high": 12.97
-  },
-  {
-   "name": "Faded Crisis Fragment",
-   "value": 12.46,
-   "divines": 12.46,
-   "low": 10.199,
-   "high": 23.048
-  },
-  {
-   "name": "Jiquani's Soul Core of Radiance",
-   "value": 12,
-   "divines": 12,
-   "low": 12,
-   "high": 32.25
-  },
-  {
-   "name": "Kulemak's Invitation",
-   "value": 10.6,
-   "divines": 10.6,
-   "low": 6.891,
-   "high": 11.098
-  },
-  {
-   "name": "Soul Core of Quipolatl",
-   "value": 10.55,
-   "divines": 10.55,
-   "low": 6.938,
-   "high": 18.687
-  },
-  {
-   "name": "Vaal Blacksmith's Infuser",
-   "value": 10.16,
-   "divines": 10.16,
-   "low": 4.203,
-   "high": 10.824
-  },
-  {
-   "name": "Emergent Instinct",
-   "value": 10,
-   "divines": 10,
-   "low": 10,
-   "high": 100
-  },
-  {
-   "name": "Lesser Robust Rune",
-   "value": 10,
-   "divines": 10,
-   "low": 0.25,
-   "high": 10
-  },
-  {
-   "name": "Masterwork Rune",
-   "value": 9.77,
-   "divines": 9.77,
-   "low": 9.325,
-   "high": 18.876
-  },
-  {
-   "name": "Rune of Acrobatics",
-   "value": 9.71,
-   "divines": 9.71,
-   "low": 4.592,
-   "high": 27.489
-  },
-  {
-   "name": "Lesser Ward Rune",
-   "value": 9.67,
-   "divines": 9.67,
-   "low": 1,
-   "high": 9.67
-  },
-  {
-   "name": "Victorious Fate",
-   "value": 9.47,
-   "divines": 9.47,
-   "low": 9.47,
-   "high": 24.564
-  },
-  {
-   "name": "Refined Esh's Catalyst",
-   "value": 9.47,
-   "divines": 9.47,
-   "low": 2.261,
-   "high": 9.47
-  },
-  {
-   "name": "Omen of Sanctification",
-   "value": 9.22,
-   "divines": 9.22,
-   "low": 6.623,
-   "high": 14.645
-  },
-  {
-   "name": "Emergent Protection",
-   "value": 9,
-   "divines": 9,
-   "low": 9,
-   "high": 84.986
-  },
-  {
-   "name": "Cowardly Fate",
-   "value": 8.9,
-   "divines": 8.9,
-   "low": 8.9,
-   "high": 24.821
-  },
-  {
-   "name": "Rune of Reach",
-   "value": 8.5,
-   "divines": 8.5,
-   "low": 5,
-   "high": 13.5
-  },
-  {
-   "name": "Atziri's Soul Core of Inoculation",
-   "value": 8.38,
-   "divines": 8.38,
-   "low": 8.38,
-   "high": 225.148
-  },
-  {
-   "name": "Simulacrum",
-   "value": 8.02,
-   "divines": 8.02,
-   "low": 8.007,
-   "high": 27.432
-  },
-  {
-   "name": "Jiquani's Soul Core of Thundering",
-   "value": 8,
-   "divines": 8,
-   "low": 7,
-   "high": 20.556
-  },
-  {
-   "name": "Soul Core of Cholotl",
-   "value": 8,
-   "divines": 8,
-   "low": 8,
-   "high": 20.336
-  },
-  {
-   "name": "Orb of Extraction",
-   "value": 7.65,
-   "divines": 7.65,
-   "low": 6.205,
-   "high": 15.329
-  },
-  {
-   "name": "Rune of the Blossom",
-   "value": 7.57,
-   "divines": 7.57,
-   "low": 1.332,
-   "high": 17.997
-  },
-  {
-   "name": "Thane Grannell's Rune of Mastery",
-   "value": 7.57,
-   "divines": 7.57,
-   "low": 3.93,
-   "high": 7.57
-  },
-  {
-   "name": "Greater Essence of Opulence",
-   "value": 7.5,
-   "divines": 7.5,
-   "low": 1,
-   "high": 7.5
-  },
-  {
-   "name": "Thaumaturgic Flux (Level 20)",
-   "value": 7.33,
-   "divines": 7.33,
-   "low": 7.33,
-   "high": 19.989
-  },
-  {
-   "name": "Warding Rune of Armature",
-   "value": 7.2,
-   "divines": 7.2,
-   "low": 4.667,
-   "high": 8
-  },
-  {
-   "name": "Warding Rune of Equinox",
-   "value": 7,
-   "divines": 7,
-   "low": 7,
-   "high": 13.548
+   "high": 1
   },
   {
    "name": "Essence of Abrasion",
-   "value": 7,
-   "divines": 7,
-   "low": 7,
-   "high": 10
-  },
-  {
-   "name": "Essence of Thawing",
-   "value": 7,
-   "divines": 7,
-   "low": 1,
-   "high": 7
-  },
-  {
-   "name": "Soul Core of Azcapa",
-   "value": 6.89,
-   "divines": 6.89,
-   "low": 6.89,
-   "high": 13.287
-  },
-  {
-   "name": "Crystallised Corruption",
-   "value": 6.83,
-   "divines": 6.83,
-   "low": 4.65,
-   "high": 7.28
-  },
-  {
-   "name": "Courtesan Mannan's Rune of Cruelty",
-   "value": 6.64,
-   "divines": 6.64,
-   "low": 4.493,
-   "high": 6.64
-  },
-  {
-   "name": "Iron Rune",
-   "value": 6.56,
-   "divines": 6.56,
-   "low": 6.56,
-   "high": 20.992
-  },
-  {
-   "name": "Greater Ward Rune",
-   "value": 6.4,
-   "divines": 6.4,
-   "low": 6.4,
-   "high": 17.501
-  },
-  {
-   "name": "Uhtred's Saga",
-   "value": 6.37,
-   "divines": 6.37,
-   "low": 5.117,
-   "high": 36.001
-  },
-  {
-   "name": "Potent Liquid Contempt",
-   "value": 6.23,
-   "divines": 6.23,
-   "low": 6.23,
-   "high": 67.063
-  },
-  {
-   "name": "Concentrated Liquid Isolation",
-   "value": 6.11,
-   "divines": 6.11,
-   "low": 2.594,
-   "high": 6.324
-  },
-  {
-   "name": "Thrud's Might",
-   "value": 6,
-   "divines": 6,
-   "low": 3.566,
-   "high": 20.63
-  },
-  {
-   "name": "Rune of Accumulation",
-   "value": 6,
-   "divines": 6,
-   "low": 2,
-   "high": 6.917
-  },
-  {
-   "name": "Rune of Renown",
-   "value": 5.92,
-   "divines": 5.92,
-   "low": 1.332,
-   "high": 19.493
-  },
-  {
-   "name": "Essence of Delirium",
-   "value": 5.89,
-   "divines": 5.89,
-   "low": 3.999,
-   "high": 17.83
-  },
-  {
-   "name": "Lesser Iron Rune",
-   "value": 5.77,
-   "divines": 5.77,
-   "low": 5.77,
-   "high": 24.989
-  },
-  {
-   "name": "Vorana's Saga",
-   "value": 5.67,
-   "divines": 5.67,
-   "low": 1.196,
-   "high": 5.67
-  },
-  {
-   "name": "Zalatl's Soul Core of Insulation",
-   "value": 5.5,
-   "divines": 5.5,
-   "low": 5.5,
-   "high": 15.001
-  },
-  {
-   "name": "Head of the King",
-   "value": 5.5,
-   "divines": 5.5,
-   "low": 4.367,
-   "high": 37.389
-  },
-  {
-   "name": "Atmohua's Soul Core of Retreat",
-   "value": 5.44,
-   "divines": 5.44,
-   "low": 5.019,
-   "high": 7.689
-  },
-  {
-   "name": "Greater Rune of Tithing",
-   "value": 5.2,
-   "divines": 5.2,
-   "low": 5.2,
-   "high": 14.376
-  },
-  {
-   "name": "Jiquani's Soul Core of Abundance",
-   "value": 5.08,
-   "divines": 5.08,
-   "low": 5.003,
-   "high": 25.505
-  },
-  {
-   "name": "Ancient Rune of the Titan",
-   "value": 5,
-   "divines": 5,
-   "low": 1,
-   "high": 8.604
-  },
-  {
-   "name": "Warding Rune of Stability",
-   "value": 5,
-   "divines": 5,
-   "low": 1,
-   "high": 10.5
-  },
-  {
-   "name": "Ward Rune",
-   "value": 5,
-   "divines": 5,
-   "low": 4.725,
-   "high": 9.999
-  },
-  {
-   "name": "Rune of Vitality",
-   "value": 5,
-   "divines": 5,
-   "low": 4,
-   "high": 13.575
-  },
-  {
-   "name": "Jiquani's Soul Core of Targeting",
-   "value": 5,
-   "divines": 5,
-   "low": 4,
-   "high": 6.625
-  },
-  {
-   "name": "Essence of Hysteria",
-   "value": 4.9,
-   "divines": 4.9,
-   "low": 3.872,
-   "high": 9.45
-  },
-  {
-   "name": "Countess Seske's Rune of Archery",
-   "value": 4.89,
-   "divines": 4.89,
-   "low": 4.89,
-   "high": 10.19
-  },
-  {
-   "name": "Rune of the Hunt",
-   "value": 4.75,
-   "divines": 4.75,
-   "low": 4.75,
-   "high": 15
-  },
-  {
-   "name": "Xipocado's Soul Core of Dominion",
-   "value": 4.75,
-   "divines": 4.75,
-   "low": 4.004,
-   "high": 8
-  },
-  {
-   "name": "Refined Skittering Catalyst",
-   "value": 4.75,
-   "divines": 4.75,
-   "low": 1.223,
-   "high": 4.75
-  },
-  {
-   "name": "Architect's Orb",
-   "value": 4.69,
-   "divines": 4.69,
-   "low": 4.281,
-   "high": 6.829
-  },
-  {
-   "name": "Kolr's Hunt",
-   "value": 4.69,
-   "divines": 4.69,
-   "low": 4.69,
-   "high": 37.751
-  },
-  {
-   "name": "Refined Tul's Catalyst",
-   "value": 4.54,
-   "divines": 4.54,
-   "low": 2.954,
-   "high": 5.768
-  },
-  {
-   "name": "Rune of the Prism",
-   "value": 4.5,
-   "divines": 4.5,
-   "low": 4,
-   "high": 9.25
-  },
-  {
-   "name": "Charging Rune",
-   "value": 4.47,
-   "divines": 4.47,
-   "low": 4.47,
-   "high": 4.47
-  },
-  {
-   "name": "Farrul's Rune of the Chase",
-   "value": 4.37,
-   "divines": 4.37,
-   "low": 2.553,
-   "high": 4.37
-  },
-  {
-   "name": "Weathered Crisis Fragment",
-   "value": 4.31,
-   "divines": 4.31,
-   "low": 3.429,
-   "high": 6.958
-  },
-  {
-   "name": "Ancient Rune of Splinters",
-   "value": 4.29,
-   "divines": 4.29,
-   "low": 3.904,
-   "high": 6.577
-  },
-  {
-   "name": "Betrayal of Aldur",
-   "value": 4.25,
-   "divines": 4.25,
-   "low": 4.104,
-   "high": 10
-  },
-  {
-   "name": "Rune of Foundations",
-   "value": 4.24,
-   "divines": 4.24,
-   "low": 3.262,
-   "high": 15.567
-  },
-  {
-   "name": "Saqawal's Rune of the Sky",
-   "value": 4.21,
-   "divines": 4.21,
-   "low": 3.331,
-   "high": 7.844
-  },
-  {
-   "name": "Refined Chayula's Catalyst",
-   "value": 4.14,
-   "divines": 4.14,
-   "low": 2.37,
-   "high": 6.998
-  },
-  {
-   "name": "Essence of Insulation",
-   "value": 4,
-   "divines": 4,
-   "low": 4,
-   "high": 5
-  },
-  {
-   "name": "Lesser Essence of Haste",
-   "value": 4,
-   "divines": 4,
-   "low": 4,
-   "high": 6
-  },
-  {
-   "name": "Jiquani's Soul Core of Rallying",
-   "value": 4,
-   "divines": 4,
-   "low": 4,
-   "high": 23.35
-  },
-  {
-   "name": "Katla's Gloom",
-   "value": 3.85,
-   "divines": 3.85,
-   "low": 3.85,
-   "high": 27.904
-  },
-  {
-   "name": "Kopec's Orb of Sacrifice",
-   "value": 3.81,
-   "divines": 3.81,
-   "low": 3.81,
-   "high": 175.088
-  },
-  {
-   "name": "Tzamoto's Soul Core of Ferocity",
-   "value": 3.79,
-   "divines": 3.79,
-   "low": 2.868,
-   "high": 8.669
-  },
-  {
-   "name": "The Triskelion Reforged",
-   "value": 3.69,
-   "divines": 3.69,
-   "low": 2.831,
-   "high": 17.845
-  },
-  {
-   "name": "Soul Core of Jiquani",
-   "value": 3.57,
-   "divines": 3.57,
-   "low": 2.273,
-   "high": 5.083
-  },
-  {
-   "name": "Essence of Horror",
-   "value": 3.56,
-   "divines": 3.56,
-   "low": 2.566,
-   "high": 8.825
-  },
-  {
-   "name": "Warding Rune of Hollowing",
-   "value": 3.5,
-   "divines": 3.5,
-   "low": 3.5,
-   "high": 8.499
-  },
-  {
-   "name": "Topotante's Soul Core of Dampening",
-   "value": 3.5,
-   "divines": 3.5,
-   "low": 1,
-   "high": 6
-  },
-  {
-   "name": "Tacati's Soul Core of Affliction",
-   "value": 3.5,
-   "divines": 3.5,
-   "low": 3.5,
-   "high": 24.441
-  },
-  {
-   "name": "Void Flux",
-   "value": 3.43,
-   "divines": 3.43,
-   "low": 3.43,
-   "high": 20.718
-  },
-  {
-   "name": "Omen of the Blessed",
-   "value": 3.42,
-   "divines": 3.42,
-   "low": 3.42,
-   "high": 12.99
-  },
-  {
-   "name": "Olroth's Saga",
-   "value": 3.42,
-   "divines": 3.42,
-   "low": 2.478,
-   "high": 18.385
-  },
-  {
-   "name": "Shattered Triskelion",
-   "value": 3.41,
-   "divines": 3.41,
-   "low": 1.921,
-   "high": 16.993
-  },
-  {
-   "name": "Expedition Logbook",
-   "value": 3.37,
-   "divines": 3.37,
-   "low": 2.322,
-   "high": 3.83
-  },
-  {
-   "name": "Essence of the Breach",
-   "value": 3.26,
-   "divines": 3.26,
-   "low": 3.26,
-   "high": 11.109
-  },
-  {
-   "name": "Kamasa's Orb of Sacrifice",
-   "value": 3.23,
-   "divines": 3.23,
-   "low": 3.23,
-   "high": 115.771
-  },
-  {
-   "name": "Quipolatl's Soul Core of Flow",
-   "value": 3.17,
-   "divines": 3.17,
-   "low": 3.17,
-   "high": 33.034
-  },
-  {
-   "name": "Medved's Tending",
-   "value": 3.09,
-   "divines": 3.09,
-   "low": 3.09,
-   "high": 18.553
-  },
-  {
-   "name": "Rune of Confrontation",
-   "value": 3,
-   "divines": 3,
-   "low": 1,
-   "high": 3
-  },
-  {
-   "name": "Saqawal's Rune of Memory",
-   "value": 3,
-   "divines": 3,
-   "low": 3,
-   "high": 9
-  },
-  {
-   "name": "Omen of Answered Prayers",
-   "value": 3,
-   "divines": 3,
-   "low": 1.5,
-   "high": 20
-  },
-  {
-   "name": "Perfect Chaos Orb",
-   "value": 2.99,
-   "divines": 2.99,
-   "low": 2.86,
-   "high": 3.658
-  },
-  {
-   "name": "Refined Adaptive Catalyst",
-   "value": 2.78,
-   "divines": 2.78,
-   "low": 1.972,
-   "high": 4.265
-  },
-  {
-   "name": "Fenumus' Rune of Draining",
-   "value": 2.75,
-   "divines": 2.75,
-   "low": 0.836,
-   "high": 3
-  },
-  {
-   "name": "Perfect Essence of Seeking",
-   "value": 2.75,
-   "divines": 2.75,
-   "low": 2.5,
-   "high": 8
-  },
-  {
-   "name": "Ulaman's Gaze",
-   "value": 2.71,
-   "divines": 2.71,
-   "low": 2.71,
-   "high": 28.965
-  },
-  {
-   "name": "Refined Xoph's Catalyst",
-   "value": 2.71,
-   "divines": 2.71,
-   "low": 2.287,
-   "high": 10.957
-  },
-  {
-   "name": "Fenumus' Rune of Agony",
-   "value": 2.65,
-   "divines": 2.65,
-   "low": 2.65,
-   "high": 6.507
-  },
-  {
-   "name": "Blazing Flux",
-   "value": 2.64,
-   "divines": 2.64,
-   "low": 1.498,
-   "high": 6.18
-  },
-  {
-   "name": "Fenumus' Rune of Spinning",
-   "value": 2.59,
-   "divines": 2.59,
-   "low": 1,
-   "high": 2.59
-  },
-  {
-   "name": "Refined Carapace Catalyst",
-   "value": 2.57,
-   "divines": 2.57,
-   "low": 2.408,
-   "high": 7.865
-  },
-  {
-   "name": "Refined Uul-Netol's Catalyst",
-   "value": 2.56,
-   "divines": 2.56,
-   "low": 1.79,
-   "high": 3.253
-  },
-  {
-   "name": "Chilling Flux",
-   "value": 2.42,
-   "divines": 2.42,
-   "low": 1.587,
-   "high": 5.884
-  },
-  {
-   "name": "Yugul's Orb of Sacrifice",
-   "value": 2.37,
-   "divines": 2.37,
-   "low": 2.307,
-   "high": 5.727
-  },
-  {
-   "name": "Soul Core of Citaqualotl",
-   "value": 2.34,
-   "divines": 2.34,
-   "low": 2.34,
-   "high": 5.71
-  },
-  {
-   "name": "Soul Core of Ticaba",
-   "value": 2.31,
-   "divines": 2.31,
-   "low": 2.069,
-   "high": 14.078
-  },
-  {
-   "name": "Ancient Potent Liquid Melancholy",
-   "value": 2.3,
-   "divines": 2.3,
-   "low": 1.386,
-   "high": 5.531
-  },
-  {
-   "name": "Craiceann's Rune of Recovery",
-   "value": 2.17,
-   "divines": 2.17,
-   "low": 0.518,
-   "high": 8.016
-  },
-  {
-   "name": "Omen of Secret Compartments",
-   "value": 2.16,
-   "divines": 2.16,
-   "low": 1.967,
-   "high": 15.667
-  },
-  {
-   "name": "Hayoxi's Soul Core of Heatproofing",
-   "value": 2.14,
-   "divines": 2.14,
-   "low": 1.831,
-   "high": 9.154
-  },
-  {
-   "name": "Essence of Insanity",
-   "value": 2.13,
-   "divines": 2.13,
-   "low": 0.231,
-   "high": 2.143
-  },
-  {
-   "name": "Estazunti's Soul Core of Convalescence",
-   "value": 2.12,
-   "divines": 2.12,
-   "low": 2.12,
-   "high": 11.023
-  },
-  {
-   "name": "Thane Girt's Rune of Wildness",
-   "value": 2,
-   "divines": 2,
-   "low": 2,
-   "high": 5
-  },
-  {
-   "name": "Uhtred's Sidereus",
-   "value": 2,
-   "divines": 2,
-   "low": 2,
-   "high": 9
-  },
-  {
-   "name": "Warding Rune of Annihilation",
-   "value": 2,
-   "divines": 2,
-   "low": 2,
-   "high": 11.126
-  },
-  {
-   "name": "Warding Rune of Nourishment",
-   "value": 2,
-   "divines": 2,
-   "low": 2,
-   "high": 4
-  },
-  {
-   "name": "Warding Rune of Protection",
-   "value": 2,
-   "divines": 2,
-   "low": 1,
-   "high": 6
-  },
-  {
-   "name": "Perfect Essence of Ice",
-   "value": 2,
-   "divines": 2,
-   "low": 0.333,
-   "high": 3
-  },
-  {
-   "name": "Uromoti's Soul Core of Attenuation",
-   "value": 2,
-   "divines": 2,
-   "low": 1.5,
-   "high": 4
-  },
-  {
-   "name": "Ancient Crisis Fragment",
-   "value": 1.85,
-   "divines": 1.85,
-   "low": 1.85,
-   "high": 6.501
-  },
-  {
-   "name": "Omen of Chaotic Quantity",
-   "value": 1.81,
-   "divines": 1.81,
-   "low": 0.547,
-   "high": 1.837
-  },
-  {
-   "name": "Perfect Essence of Battle",
-   "value": 1.72,
-   "divines": 1.72,
-   "low": 1.37,
-   "high": 2.76
-  },
-  {
-   "name": "Yaomac's Orb of Sacrifice",
-   "value": 1.69,
-   "divines": 1.69,
-   "low": 1.69,
-   "high": 20.632
-  },
-  {
-   "name": "Cryptic Key",
-   "value": 1.62,
-   "divines": 1.62,
-   "low": 1.057,
-   "high": 2.133
-  },
-  {
-   "name": "The Greatwolf's Rune of Claws",
-   "value": 1.62,
-   "divines": 1.62,
-   "low": 1.62,
-   "high": 6.875
-  },
-  {
-   "name": "Soul Core of Puhuarte",
-   "value": 1.62,
-   "divines": 1.62,
-   "low": 1.62,
-   "high": 4.304
-  },
-  {
-   "name": "Call of the Shadows",
-   "value": 1.6,
-   "divines": 1.6,
-   "low": 1.6,
-   "high": 6.185
-  },
-  {
-   "name": "Vaal Cultivation Orb",
-   "value": 1.57,
-   "divines": 1.57,
-   "low": 1.335,
-   "high": 1.664
-  },
-  {
-   "name": "Soul Core of Zalatl",
-   "value": 1.57,
-   "divines": 1.57,
-   "low": 1.57,
-   "high": 3.206
-  },
-  {
-   "name": "Gnawed Collarbone",
-   "value": 1.57,
-   "divines": 1.57,
-   "low": 1.48,
-   "high": 4.995
-  },
-  {
-   "name": "Soul Core of Tzamoto",
-   "value": 1.5,
-   "divines": 1.5,
-   "low": 1.5,
-   "high": 4
-  },
-  {
-   "name": "Vaal Armourer's Infuser",
-   "value": 1.47,
-   "divines": 1.47,
-   "low": 1.169,
-   "high": 2.165
-  },
-  {
-   "name": "Soul Core of Tacati",
-   "value": 1.42,
-   "divines": 1.42,
-   "low": 1.229,
-   "high": 1.42
-  },
-  {
-   "name": "Refined Flesh Catalyst",
-   "value": 1.42,
-   "divines": 1.42,
-   "low": 1.42,
-   "high": 4.018
-  },
-  {
-   "name": "Perfect Jeweller's Orb",
-   "value": 1.33,
-   "divines": 1.33,
-   "low": 0.836,
-   "high": 2.125
-  },
-  {
-   "name": "Ancient Infuser",
-   "value": 1.23,
-   "divines": 1.23,
-   "low": 1.23,
-   "high": 5.672
-  },
-  {
-   "name": "Breath of Aldur",
-   "value": 1.21,
-   "divines": 1.21,
-   "low": 1.21,
-   "high": 9.967
-  },
-  {
-   "name": "Reaver Catalyst",
-   "value": 1.14,
-   "divines": 1.14,
-   "low": 0.201,
-   "high": 1.214
-  },
-  {
-   "name": "Omen of Dextral Crystallisation",
-   "value": 1.1,
-   "divines": 1.1,
-   "low": 0.55,
-   "high": 1.13
-  },
-  {
-   "name": "Raven's Reflection",
-   "value": 1.09,
-   "divines": 1.09,
-   "low": 1.012,
-   "high": 1.277
-  },
-  {
-   "name": "Omen of Sinistral Crystallisation",
-   "value": 1.04,
-   "divines": 1.04,
-   "low": 1.021,
-   "high": 1.533
-  },
-  {
-   "name": "Twilight Reliquary Key",
-   "value": 1.03,
-   "divines": 1.03,
-   "low": 0.221,
-   "high": 1.756
-  },
-  {
-   "name": "Greater Essence of Ice",
-   "value": 1.02,
-   "divines": 1.02,
-   "low": 1.02,
-   "high": 1.02
-  },
-  {
-   "name": "Divine Orb",
-   "value": 1,
-   "divines": 1,
-   "low": 0.504,
-   "high": 1.219
-  },
-  {
-   "name": "Ancient Rune of Animosity",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 13.495
-  },
-  {
-   "name": "Ancient Rune of Detonation",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 5
-  },
-  {
-   "name": "Craiceann's Rune of Warding",
-   "value": 1,
-   "divines": 1,
-   "low": 0.699,
-   "high": 1
-  },
-  {
-   "name": "Ancient Rune of Witchcraft",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 4.066
-  },
-  {
-   "name": "Rune of Consistency",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 8.334
-  },
-  {
-   "name": "Vorana's Carnage",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 13.872
-  },
-  {
-   "name": "Farrul's Rune of the Hunt",
-   "value": 1,
-   "divines": 1,
-   "low": 0.36,
-   "high": 1
-  },
-  {
-   "name": "Greater Charging Rune",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 5
-  },
-  {
-   "name": "Ire of Aldur",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 5.001
-  },
-  {
-   "name": "Passion of Aldur",
-   "value": 1,
-   "divines": 1,
-   "low": 0.698,
-   "high": 4
-  },
-  {
-   "name": "Rune of Culmination",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 10
-  },
-  {
-   "name": "Greater Essence of Ruin",
-   "value": 1,
-   "divines": 1,
-   "low": 0.5,
-   "high": 3.666
-  },
-  {
-   "name": "Perfect Essence of Ruin",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 1.833
-  },
-  {
-   "name": "Lesser Essence of Alacrity",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 1
-  },
-  {
-   "name": "Lesser Essence of Opulence",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 1
-  },
-  {
-   "name": "Perfect Essence of Electricity",
-   "value": 1,
-   "divines": 1,
-   "low": 0.257,
-   "high": 1.437
-  },
-  {
-   "name": "Lesser Essence of Grounding",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 1
-  },
-  {
-   "name": "Lesser Essence of Sorcery",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 38.314
-  },
-  {
-   "name": "Perfect Essence of Enhancement",
-   "value": 1,
-   "divines": 1,
-   "low": 0.454,
-   "high": 1.7
-  },
-  {
-   "name": "Soul Core of Opiloti",
-   "value": 1,
-   "divines": 1,
-   "low": 0.167,
-   "high": 1.056
-  },
-  {
-   "name": "Jiquani's Soul Core of Automation",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 13.557
-  },
-  {
-   "name": "Jiquani's Soul Core of Snares",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 8.5
-  },
-  {
-   "name": "Soul Core of Atmohua",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 6.64
-  },
-  {
-   "name": "Gnawed Jawbone",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 4
-  },
-  {
-   "name": "Gnawed Rib",
-   "value": 1,
-   "divines": 1,
-   "low": 0.714,
-   "high": 1.5
-  },
-  {
-   "name": "Ancient Concentrated Liquid Isolation",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 23.405
-  },
-  {
-   "name": "Ancient Liquid Disgust",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 2
-  },
-  {
-   "name": "Crackling Flux",
-   "value": 1,
-   "divines": 1,
-   "low": 0.767,
-   "high": 3.3
-  },
-  {
-   "name": "Thaumaturgic Flux (Level 19)",
-   "value": 1,
-   "divines": 1,
-   "low": 0.439,
-   "high": 1
-  },
-  {
-   "name": "Medved's Saga",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 3.268
-  },
-  {
-   "name": "Thaumaturgic Flux (Level 12)",
-   "value": 1,
-   "divines": 1,
-   "low": 1,
-   "high": 1
-  },
-  {
-   "name": "Breachstone",
-   "value": 0.988,
-   "divines": 0.988,
-   "low": 0.93,
-   "high": 4.076
-  },
-  {
-   "name": "Greater Essence of Abrasion",
-   "value": 0.983,
-   "divines": 0.983,
-   "low": 0.333,
-   "high": 2.87
-  },
-  {
-   "name": "Omen of the Blackblooded",
-   "value": 0.982,
-   "divines": 0.982,
-   "low": 0.032,
-   "high": 0.982
-  },
-  {
-   "name": "Hedgewitch Assandra's Rune of Wisdom",
-   "value": 0.951,
-   "divines": 0.951,
-   "low": 0.504,
-   "high": 1
-  },
-  {
-   "name": "Perfect Essence of Abrasion",
-   "value": 0.895,
-   "divines": 0.895,
-   "low": 0.286,
-   "high": 0.902
-  },
-  {
-   "name": "Omen of Chaotic Effectiveness",
-   "value": 0.862,
-   "divines": 0.862,
-   "low": 0.772,
-   "high": 1.649
-  },
-  {
-   "name": "Refined Neural Catalyst",
-   "value": 0.861,
-   "divines": 0.861,
-   "low": 0.861,
-   "high": 4.585
-  },
-  {
-   "name": "Soul Core of Topotante",
-   "value": 0.846,
-   "divines": 0.846,
-   "low": 0.444,
-   "high": 1.479
-  },
-  {
-   "name": "Necrotic Catalyst",
-   "value": 0.831,
-   "divines": 0.831,
-   "low": 0.401,
-   "high": 2.593
-  },
-  {
-   "name": "Greater Chaos Orb",
-   "value": 0.716,
-   "divines": 0.716,
-   "low": 0.716,
-   "high": 1.329
-  },
-  {
-   "name": "Omen of Chaotic Rarity",
-   "value": 0.679,
-   "divines": 0.679,
-   "low": 0.377,
-   "high": 0.94
-  },
-  {
-   "name": "Chayula's Catalyst",
-   "value": 0.674,
-   "divines": 0.674,
-   "low": 0.298,
-   "high": 1.32
-  },
-  {
-   "name": "Concentrated Liquid Suffering",
-   "value": 0.63,
-   "divines": 0.63,
-   "low": 0.444,
-   "high": 1.751
-  },
-  {
-   "name": "Sibilant Catalyst",
-   "value": 0.629,
-   "divines": 0.629,
-   "low": 0.254,
-   "high": 0.65
-  },
-  {
-   "name": "Warding Rune of Reinforcement",
-   "value": 0.61,
-   "divines": 0.61,
-   "low": 0.61,
-   "high": 0.889
-  },
-  {
-   "name": "Concentrated Liquid Fear",
-   "value": 0.568,
-   "divines": 0.568,
-   "low": 0.504,
-   "high": 0.87
-  },
-  {
-   "name": "Perfect Essence of Haste",
-   "value": 0.563,
-   "divines": 0.563,
-   "low": 0.563,
-   "high": 3.6
-  },
-  {
-   "name": "Omen of the Hunt",
-   "value": 0.533,
-   "divines": 0.533,
-   "low": 0.533,
-   "high": 34.532
-  },
-  {
-   "name": "Omen of Dextral Exaltation",
-   "value": 0.521,
-   "divines": 0.521,
-   "low": 0.42,
-   "high": 1.08
-  },
-  {
-   "name": "Thane Leld's Rune of Spring",
-   "value": 0.5,
-   "divines": 0.5,
-   "low": 0.5,
-   "high": 10.001
-  },
-  {
-   "name": "Ancient Rune of Prowess",
-   "value": 0.5,
-   "divines": 0.5,
-   "low": 0.5,
-   "high": 1.667
-  },
-  {
-   "name": "Farrul's Rune of Grace",
-   "value": 0.5,
-   "divines": 0.5,
-   "low": 0.5,
-   "high": 2
-  },
-  {
-   "name": "Greater Essence of Command",
-   "value": 0.5,
-   "divines": 0.5,
-   "low": 0.5,
-   "high": 2.87
-  },
-  {
-   "name": "Greater Essence of Seeking",
-   "value": 0.5,
-   "divines": 0.5,
-   "low": 0.5,
-   "high": 9.499
-  },
-  {
-   "name": "Perfect Essence of Sorcery",
-   "value": 0.5,
-   "divines": 0.5,
-   "low": 0.389,
-   "high": 0.599
-  },
-  {
-   "name": "Ancient Potent Liquid Ferocity",
-   "value": 0.5,
-   "divines": 0.5,
-   "low": 0.5,
-   "high": 15.68
-  },
-  {
-   "name": "Thaumaturgic Flux (Level 18)",
-   "value": 0.5,
-   "divines": 0.5,
-   "low": 0.45,
-   "high": 1
-  },
-  {
-   "name": "Omen of Catalysing Exaltation",
-   "value": 0.493,
-   "divines": 0.493,
-   "low": 0.349,
-   "high": 1.666
-  },
-  {
-   "name": "Ancient Liquid Despair",
-   "value": 0.491,
-   "divines": 0.491,
-   "low": 0.491,
-   "high": 2.083
-  },
-  {
-   "name": "Omen of Bartering",
-   "value": 0.477,
-   "divines": 0.477,
-   "low": 0.477,
-   "high": 1.586
-  },
-  {
-   "name": "Potent Liquid Melancholy",
-   "value": 0.462,
-   "divines": 0.462,
-   "low": 0.35,
-   "high": 1
-  },
-  {
-   "name": "Sacred Bloom",
-   "value": 0.451,
-   "divines": 0.451,
-   "low": 0.451,
-   "high": 3.851
-  },
-  {
-   "name": "Perfect Exalted Orb",
-   "value": 0.421,
-   "divines": 0.421,
-   "low": 0.404,
-   "high": 1.088
-  },
-  {
-   "name": "Esh's Catalyst",
-   "value": 0.41,
-   "divines": 0.41,
-   "low": 0.199,
-   "high": 1.406
-  },
-  {
-   "name": "Omen of Abyssal Echoes",
-   "value": 0.391,
-   "divines": 0.391,
-   "low": 0.301,
-   "high": 0.421
-  },
-  {
-   "name": "Thane Myrk's Rune of Summer",
-   "value": 0.375,
-   "divines": 0.375,
-   "low": 0.375,
-   "high": 2
-  },
-  {
-   "name": "Skittering Catalyst",
-   "value": 0.359,
-   "divines": 0.359,
-   "low": 0.053,
-   "high": 0.667
-  },
-  {
-   "name": "Preserved Vertebrae",
-   "value": 0.34,
-   "divines": 0.34,
-   "low": 0.34,
-   "high": 1.975
-  },
-  {
-   "name": "Liquid Disgust",
-   "value": 0.333,
-   "divines": 0.333,
-   "low": 0.333,
-   "high": 1.36
-  },
-  {
-   "name": "Lesser Storm Rune",
-   "value": 0.328,
-   "divines": 0.328,
-   "low": 0.003,
-   "high": 0.328
-  },
-  {
-   "name": "Essence of the Abyss",
-   "value": 0.323,
-   "divines": 0.323,
-   "low": 0.323,
-   "high": 1.753
-  },
-  {
-   "name": "Omen of Chaotic Monsters",
-   "value": 0.317,
-   "divines": 0.317,
-   "low": 0.271,
-   "high": 0.524
-  },
-  {
-   "name": "Omen of Sinistral Exaltation",
-   "value": 0.287,
-   "divines": 0.287,
-   "low": 0.287,
-   "high": 1.222
-  },
-  {
-   "name": "Perfect Orb of Augmentation",
-   "value": 0.262,
-   "divines": 0.262,
-   "low": 0.164,
-   "high": 0.267
-  },
-  {
-   "name": "Vaal Arcanist's Infuser",
-   "value": 0.25,
-   "divines": 0.25,
-   "low": 0.25,
-   "high": 4
-  },
-  {
-   "name": "Greater Essence of Grounding",
-   "value": 0.25,
-   "divines": 0.25,
-   "low": 0.25,
-   "high": 0.5
-  },
-  {
-   "name": "Omen of Amelioration",
-   "value": 0.247,
-   "divines": 0.247,
-   "low": 0.199,
-   "high": 2.579
-  },
-  {
-   "name": "Greater Robust Rune",
-   "value": 0.246,
-   "divines": 0.246,
-   "low": 0.246,
-   "high": 0.5
-  },
-  {
-   "name": "Core Destabiliser",
-   "value": 0.24,
-   "divines": 0.24,
-   "low": 0.24,
-   "high": 2.059
-  },
-  {
-   "name": "Lady Hestra's Rune of Winter",
-   "value": 0.23,
-   "divines": 0.23,
-   "low": 0.005,
-   "high": 0.23
-  },
-  {
-   "name": "An Audience with the King",
-   "value": 0.224,
-   "divines": 0.224,
-   "low": 0.192,
-   "high": 0.947
-  },
-  {
-   "name": "Greater Adept Rune",
-   "value": 0.214,
-   "divines": 0.214,
-   "low": 0.088,
-   "high": 0.214
-  },
-  {
-   "name": "Preserved Collarbone",
-   "value": 0.21,
-   "divines": 0.21,
-   "low": 0.112,
-   "high": 0.27
-  },
-  {
-   "name": "Chaos Orb",
-   "value": 0.203,
-   "divines": 0.203,
-   "low": 0.167,
-   "high": 0.405
-  },
-  {
-   "name": "Saqawal's Rune of Erosion",
-   "value": 0.203,
-   "divines": 0.203,
-   "low": 0.203,
-   "high": 0.61
-  },
-  {
-   "name": "Perfect Essence of the Body",
-   "value": 0.203,
-   "divines": 0.203,
-   "low": 0.203,
-   "high": 0.305
-  },
-  {
-   "name": "Essence of Ice",
-   "value": 0.203,
-   "divines": 0.203,
-   "low": 0.203,
-   "high": 0.203
-  },
-  {
-   "name": "Xopec's Soul Core of Power",
-   "value": 0.203,
-   "divines": 0.203,
-   "low": 0.203,
-   "high": 0.203
-  },
-  {
-   "name": "Ancient Concentrated Liquid Fear",
-   "value": 0.203,
-   "divines": 0.203,
-   "low": 0.203,
-   "high": 0.203
-  },
-  {
-   "name": "Ancient Concentrated Liquid Suffering",
-   "value": 0.203,
-   "divines": 0.203,
-   "low": 0.203,
-   "high": 0.203
-  },
-  {
-   "name": "Perfect Essence of the Mind",
-   "value": 0.2,
-   "divines": 0.2,
-   "low": 0.2,
-   "high": 0.5
-  },
-  {
-   "name": "Tul's Catalyst",
-   "value": 0.178,
-   "divines": 0.178,
-   "low": 0.133,
-   "high": 2.665
-  },
-  {
-   "name": "Greater Essence of Electricity",
-   "value": 0.177,
-   "divines": 0.177,
-   "low": 0.177,
-   "high": 0.4
-  },
-  {
-   "name": "Preserved Rib",
-   "value": 0.174,
-   "divines": 0.174,
-   "low": 0.12,
-   "high": 0.328
+   "value": 9.54,
+   "divines": 0.326,
+   "low": 0.326,
+   "high": 0.326
   },
   {
    "name": "Orb of Annulment",
-   "value": 0.172,
+   "value": 8.5,
+   "divines": 0.29,
+   "low": 0.29,
+   "high": 0.29
+  },
+  {
+   "name": "Greater Essence of Abrasion",
+   "value": 8,
+   "divines": 0.273,
+   "low": 0.273,
+   "high": 0.273
+  },
+  {
+   "name": "Greater Jeweller's Orb",
+   "value": 6.76,
+   "divines": 0.231,
+   "low": 0.231,
+   "high": 0.231
+  },
+  {
+   "name": "Lesser Essence of Abrasion",
+   "value": 5.04,
    "divines": 0.172,
-   "low": 0.155,
-   "high": 0.31
+   "low": 0.172,
+   "high": 0.172
   },
   {
-   "name": "Greater Iron Rune",
-   "value": 0.164,
-   "divines": 0.164,
-   "low": 0.047,
-   "high": 0.463
+   "name": "Greater Essence of Sorcery",
+   "value": 5,
+   "divines": 0.171,
+   "low": 0.171,
+   "high": 0.171
   },
   {
-   "name": "Greater Desert Rune",
-   "value": 0.148,
-   "divines": 0.148,
-   "low": 0.067,
-   "high": 0.148
+   "name": "Greater Essence of Enhancement",
+   "value": 5,
+   "divines": 0.171,
+   "low": 0.171,
+   "high": 0.171
   },
   {
-   "name": "Liquid Despair",
-   "value": 0.143,
-   "divines": 0.143,
-   "low": 0.114,
-   "high": 0.143
+   "name": "Greater Essence of Thawing",
+   "value": 5,
+   "divines": 0.171,
+   "low": 0.171,
+   "high": 0.171
   },
   {
-   "name": "Perfect Regal Orb",
-   "value": 0.141,
-   "divines": 0.141,
-   "low": 0.141,
-   "high": 0.57
+   "name": "Essence of Enhancement",
+   "value": 4.4,
+   "divines": 0.15,
+   "low": 0.15,
+   "high": 0.15
   },
   {
-   "name": "Preserved Jawbone",
-   "value": 0.139,
-   "divines": 0.139,
-   "low": 0.046,
-   "high": 0.263
+   "name": "Essence of Ice",
+   "value": 3.38,
+   "divines": 0.115,
+   "low": 0.115,
+   "high": 0.115
   },
   {
-   "name": "Greater Resolve Rune",
-   "value": 0.135,
-   "divines": 0.135,
-   "low": 0.135,
-   "high": 0.333
+   "name": "Greater Glacial Rune",
+   "value": 3.1,
+   "divines": 0.106,
+   "low": 0.106,
+   "high": 0.106
   },
   {
-   "name": "Xoph's Catalyst",
-   "value": 0.134,
-   "divines": 0.134,
-   "low": 0.132,
-   "high": 0.439
+   "name": "Gnawed Jawbone",
+   "value": 3.04,
+   "divines": 0.104,
+   "low": 0.104,
+   "high": 0.104
   },
   {
-   "name": "Citaqualotl's Soul Core of Foulness",
-   "value": 0.131,
-   "divines": 0.131,
-   "low": 0.131,
-   "high": 0.131
-  },
-  {
-   "name": "Greater Essence of Insulation",
-   "value": 0.125,
-   "divines": 0.125,
-   "low": 0.125,
-   "high": 0.336
-  },
-  {
-   "name": "Body Rune",
-   "value": 0.122,
-   "divines": 0.122,
-   "low": 0.102,
-   "high": 0.122
-  },
-  {
-   "name": "Greater Inspiration Rune",
-   "value": 0.108,
-   "divines": 0.108,
-   "low": 0.108,
-   "high": 0.25
-  },
-  {
-   "name": "Omen of the Ancients",
-   "value": 0.108,
-   "divines": 0.108,
-   "low": 0.101,
-   "high": 0.781
-  },
-  {
-   "name": "Greater Exalted Orb",
-   "value": 0.107,
-   "divines": 0.107,
-   "low": 0.042,
-   "high": 0.173
-  },
-  {
-   "name": "Lesser Mind Rune",
-   "value": 0.102,
+   "name": "Rune of Liberation",
+   "value": 3,
    "divines": 0.102,
    "low": 0.102,
    "high": 0.102
   },
   {
-   "name": "Greater Essence of Sorcery",
-   "value": 0.1,
-   "divines": 0.1,
-   "low": 0.1,
-   "high": 0.125
+   "name": "Greater Essence of Opulence",
+   "value": 3,
+   "divines": 0.102,
+   "low": 0.102,
+   "high": 0.102
   },
   {
-   "name": "Greater Rune of Nobility",
-   "value": 0.099,
-   "divines": 0.099,
-   "low": 0.099,
-   "high": 0.099
+   "name": "Essence of Sorcery",
+   "value": 2.61,
+   "divines": 0.089,
+   "low": 0.089,
+   "high": 0.089
   },
   {
-   "name": "Liquid Envy",
-   "value": 0.099,
-   "divines": 0.099,
-   "low": 0.099,
-   "high": 0.225
-  },
-  {
-   "name": "Omen of Putrefaction",
-   "value": 0.092,
-   "divines": 0.092,
-   "low": 0.035,
-   "high": 0.092
-  },
-  {
-   "name": "Neural Catalyst",
-   "value": 0.092,
-   "divines": 0.092,
-   "low": 0.028,
-   "high": 0.092
-  },
-  {
-   "name": "Greater Rebirth Rune",
-   "value": 0.091,
-   "divines": 0.091,
-   "low": 0.091,
-   "high": 0.217
-  },
-  {
-   "name": "Omen of Greater Exaltation",
-   "value": 0.091,
-   "divines": 0.091,
-   "low": 0.091,
-   "high": 0.374
-  },
-  {
-   "name": "Flesh Catalyst",
-   "value": 0.088,
+   "name": "Greater Iron Rune",
+   "value": 2.59,
    "divines": 0.088,
-   "low": 0.013,
-   "high": 0.1
-  },
-  {
-   "name": "Gemcutter's Prism",
-   "value": 0.083,
-   "divines": 0.083,
-   "low": 0.083,
-   "high": 0.218
-  },
-  {
-   "name": "Greater Essence of the Infinite",
-   "value": 0.083,
-   "divines": 0.083,
-   "low": 0.083,
-   "high": 0.143
-  },
-  {
-   "name": "Orb of Chance",
-   "value": 0.082,
-   "divines": 0.082,
-   "low": 0.045,
-   "high": 0.126
-  },
-  {
-   "name": "Vaal Siphoner",
-   "value": 0.081,
-   "divines": 0.081,
-   "low": 0.005,
-   "high": 0.081
-  },
-  {
-   "name": "Greater Mind Rune",
-   "value": 0.08,
-   "divines": 0.08,
-   "low": 0.08,
-   "high": 1.444
-  },
-  {
-   "name": "Omen of Dextral Necromancy",
-   "value": 0.076,
-   "divines": 0.076,
-   "low": 0.036,
-   "high": 0.176
-  },
-  {
-   "name": "Greater Essence of Enhancement",
-   "value": 0.071,
-   "divines": 0.071,
-   "low": 0.071,
-   "high": 0.236
-  },
-  {
-   "name": "Greater Essence of Thawing",
-   "value": 0.065,
-   "divines": 0.065,
-   "low": 0.065,
-   "high": 0.333
-  },
-  {
-   "name": "Perfect Essence of Thawing",
-   "value": 0.062,
-   "divines": 0.062,
-   "low": 0.001,
-   "high": 0.062
-  },
-  {
-   "name": "Omen of the Sovereign",
-   "value": 0.062,
-   "divines": 0.062,
-   "low": 0.02,
-   "high": 0.062
-  },
-  {
-   "name": "Omen of Resurgence",
-   "value": 0.055,
-   "divines": 0.055,
-   "low": 0.055,
-   "high": 0.423
-  },
-  {
-   "name": "Uul-Netol's Catalyst",
-   "value": 0.053,
-   "divines": 0.053,
-   "low": 0.018,
-   "high": 0.067
-  },
-  {
-   "name": "Ancient Diluted Liquid Guilt",
-   "value": 0.05,
-   "divines": 0.05,
-   "low": 0.019,
-   "high": 0.05
-  },
-  {
-   "name": "Glassblower's Bauble",
-   "value": 0.049,
-   "divines": 0.049,
-   "low": 0.032,
-   "high": 0.08
-  },
-  {
-   "name": "Arcanist's Etcher",
-   "value": 0.045,
-   "divines": 0.045,
-   "low": 0.02,
-   "high": 0.092
-  },
-  {
-   "name": "Liquid Paranoia",
-   "value": 0.04,
-   "divines": 0.04,
-   "low": 0.04,
-   "high": 0.083
-  },
-  {
-   "name": "Perfect Orb of Transmutation",
-   "value": 0.038,
-   "divines": 0.038,
-   "low": 0.035,
-   "high": 0.07
-  },
-  {
-   "name": "Regal Shard",
-   "value": 0.033,
-   "divines": 0.033,
-   "low": 0.019,
-   "high": 0.033
-  },
-  {
-   "name": "Carapace Catalyst",
-   "value": 0.033,
-   "divines": 0.033,
-   "low": 0.033,
-   "high": 0.094
-  },
-  {
-   "name": "Diluted Liquid Greed",
-   "value": 0.033,
-   "divines": 0.033,
-   "low": 0.03,
-   "high": 0.333
-  },
-  {
-   "name": "Greater Regal Orb",
-   "value": 0.03,
-   "divines": 0.03,
-   "low": 0.03,
-   "high": 0.305
-  },
-  {
-   "name": "Adaptive Catalyst",
-   "value": 0.03,
-   "divines": 0.03,
-   "low": 0.03,
-   "high": 0.211
-  },
-  {
-   "name": "Ancient Diluted Liquid Ire",
-   "value": 0.026,
-   "divines": 0.026,
-   "low": 0.026,
-   "high": 0.143
-  },
-  {
-   "name": "The Greatwolf's Rune of Willpower",
-   "value": 0.017,
-   "divines": 0.017,
-   "low": 0.017,
-   "high": 0.022
-  },
-  {
-   "name": "Greater Jeweller's Orb",
-   "value": 0.015,
-   "divines": 0.015,
-   "low": 0.014,
-   "high": 0.045
-  },
-  {
-   "name": "Greater Essence of Alacrity",
-   "value": 0.013,
-   "divines": 0.013,
-   "low": 0.01,
-   "high": 0.131
-  },
-  {
-   "name": "Perfect Essence of Flames",
-   "value": 0.013,
-   "divines": 0.013,
-   "low": 0.013,
-   "high": 0.013
-  },
-  {
-   "name": "Thaumaturgic Flux (Level 15)",
-   "value": 0.013,
-   "divines": 0.013,
-   "low": 0.005,
-   "high": 0.013
-  },
-  {
-   "name": "Essence of Electricity",
-   "value": 0.01,
-   "divines": 0.01,
-   "low": 0,
-   "high": 0.01
-  },
-  {
-   "name": "Omen of the Liege",
-   "value": 0.01,
-   "divines": 0.01,
-   "low": 0.007,
-   "high": 0.01
-  },
-  {
-   "name": "Artificer's Orb",
-   "value": 0.009,
-   "divines": 0.009,
-   "low": 0.009,
-   "high": 0.02
-  },
-  {
-   "name": "Greater Essence of Haste",
-   "value": 0.009,
-   "divines": 0.009,
-   "low": 0.001,
-   "high": 0.197
-  },
-  {
-   "name": "Blacksmith's Whetstone",
-   "value": 0.008,
-   "divines": 0.008,
-   "low": 0.007,
-   "high": 0.041
-  },
-  {
-   "name": "Armourer's Scrap",
-   "value": 0.007,
-   "divines": 0.007,
-   "low": 0.004,
-   "high": 0.051
+   "low": 0.088,
+   "high": 0.088
   },
   {
    "name": "Greater Storm Rune",
-   "value": 0.007,
-   "divines": 0.007,
-   "low": 0.001,
-   "high": 0.028
+   "value": 2.52,
+   "divines": 0.086,
+   "low": 0.086,
+   "high": 0.086
   },
   {
-   "name": "Lesser Glacial Rune",
-   "value": 0.007,
-   "divines": 0.007,
-   "low": 0.007,
-   "high": 0.197
+   "name": "Essence of Electricity",
+   "value": 2.32,
+   "divines": 0.079,
+   "low": 0.079,
+   "high": 0.079
   },
   {
-   "name": "Mind Rune",
-   "value": 0.007,
-   "divines": 0.007,
-   "low": 0.002,
-   "high": 0.012
+   "name": "Essence of Insulation",
+   "value": 2.27,
+   "divines": 0.078,
+   "low": 0.078,
+   "high": 0.078
   },
   {
-   "name": "Essence of Haste",
-   "value": 0.007,
-   "divines": 0.007,
-   "low": 0.001,
-   "high": 0.007
+   "name": "Essence of Flames",
+   "value": 2.21,
+   "divines": 0.075,
+   "low": 0.075,
+   "high": 0.075
   },
   {
-   "name": "Greater Essence of Flames",
-   "value": 0.007,
-   "divines": 0.007,
-   "low": 0.003,
-   "high": 0.019
+   "name": "Greater Essence of Haste",
+   "value": 2,
+   "divines": 0.068,
+   "low": 0.068,
+   "high": 0.068
   },
   {
-   "name": "Greater Body Rune",
-   "value": 0.006,
-   "divines": 0.006,
-   "low": 0.006,
-   "high": 0.056
+   "name": "Essence of Grounding",
+   "value": 1.89,
+   "divines": 0.065,
+   "low": 0.065,
+   "high": 0.065
   },
   {
-   "name": "Vaal Orb",
-   "value": 0.005,
-   "divines": 0.005,
-   "low": 0.005,
-   "high": 0.111
+   "name": "Essence of Thawing",
+   "value": 1.86,
+   "divines": 0.064,
+   "low": 0.064,
+   "high": 0.064
   },
   {
-   "name": "Ancient Rune of the Horde",
-   "value": 0.005,
-   "divines": 0.005,
-   "low": 0.005,
-   "high": 0.007
-  },
-  {
-   "name": "Perfect Essence of the Infinite",
-   "value": 0.004,
-   "divines": 0.004,
-   "low": 0.003,
-   "high": 0.033
-  },
-  {
-   "name": "Orb of Alchemy",
-   "value": 0.003,
-   "divines": 0.003,
-   "low": 0.001,
-   "high": 0.017
-  },
-  {
-   "name": "Orb of Augmentation",
-   "value": 0.003,
-   "divines": 0.003,
-   "low": 0,
-   "high": 0.506
-  },
-  {
-   "name": "Regal Orb",
-   "value": 0.003,
-   "divines": 0.003,
-   "low": 0.002,
-   "high": 0.009
-  },
-  {
-   "name": "Lesser Desert Rune",
-   "value": 0.003,
-   "divines": 0.003,
-   "low": 0.002,
-   "high": 0.003
-  },
-  {
-   "name": "Lesser Body Rune",
-   "value": 0.003,
-   "divines": 0.003,
-   "low": 0,
-   "high": 0.017
-  },
-  {
-   "name": "Perfect Essence of Opulence",
-   "value": 0.003,
-   "divines": 0.003,
-   "low": 0.003,
-   "high": 0.004
-  },
-  {
-   "name": "Lesser Essence of Flames",
-   "value": 0.003,
-   "divines": 0.003,
-   "low": 0.001,
-   "high": 0.007
-  },
-  {
-   "name": "Breach Splinter",
-   "value": 0.003,
-   "divines": 0.003,
-   "low": 0.003,
-   "high": 0.012
+   "name": "Chaos Orb",
+   "value": 1.78,
+   "divines": 0.061,
+   "low": 0.061,
+   "high": 0.061
   },
   {
    "name": "Greater Orb of Augmentation",
-   "value": 0.002,
-   "divines": 0.002,
-   "low": 0.002,
-   "high": 0.41
+   "value": 1.76,
+   "divines": 0.06,
+   "low": 0.06,
+   "high": 0.06
   },
   {
-   "name": "Simulacrum Splinter",
-   "value": 0.002,
-   "divines": 0.002,
-   "low": 0.002,
-   "high": 0.002
+   "name": "Essence of Opulence",
+   "value": 1.75,
+   "divines": 0.06,
+   "low": 0.06,
+   "high": 0.06
   },
   {
-   "name": "Exalted Orb",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.004
+   "name": "Orb of Chance",
+   "value": 1.74,
+   "divines": 0.059,
+   "low": 0.059,
+   "high": 0.059
   },
   {
-   "name": "Chance Shard",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.006
+   "name": "Essence of Haste",
+   "value": 1.69,
+   "divines": 0.058,
+   "low": 0.058,
+   "high": 0.058
   },
   {
-   "name": "Greater Orb of Transmutation",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.005
+   "name": "Adept Rune",
+   "value": 1.67,
+   "divines": 0.057,
+   "low": 0.057,
+   "high": 0.057
   },
   {
-   "name": "Desert Rune",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.006
+   "name": "Resolve Rune",
+   "value": 1.67,
+   "divines": 0.057,
+   "low": 0.057,
+   "high": 0.057
   },
   {
-   "name": "Glacial Rune",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.007
+   "name": "Lesser Essence of Sorcery",
+   "value": 1.6,
+   "divines": 0.055,
+   "low": 0.055,
+   "high": 0.055
   },
   {
-   "name": "Greater Vision Rune",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.022
+   "name": "Essence of Command",
+   "value": 1.56,
+   "divines": 0.053,
+   "low": 0.053,
+   "high": 0.053
   },
   {
-   "name": "Storm Rune",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.007
-  },
-  {
-   "name": "Greater Glacial Rune",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.039
-  },
-  {
-   "name": "Greater Stone Rune",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0,
-   "high": 0.004
-  },
-  {
-   "name": "Lesser Resolve Rune",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.013
-  },
-  {
-   "name": "Warding Rune of Bodyguards",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.001
-  },
-  {
-   "name": "Warding Rune of Disintegration",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.001
-  },
-  {
-   "name": "Essence of Enhancement",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0,
-   "high": 0.001
-  },
-  {
-   "name": "Greater Essence of the Body",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.002
+   "name": "Iron Rune",
+   "value": 1.51,
+   "divines": 0.052,
+   "low": 0.052,
+   "high": 0.052
   },
   {
    "name": "Essence of the Body",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0,
-   "high": 0.001
+   "value": 1.5,
+   "divines": 0.051,
+   "low": 0.051,
+   "high": 0.051
   },
   {
-   "name": "Essence of the Mind",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.001
+   "name": "Lesser Essence of Haste",
+   "value": 1.5,
+   "divines": 0.051,
+   "low": 0.051,
+   "high": 0.051
+  },
+  {
+   "name": "Storm Rune",
+   "value": 1.44,
+   "divines": 0.049,
+   "low": 0.049,
+   "high": 0.049
+  },
+  {
+   "name": "Greater Desert Rune",
+   "value": 1.29,
+   "divines": 0.044,
+   "low": 0.044,
+   "high": 0.044
+  },
+  {
+   "name": "Gnawed Collarbone",
+   "value": 1.28,
+   "divines": 0.044,
+   "low": 0.044,
+   "high": 0.044
+  },
+  {
+   "name": "Glacial Rune",
+   "value": 1.26,
+   "divines": 0.043,
+   "low": 0.043,
+   "high": 0.043
+  },
+  {
+   "name": "Soul Core of Citaqualotl",
+   "value": 1.25,
+   "divines": 0.043,
+   "low": 0.043,
+   "high": 0.043
+  },
+  {
+   "name": "Gemcutter's Prism",
+   "value": 1.19,
+   "divines": 0.041,
+   "low": 0.041,
+   "high": 0.041
+  },
+  {
+   "name": "Gnawed Rib",
+   "value": 1.06,
+   "divines": 0.036,
+   "low": 0.036,
+   "high": 0.036
   },
   {
    "name": "Lesser Essence of Enhancement",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.007
+   "value": 1.04,
+   "divines": 0.036,
+   "low": 0.036,
+   "high": 0.036
   },
   {
-   "name": "Perfect Essence of Insulation",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.003
+   "name": "Exalted Orb",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
   },
   {
-   "name": "Omen of Sinistral Necromancy",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.022
+   "name": "Body Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
   },
   {
-   "name": "Omen of Refreshment",
-   "value": 0.001,
-   "divines": 0.001,
-   "low": 0.001,
-   "high": 0.003
+   "name": "Desert Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Rebirth Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Greater Mind Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Adept Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Body Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Resolve Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Storm Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Mind Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Rebirth Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Robust Rune",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Essence of Alacrity",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Essence of Seeking",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Essence of the Infinite",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Essence of Battle",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Greater Essence of Command",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Essence of Command",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Essence of Electricity",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Essence of Ice",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Essence of Insulation",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Essence of Thawing",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Essence of the Infinite",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Soul Core of Topotante",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Soul Core of Tacati",
+   "value": 1,
+   "divines": 0.034,
+   "low": 0.034,
+   "high": 0.034
+  },
+  {
+   "name": "Lesser Iron Rune",
+   "value": 0.924,
+   "divines": 0.032,
+   "low": 0.032,
+   "high": 0.032
   },
   {
    "name": "Lesser Jeweller's Orb",
-   "value": 0,
-   "divines": 0,
-   "low": 0,
-   "high": 0
+   "value": 0.729,
+   "divines": 0.025,
+   "low": 0.025,
+   "high": 0.025
   },
   {
-   "name": "Transmutation Shard",
-   "value": 0,
-   "divines": 0,
-   "low": 0,
-   "high": 0.292
+   "name": "Lesser Desert Rune",
+   "value": 0.6,
+   "divines": 0.02,
+   "low": 0.02,
+   "high": 0.02
+  },
+  {
+   "name": "Lesser Glacial Rune",
+   "value": 0.571,
+   "divines": 0.02,
+   "low": 0.02,
+   "high": 0.02
+  },
+  {
+   "name": "Orb of Alchemy",
+   "value": 0.521,
+   "divines": 0.018,
+   "low": 0.018,
+   "high": 0.018
+  },
+  {
+   "name": "Glassblower's Bauble",
+   "value": 0.5,
+   "divines": 0.017,
+   "low": 0.017,
+   "high": 0.017
+  },
+  {
+   "name": "Regal Orb",
+   "value": 0.46,
+   "divines": 0.016,
+   "low": 0.016,
+   "high": 0.016
+  },
+  {
+   "name": "Artificer's Orb",
+   "value": 0.364,
+   "divines": 0.012,
+   "low": 0.012,
+   "high": 0.012
+  },
+  {
+   "name": "Vaal Orb",
+   "value": 0.35,
+   "divines": 0.012,
+   "low": 0.012,
+   "high": 0.012
+  },
+  {
+   "name": "Arcanist's Etcher",
+   "value": 0.333,
+   "divines": 0.011,
+   "low": 0.011,
+   "high": 0.011
+  },
+  {
+   "name": "Blacksmith's Whetstone",
+   "value": 0.247,
+   "divines": 0.008,
+   "low": 0.008,
+   "high": 0.008
+  },
+  {
+   "name": "Armourer's Scrap",
+   "value": 0.147,
+   "divines": 0.005,
+   "low": 0.005,
+   "high": 0.005
   },
   {
    "name": "Orb of Transmutation",
-   "value": 0,
-   "divines": 0,
-   "low": 0,
-   "high": 0
+   "value": 0.055,
+   "divines": 0.002,
+   "low": 0.002,
+   "high": 0.002
+  },
+  {
+   "name": "Orb of Augmentation",
+   "value": 0.04,
+   "divines": 0.001,
+   "low": 0.001,
+   "high": 0.001
   },
   {
    "name": "Scroll of Wisdom",
-   "value": 0,
+   "value": 0.015,
    "divines": 0,
    "low": 0,
-   "high": 0.001
-  },
-  {
-   "name": "Omen of Gambling",
-   "value": 0,
-   "divines": 0,
-   "low": 0,
-   "high": 0.007
-  },
-  {
-   "name": "Diluted Liquid Ire",
-   "value": 0,
-   "divines": 0,
-   "low": 0,
-   "high": 0.001
-  },
-  {
-   "name": "Diluted Liquid Guilt",
-   "value": 0,
-   "divines": 0,
-   "low": 0,
-   "high": 0.003
+   "high": 0
   }
  ],
- "uniqueBases": [],
- "uniques": []
+ "uniqueBases": [
+  {
+   "baseType": "Winged Spear",
+   "maxValue": 30,
+   "names": [
+    "Skysliver"
+   ],
+   "divines": 1.024
+  },
+  {
+   "baseType": "Wrapped Quarterstaff",
+   "maxValue": 15,
+   "names": [
+    "The Blood Thorn"
+   ],
+   "divines": 0.512
+  }
+ ],
+ "uniques": [
+  {
+   "name": "Skysliver",
+   "baseType": "Winged Spear",
+   "divines": 1.024,
+   "low": 1.024,
+   "high": 1.024,
+   "listings": 1
+  },
+  {
+   "name": "The Blood Thorn",
+   "baseType": "Wrapped Quarterstaff",
+   "divines": 0.512,
+   "low": 0.512,
+   "high": 0.512,
+   "listings": 1
+  }
+ ]
 }
