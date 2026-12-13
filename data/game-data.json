@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:17:30.792Z",
+ "generatedAt": "2026-12-13T01:10:14.736Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -471,6 +471,10 @@
     "dropLevel": 35
    },
    {
+    "name": "Soul Core of Vizoma",
+    "dropLevel": 35
+   },
+   {
     "name": "Soul Core of Xopec",
     "dropLevel": 35
    },
@@ -911,6 +915,10 @@
     "dropLevel": 65
    },
    {
+    "name": "Legacy of Aegis Aurora",
+    "dropLevel": 65
+   },
+   {
     "name": "Legacy of Alkem Eira",
     "dropLevel": 65
    },
@@ -924,6 +932,10 @@
    },
    {
     "name": "Legacy of Blackbraid",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Bluetongue",
     "dropLevel": 65
    },
    {
@@ -1007,6 +1019,10 @@
     "dropLevel": 65
    },
    {
+    "name": "Legacy of Ervig&#039;s Cane",
+    "dropLevel": 65
+   },
+   {
     "name": "Legacy of Eyes of the Runefather",
     "dropLevel": 65
    },
@@ -1020,6 +1036,14 @@
    },
    {
     "name": "Legacy of Foxshade",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Gatecrasher",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Greentusk",
     "dropLevel": 65
    },
    {
@@ -1079,6 +1103,10 @@
     "dropLevel": 65
    },
    {
+    "name": "Legacy of Redbeak",
+    "dropLevel": 65
+   },
+   {
     "name": "Legacy of Rondel de Ezo",
     "dropLevel": 65
    },
@@ -1088,6 +1116,14 @@
    },
    {
     "name": "Legacy of Serle&#039;s Grit",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Seske&#039;s Spoon",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Shiversting",
     "dropLevel": 65
    },
    {
@@ -1104,6 +1140,10 @@
    },
    {
     "name": "Legacy of The Blood Thorn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Fallen Formation",
     "dropLevel": 65
    },
    {
@@ -1148,6 +1188,10 @@
    },
    {
     "name": "Legacy of Wings of Caelyn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Winter&#039;s Bite",
     "dropLevel": 65
    },
    {
@@ -1643,6 +1687,10 @@
     "dropLevel": 58
    },
    {
+    "name": "Scholar&#039;s Raiment",
+    "dropLevel": 58
+   },
+   {
     "name": "Adherent&#039;s Raiment",
     "dropLevel": 59
    },
@@ -1665,6 +1713,22 @@
    {
     "name": "Trailblazer Armour",
     "dropLevel": 59
+   },
+   {
+    "name": "Exquisite Vest",
+    "dropLevel": 61
+   },
+   {
+    "name": "Havoc Raiment",
+    "dropLevel": 61
+   },
+   {
+    "name": "Heroic Armour",
+    "dropLevel": 61
+   },
+   {
+    "name": "Revered Vestments",
+    "dropLevel": 61
    },
    {
     "name": "Ceremonial Robe",
@@ -1719,12 +1783,28 @@
     "dropLevel": 65
    },
    {
+    "name": "Torment Jacket",
+    "dropLevel": 65
+   },
+   {
     "name": "Vile Robe",
     "dropLevel": 65
    },
    {
     "name": "Wolfskin Mantle",
     "dropLevel": 65
+   },
+   {
+    "name": "Conqueror Plate",
+    "dropLevel": 67
+   },
+   {
+    "name": "Corvus Mantle",
+    "dropLevel": 67
+   },
+   {
+    "name": "Enlightened Robe",
+    "dropLevel": 67
    },
    {
     "name": "Conjurer Mantle",
@@ -1749,6 +1829,10 @@
    {
     "name": "Slipstrike Vest",
     "dropLevel": 70
+   },
+   {
+    "name": "Adorned Coat",
+    "dropLevel": 73
    },
    {
     "name": "Death Mail",
@@ -2095,12 +2179,20 @@
     "dropLevel": 50
    },
    {
+    "name": "Double Limb Bow",
+    "dropLevel": 54
+   },
+   {
     "name": "Twin Bow",
     "dropLevel": 54
    },
    {
     "name": "Adherent Bow",
     "dropLevel": 59
+   },
+   {
+    "name": "Heavy Bow",
+    "dropLevel": 61
    },
    {
     "name": "Militant Bow",
@@ -3766,7 +3858,7 @@
    },
    {
     "name": "Tense Crossbow",
-    "dropLevel": 4
+    "dropLevel": 5
    },
    {
     "name": "Sturdy Crossbow",
@@ -3817,7 +3909,7 @@
     "dropLevel": 65
    },
    {
-    "name": "Stout Crossbow",
+    "name": "Flexed Crossbow",
     "dropLevel": 67
    },
    {
@@ -3826,10 +3918,6 @@
    },
    {
     "name": "Desolate Crossbow",
-    "dropLevel": 77
-   },
-   {
-    "name": "Flexed Crossbow",
     "dropLevel": 77
    },
    {
@@ -4870,11 +4958,11 @@
    },
    {
     "name": "Crone Knife",
-    "dropLevel": 6
+    "dropLevel": 5
    },
    {
     "name": "Simple Dagger",
-    "dropLevel": 12
+    "dropLevel": 10
    },
    {
     "name": "Skinning Knife",
@@ -4906,15 +4994,51 @@
    },
    {
     "name": "Parrying Dagger",
-    "dropLevel": 52
+    "dropLevel": 54
    },
    {
-    "name": "Arcane Dirk",
-    "dropLevel": 56
+    "name": "Charged Dirk",
+    "dropLevel": 58
    },
    {
     "name": "Cinquedea",
-    "dropLevel": 65
+    "dropLevel": 61
+   },
+   {
+    "name": "Hexed Blade",
+    "dropLevel": 67
+   },
+   {
+    "name": "Honed Dagger",
+    "dropLevel": 72
+   },
+   {
+    "name": "Midnight Dagger",
+    "dropLevel": 74
+   },
+   {
+    "name": "Plate Piercer",
+    "dropLevel": 75
+   },
+   {
+    "name": "Spectral Kris",
+    "dropLevel": 76
+   },
+   {
+    "name": "Ornate Knife",
+    "dropLevel": 77
+   },
+   {
+    "name": "Storm Dagger",
+    "dropLevel": 77
+   },
+   {
+    "name": "Ritual Dagger",
+    "dropLevel": 78
+   },
+   {
+    "name": "Crescent Dagger",
+    "dropLevel": 79
    }
   ],
   "Divination Cards": [
@@ -5211,11 +5335,19 @@
     "dropLevel": 59
    },
    {
-    "name": "Bound Cuffs",
-    "dropLevel": 65
+    "name": "Engraved Bracers",
+    "dropLevel": 61
    },
    {
-    "name": "Engraved Bracers",
+    "name": "Ornate Gauntlets",
+    "dropLevel": 61
+   },
+   {
+    "name": "Utility Wraps",
+    "dropLevel": 61
+   },
+   {
+    "name": "Bound Cuffs",
     "dropLevel": 65
    },
    {
@@ -5527,6 +5659,18 @@
    {
     "name": "Noble Greathelm",
     "dropLevel": 59
+   },
+   {
+    "name": "Death Mask",
+    "dropLevel": 61
+   },
+   {
+    "name": "Magus Tiara",
+    "dropLevel": 61
+   },
+   {
+    "name": "Plumed Cap",
+    "dropLevel": 61
    },
    {
     "name": "Brigand Mask",
@@ -6135,12 +6279,24 @@
     "dropLevel": 49
    },
    {
+    "name": "Lumen Mace",
+    "dropLevel": 54
+   },
+   {
     "name": "Marching Mace",
     "dropLevel": 54
    },
    {
+    "name": "Execratus Hammer",
+    "dropLevel": 57
+   },
+   {
     "name": "Bandit Mace",
     "dropLevel": 59
+   },
+   {
+    "name": "Torment Club",
+    "dropLevel": 61
    },
    {
     "name": "Structured Hammer",
@@ -6177,32 +6333,96 @@
   ],
   "One Hand Swords": [
    {
+    "name": "Shortsword",
+    "dropLevel": 1
+   },
+   {
     "name": "Broadsword",
-    "dropLevel": 6
+    "dropLevel": 5
+   },
+   {
+    "name": "Sanctuary Sword",
+    "dropLevel": 10
+   },
+   {
+    "name": "Scimitar",
+    "dropLevel": 16
+   },
+   {
+    "name": "Charred Shortsword",
+    "dropLevel": 22
    },
    {
     "name": "Sickle Sword",
     "dropLevel": 27
    },
    {
-    "name": "Falchion",
+    "name": "Slaughter Blade",
     "dropLevel": 33
+   },
+   {
+    "name": "Treasured Blade",
+    "dropLevel": 37
    },
    {
     "name": "Cutlass",
     "dropLevel": 45
    },
    {
+    "name": "Runic Shortsword",
+    "dropLevel": 48
+   },
+   {
+    "name": "Kopis",
+    "dropLevel": 51
+   },
+   {
     "name": "Commander Sword",
     "dropLevel": 54
    },
    {
-    "name": "Runic Shortsword",
-    "dropLevel": 60
+    "name": "Falchion",
+    "dropLevel": 57
+   },
+   {
+    "name": "Gothic Sword",
+    "dropLevel": 61
    },
    {
     "name": "Dark Blade",
-    "dropLevel": 65
+    "dropLevel": 63
+   },
+   {
+    "name": "Mortuary Sword",
+    "dropLevel": 67
+   },
+   {
+    "name": "Sabre",
+    "dropLevel": 71
+   },
+   {
+    "name": "Kalguuran Shortsword",
+    "dropLevel": 73
+   },
+   {
+    "name": "Machete",
+    "dropLevel": 75
+   },
+   {
+    "name": "Vampiric Sword",
+    "dropLevel": 76
+   },
+   {
+    "name": "Messer",
+    "dropLevel": 77
+   },
+   {
+    "name": "Imperial Sword",
+    "dropLevel": 78
+   },
+   {
+    "name": "Molten Shortsword",
+    "dropLevel": 79
    }
   ],
   "Pinnacle Keys": [
@@ -6228,6 +6448,18 @@
    },
    {
     "name": "Origin Spark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sevira&#039;s First Signet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sevira&#039;s Second Signet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sevira&#039;s Third Signet",
     "dropLevel": 1
    },
    {
@@ -6283,6 +6515,10 @@
    {
     "name": "Bladed Quarterstaff",
     "dropLevel": 59
+   },
+   {
+    "name": "Aeonic Quarterstaff",
+    "dropLevel": 61
    },
    {
     "name": "Guardian Quarterstaff",
@@ -6667,6 +6903,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Crimson Copper",
+    "dropLevel": 9
+   },
+   {
     "name": "Balbala&#039;s Barya",
     "dropLevel": 22
    },
@@ -6981,12 +7221,12 @@
     "dropLevel": 45
    },
    {
-    "name": "Wayward Crest Shield",
+    "name": "Stratified Targe",
     "dropLevel": 45
    },
    {
-    "name": "Stratified Targe",
-    "dropLevel": 46
+    "name": "Wayward Crest Shield",
+    "dropLevel": 45
    },
    {
     "name": "Ancestor Tower Shield",
@@ -7023,6 +7263,10 @@
    {
     "name": "Stone Targe",
     "dropLevel": 59
+   },
+   {
+    "name": "Blacksteel Tower Shield",
+    "dropLevel": 61
    },
    {
     "name": "Goldworked Tower Shield",
@@ -8149,12 +8393,16 @@
     "dropLevel": 54
    },
    {
+    "name": "Striking Spear",
+    "dropLevel": 58
+   },
+   {
     "name": "Jagged Spear",
     "dropLevel": 59
    },
    {
     "name": "Helix Spear",
-    "dropLevel": 65
+    "dropLevel": 61
    },
    {
     "name": "Orichalcum Spear",
@@ -8224,11 +8472,11 @@
    },
    {
     "name": "Paralysing Staff",
-    "dropLevel": 49
+    "dropLevel": 54
    },
    {
     "name": "Sanctified Staff",
-    "dropLevel": 54
+    "dropLevel": 58
    }
   ],
   "Support Gems": [
@@ -8237,7 +8485,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Accelerated Growth I",
+    "name": "Accelerated Growth",
     "dropLevel": 1
    },
    {
@@ -8534,6 +8782,10 @@
    },
    {
     "name": "Combo Finisher II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Compound Fracture",
     "dropLevel": 1
    },
    {
@@ -8961,7 +9213,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Fresh Clip I",
+    "name": "Fresh Clip",
     "dropLevel": 1
    },
    {
@@ -9133,7 +9385,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Jagged Ground I",
+    "name": "Jagged Ground",
     "dropLevel": 1
    },
    {
@@ -9393,7 +9645,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Pin I",
+    "name": "Pin",
     "dropLevel": 1
    },
    {
@@ -9425,11 +9677,11 @@
     "dropLevel": 1
    },
    {
-    "name": "Profanity I",
+    "name": "Profanity",
     "dropLevel": 1
    },
    {
-    "name": "Projectile Acceleration I",
+    "name": "Projectile Acceleration",
     "dropLevel": 1
    },
    {
@@ -9537,7 +9789,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Remnant Potency I",
+    "name": "Remnant Potency",
     "dropLevel": 1
    },
    {
@@ -9598,10 +9850,6 @@
    },
    {
     "name": "Runic Infusion",
-    "dropLevel": 1
-   },
-   {
-    "name": "Rupture",
     "dropLevel": 1
    },
    {
@@ -9809,7 +10057,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Upheaval I",
+    "name": "Upheaval",
     "dropLevel": 1
    },
    {
@@ -10425,6 +10673,10 @@
     "dropLevel": 59
    },
    {
+    "name": "Giant Maul",
+    "dropLevel": 61
+   },
+   {
     "name": "Disintegrating Maul",
     "dropLevel": 62
    },
@@ -10459,36 +10711,104 @@
   ],
   "Two Hand Swords": [
    {
-    "name": "Claymore",
+    "name": "Corroded Longsword",
     "dropLevel": 1
    },
    {
-    "name": "Obsidian Greatsword",
-    "dropLevel": 36
+    "name": "Bastard Sword",
+    "dropLevel": 5
    },
    {
-    "name": "Keen Greatsword",
+    "name": "Vampiric Longsword",
+    "dropLevel": 9
+   },
+   {
+    "name": "Rippled Longsword",
+    "dropLevel": 16
+   },
+   {
+    "name": "Ritual Sword",
+    "dropLevel": 23
+   },
+   {
+    "name": "Arced Blade",
+    "dropLevel": 27
+   },
+   {
+    "name": "Flourished Longsword",
+    "dropLevel": 33
+   },
+   {
+    "name": "Saw Blade",
+    "dropLevel": 37
+   },
+   {
+    "name": "Arming Longsword",
     "dropLevel": 45
    },
    {
-    "name": "Ancient Greatblade",
-    "dropLevel": 49
+    "name": "Chieftain Sword",
+    "dropLevel": 47
    },
    {
-    "name": "Regalia Longsword",
-    "dropLevel": 54
+    "name": "Claymore",
+    "dropLevel": 51
    },
    {
     "name": "Twilight Longsword",
     "dropLevel": 54
    },
    {
-    "name": "Flourished Longsword",
+    "name": "Montante",
     "dropLevel": 56
    },
    {
-    "name": "Chieftain Sword",
-    "dropLevel": 60
+    "name": "Regalia Longsword",
+    "dropLevel": 58
+   },
+   {
+    "name": "Dread Longsword",
+    "dropLevel": 61
+   },
+   {
+    "name": "Hungering Longsword",
+    "dropLevel": 67
+   },
+   {
+    "name": "Flamberge",
+    "dropLevel": 71
+   },
+   {
+    "name": "Lithe Blade",
+    "dropLevel": 72
+   },
+   {
+    "name": "Greatsword",
+    "dropLevel": 73
+   },
+   {
+    "name": "Ornate Longsword",
+    "dropLevel": 74
+   },
+   {
+    "name": "Holy Longsword",
+    "dropLevel": 75
+   },
+   {
+    "name": "Ancestral Sword",
+    "dropLevel": 76
+   },
+   {
+    "name": "Khanda",
+    "dropLevel": 77
+   },
+   {
+    "name": "Tyrant Blade",
+    "dropLevel": 78
+   },
+   {
+    "name": "Balanced Longsword",
+    "dropLevel": 79
    }
   ],
   "Uncut Skill Gems": [
@@ -10586,7 +10906,7 @@
    },
    {
     "name": "Dueling Wand",
-    "dropLevel": 62
+    "dropLevel": 61
    }
   ],
   "Waystones": [
