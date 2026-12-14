@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:10:14.736Z",
+ "generatedAt": "2026-12-14T00:54:19.802Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -1611,10 +1611,6 @@
     "dropLevel": 40
    },
    {
-    "name": "Ascetic Garb",
-    "dropLevel": 45
-   },
-   {
     "name": "Cleric Vestments",
     "dropLevel": 45
    },
@@ -1651,6 +1647,10 @@
     "dropLevel": 50
    },
    {
+    "name": "Ascetic Garb",
+    "dropLevel": 51
+   },
+   {
     "name": "Smuggler Coat",
     "dropLevel": 51
    },
@@ -1659,31 +1659,47 @@
     "dropLevel": 51
    },
    {
-    "name": "Elegant Plate",
+    "name": "Clandestine Jacket",
     "dropLevel": 54
    },
    {
-    "name": "Itinerant Jacket",
+    "name": "Colosseum Plate",
     "dropLevel": 54
    },
    {
-    "name": "Layered Vest",
+    "name": "Gilded Vestments",
     "dropLevel": 54
    },
    {
-    "name": "Mantled Mail",
+    "name": "Imperial Robe",
     "dropLevel": 54
    },
    {
-    "name": "Occultist Mantle",
+    "name": "Lamellar Mail",
     "dropLevel": 54
    },
    {
-    "name": "River Raiment",
+    "name": "Strider Vest",
     "dropLevel": 54
+   },
+   {
+    "name": "Venerated Mantle",
+    "dropLevel": 57
+   },
+   {
+    "name": "Champion Cuirass",
+    "dropLevel": 58
    },
    {
     "name": "Gladiator Armour",
+    "dropLevel": 58
+   },
+   {
+    "name": "Hardleather Coat",
+    "dropLevel": 58
+   },
+   {
+    "name": "Monastic Garb",
     "dropLevel": 58
    },
    {
@@ -1691,31 +1707,11 @@
     "dropLevel": 58
    },
    {
-    "name": "Adherent&#039;s Raiment",
-    "dropLevel": 59
-   },
-   {
-    "name": "Hatungo Garb",
-    "dropLevel": 59
-   },
-   {
-    "name": "Heavy Plate",
-    "dropLevel": 59
-   },
-   {
-    "name": "Plated Vestments",
-    "dropLevel": 59
-   },
-   {
-    "name": "Runner Vest",
-    "dropLevel": 59
-   },
-   {
-    "name": "Trailblazer Armour",
-    "dropLevel": 59
-   },
-   {
     "name": "Exquisite Vest",
+    "dropLevel": 61
+   },
+   {
+    "name": "Glorious Plate",
     "dropLevel": 61
    },
    {
@@ -1727,32 +1723,12 @@
     "dropLevel": 61
    },
    {
-    "name": "Revered Vestments",
+    "name": "Reckoner Jacket",
     "dropLevel": 61
    },
    {
-    "name": "Ceremonial Robe",
-    "dropLevel": 62
-   },
-   {
-    "name": "Golden Mail",
-    "dropLevel": 62
-   },
-   {
-    "name": "Hawker&#039;s Jacket",
-    "dropLevel": 62
-   },
-   {
-    "name": "Heartcarver Mantle",
-    "dropLevel": 62
-   },
-   {
-    "name": "Lizardscale Coat",
-    "dropLevel": 62
-   },
-   {
-    "name": "Stone Cuirass",
-    "dropLevel": 62
+    "name": "Revered Vestments",
+    "dropLevel": 61
    },
    {
     "name": "Dastard Armour",
@@ -1760,6 +1736,10 @@
    },
    {
     "name": "Grasping Mail",
+    "dropLevel": 65
+   },
+   {
+    "name": "Maji Platemail",
     "dropLevel": 65
    },
    {
@@ -1795,6 +1775,14 @@
     "dropLevel": 65
    },
    {
+    "name": "Arcane Raiment",
+    "dropLevel": 67
+   },
+   {
+    "name": "Belted Coat",
+    "dropLevel": 67
+   },
+   {
     "name": "Conqueror Plate",
     "dropLevel": 67
    },
@@ -1804,6 +1792,14 @@
    },
    {
     "name": "Enlightened Robe",
+    "dropLevel": 67
+   },
+   {
+    "name": "Tournament Mail",
+    "dropLevel": 67
+   },
+   {
+    "name": "Umbral Garb",
     "dropLevel": 67
    },
    {
@@ -1823,15 +1819,27 @@
     "dropLevel": 70
    },
    {
-    "name": "Shrouded Mail",
-    "dropLevel": 70
-   },
-   {
     "name": "Slipstrike Vest",
     "dropLevel": 70
    },
    {
+    "name": "Abyssal Cuirass",
+    "dropLevel": 73
+   },
+   {
     "name": "Adorned Coat",
+    "dropLevel": 73
+   },
+   {
+    "name": "Assassin Garb",
+    "dropLevel": 73
+   },
+   {
+    "name": "Overclad Armour",
+    "dropLevel": 73
+   },
+   {
+    "name": "Zenith Vestments",
     "dropLevel": 73
    },
    {
@@ -1953,7 +1961,7 @@
     "dropLevel": 27
    },
    {
-    "name": "Steeltoe Boots",
+    "name": "Studded Boots",
     "dropLevel": 28
    },
    {
@@ -2005,40 +2013,52 @@
     "dropLevel": 45
    },
    {
-    "name": "Elegant Greaves",
+    "name": "Flexile Sabatons",
     "dropLevel": 54
    },
    {
-    "name": "Elegant Slippers",
+    "name": "Gilt Leggings",
     "dropLevel": 54
    },
    {
-    "name": "Studded Boots",
+    "name": "Leatherplate Boots",
     "dropLevel": 54
    },
    {
-    "name": "Bastion Sabatons",
-    "dropLevel": 59
+    "name": "Monument Greaves",
+    "dropLevel": 54
    },
    {
-    "name": "Carved Greaves",
-    "dropLevel": 59
+    "name": "Studded Sandals",
+    "dropLevel": 54
    },
    {
-    "name": "Dunerunner Sandals",
-    "dropLevel": 59
+    "name": "Velour Shoes",
+    "dropLevel": 54
    },
    {
-    "name": "Serpentscale Boots",
-    "dropLevel": 59
+    "name": "Bladed Shoes",
+    "dropLevel": 61
    },
    {
-    "name": "Shamanistic Leggings",
-    "dropLevel": 59
+    "name": "Bold Sabatons",
+    "dropLevel": 61
    },
    {
-    "name": "Treerunner Shoes",
-    "dropLevel": 59
+    "name": "Elaborate Sandals",
+    "dropLevel": 61
+   },
+   {
+    "name": "Embroidered Boots",
+    "dropLevel": 61
+   },
+   {
+    "name": "Pious Leggings",
+    "dropLevel": 61
+   },
+   {
+    "name": "Totemic Greaves",
+    "dropLevel": 61
    },
    {
     "name": "Bound Sandals",
@@ -2183,20 +2203,12 @@
     "dropLevel": 54
    },
    {
-    "name": "Twin Bow",
-    "dropLevel": 54
-   },
-   {
-    "name": "Adherent Bow",
-    "dropLevel": 59
+    "name": "Greatbow",
+    "dropLevel": 58
    },
    {
     "name": "Heavy Bow",
     "dropLevel": 61
-   },
-   {
-    "name": "Militant Bow",
-    "dropLevel": 62
    },
    {
     "name": "Ironwood Shortbow",
@@ -2205,6 +2217,14 @@
    {
     "name": "Cavalry Bow",
     "dropLevel": 72
+   },
+   {
+    "name": "Warbow",
+    "dropLevel": 75
+   },
+   {
+    "name": "Chieftain Bow",
+    "dropLevel": 76
    },
    {
     "name": "Guardian Bow",
@@ -2275,20 +2295,16 @@
     "dropLevel": 50
    },
    {
-    "name": "Spikeward Buckler",
+    "name": "Ornate Buckler",
     "dropLevel": 54
    },
    {
-    "name": "Jingling Buckler",
+    "name": "Array Buckler",
     "dropLevel": 59
    },
    {
-    "name": "Bladeguard Buckler",
+    "name": "Aegis Buckler",
     "dropLevel": 61
-   },
-   {
-    "name": "Ornate Buckler",
-    "dropLevel": 65
    },
    {
     "name": "Gutspike Buckler",
@@ -3893,16 +3909,16 @@
     "dropLevel": 50
    },
    {
-    "name": "Twin Crossbow",
+    "name": "Cumbrous Crossbow",
     "dropLevel": 54
    },
    {
-    "name": "Cannonade Crossbow",
-    "dropLevel": 59
+    "name": "Dedalian Crossbow",
+    "dropLevel": 57
    },
    {
-    "name": "Bleak Crossbow",
-    "dropLevel": 62
+    "name": "Esoteric Crossbow",
+    "dropLevel": 61
    },
    {
     "name": "Trarthan Cannon",
@@ -3917,7 +3933,15 @@
     "dropLevel": 72
    },
    {
+    "name": "Intricate Crossbow",
+    "dropLevel": 73
+   },
+   {
     "name": "Desolate Crossbow",
+    "dropLevel": 77
+   },
+   {
+    "name": "Infernal Crossbow",
     "dropLevel": 77
    },
    {
@@ -3927,6 +3951,10 @@
    {
     "name": "Gemini Crossbow",
     "dropLevel": 78
+   },
+   {
+    "name": "Extravagant Crossbow",
+    "dropLevel": 79
    },
    {
     "name": "Siege Crossbow",
@@ -3979,15 +4007,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Bloodvial of Eldra",
-    "dropLevel": 1
-   },
-   {
-    "name": "Bloodvial of Komaki",
-    "dropLevel": 1
-   },
-   {
-    "name": "Bloodvial of Rithva",
+    "name": "Bloodvial of Sevira",
     "dropLevel": 1
    },
    {
@@ -4004,10 +4024,6 @@
    },
    {
     "name": "Core Destabiliser",
-    "dropLevel": 1
-   },
-   {
-    "name": "Crimson Iron",
     "dropLevel": 1
    },
    {
@@ -4207,10 +4223,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Scarlet Hide",
-    "dropLevel": 1
-   },
-   {
     "name": "Scroll of Wisdom",
     "dropLevel": 1
    },
@@ -4263,10 +4275,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Vermillion Gold",
-    "dropLevel": 1
-   },
-   {
     "name": "Warding Starlit Ore",
     "dropLevel": 1
    },
@@ -4313,6 +4321,18 @@
    {
     "name": "Regal Shard",
     "dropLevel": 5
+   },
+   {
+    "name": "Crimson Copper",
+    "dropLevel": 9
+   },
+   {
+    "name": "Crimson Leather",
+    "dropLevel": 9
+   },
+   {
+    "name": "Crimson Silver",
+    "dropLevel": 9
    },
    {
     "name": "Chaos Orb",
@@ -4443,6 +4463,10 @@
     "dropLevel": 30
    },
    {
+    "name": "Crimson Iron",
+    "dropLevel": 30
+   },
+   {
     "name": "Esh&#039;s Catalyst",
     "dropLevel": 30
    },
@@ -4463,6 +4487,10 @@
     "dropLevel": 30
    },
    {
+    "name": "Scarlet Hide",
+    "dropLevel": 30
+   },
+   {
     "name": "Sibilant Catalyst",
     "dropLevel": 30
    },
@@ -4476,6 +4504,10 @@
    },
    {
     "name": "Uul-Netol&#039;s Catalyst",
+    "dropLevel": 30
+   },
+   {
+    "name": "Vermilion Gold",
     "dropLevel": 30
    },
    {
@@ -4763,6 +4795,10 @@
     "dropLevel": 65
    },
    {
+    "name": "Auric Gold",
+    "dropLevel": 65
+   },
+   {
     "name": "Blazing Flux",
     "dropLevel": 65
    },
@@ -4780,6 +4816,14 @@
    },
    {
     "name": "Exceptional Verisium",
+    "dropLevel": 65
+   },
+   {
+    "name": "Incurable Hide",
+    "dropLevel": 65
+   },
+   {
+    "name": "Mark of Silas",
     "dropLevel": 65
    },
    {
@@ -4804,6 +4848,14 @@
    },
    {
     "name": "Preserved Cranium",
+    "dropLevel": 65
+   },
+   {
+    "name": "Raw Bloodstone",
+    "dropLevel": 65
+   },
+   {
+    "name": "Sanguine Iron",
     "dropLevel": 65
    },
    {
@@ -4927,7 +4979,31 @@
     "dropLevel": 75
    },
    {
+    "name": "Bloodvial of Eldra",
+    "dropLevel": 75
+   },
+   {
+    "name": "Bloodvial of Komaki",
+    "dropLevel": 75
+   },
+   {
+    "name": "Bloodvial of Rithva",
+    "dropLevel": 75
+   },
+   {
+    "name": "Eternal Gold",
+    "dropLevel": 75
+   },
+   {
     "name": "Perfect Flux",
+    "dropLevel": 75
+   },
+   {
+    "name": "Sovereign Iron",
+    "dropLevel": 75
+   },
+   {
+    "name": "Undying Hide",
     "dropLevel": 75
    },
    {
@@ -5149,15 +5225,15 @@
     "dropLevel": 51
    },
    {
-    "name": "Arrayed Focus",
+    "name": "Attuned Focus",
     "dropLevel": 54
    },
    {
-    "name": "Cultist Focus",
-    "dropLevel": 59
+    "name": "Radiant Focus",
+    "dropLevel": 57
    },
    {
-    "name": "Hallowed Focus",
+    "name": "Oracular Focus",
     "dropLevel": 61
    },
    {
@@ -5299,40 +5375,36 @@
     "dropLevel": 45
    },
    {
-    "name": "Ancient Mitts",
+    "name": "Burnished Gauntlets",
     "dropLevel": 54
    },
    {
-    "name": "Baroque Gloves",
+    "name": "Embroidered Gloves",
     "dropLevel": 54
    },
    {
-    "name": "Refined Bracers",
+    "name": "Furtive Wraps",
     "dropLevel": 54
    },
    {
-    "name": "Adorned Wraps",
-    "dropLevel": 59
+    "name": "Hardened Bracers",
+    "dropLevel": 54
    },
    {
-    "name": "Feathered Mitts",
-    "dropLevel": 59
+    "name": "Righteous Cuffs",
+    "dropLevel": 54
    },
    {
-    "name": "Gold Gloves",
-    "dropLevel": 59
+    "name": "Titan Mitts",
+    "dropLevel": 54
    },
    {
-    "name": "Ornate Cuffs",
-    "dropLevel": 59
+    "name": "Adorned Gloves",
+    "dropLevel": 61
    },
    {
-    "name": "Spiked Bracers",
-    "dropLevel": 59
-   },
-   {
-    "name": "Zealot Gauntlets",
-    "dropLevel": 59
+    "name": "Destroyer Mitts",
+    "dropLevel": 61
    },
    {
     "name": "Engraved Bracers",
@@ -5340,6 +5412,10 @@
    },
    {
     "name": "Ornate Gauntlets",
+    "dropLevel": 61
+   },
+   {
+    "name": "Signet Cuffs",
     "dropLevel": 61
    },
    {
@@ -5613,55 +5689,55 @@
     "dropLevel": 51
    },
    {
-    "name": "Cabalist Helm",
+    "name": "Decorated Helm",
     "dropLevel": 54
    },
    {
-    "name": "Elegant Greathelm",
+    "name": "Lavish Crown",
     "dropLevel": 54
    },
    {
-    "name": "Hallowed Crown",
+    "name": "Noble Circlet",
     "dropLevel": 54
    },
    {
-    "name": "Pariah Mask",
+    "name": "Sentinel Greathelm",
     "dropLevel": 54
    },
    {
-    "name": "Sandsworn Tiara",
+    "name": "Shaded Mask",
     "dropLevel": 54
    },
    {
-    "name": "Wrapped Cap",
+    "name": "Velvet Cap",
     "dropLevel": 54
    },
    {
-    "name": "Avian Mask",
+    "name": "Covert Hood",
+    "dropLevel": 57
+   },
+   {
+    "name": "Goliath Greathelm",
+    "dropLevel": 58
+   },
+   {
+    "name": "Twilight Tiara",
     "dropLevel": 59
    },
    {
-    "name": "Cassis Helm",
-    "dropLevel": 59
-   },
-   {
-    "name": "Deerstalker Hood",
-    "dropLevel": 59
-   },
-   {
-    "name": "Inquisitor Crown",
-    "dropLevel": 59
-   },
-   {
-    "name": "Jungle Tiara",
-    "dropLevel": 59
-   },
-   {
-    "name": "Noble Greathelm",
-    "dropLevel": 59
+    "name": "Archon Crown",
+    "dropLevel": 61
    },
    {
     "name": "Death Mask",
+    "dropLevel": 61
+   },
+   {
+    "name": "Gallant Helm",
+    "dropLevel": 61
+   },
+   {
+    "name": "Guardian Greathelm",
     "dropLevel": 61
    },
    {
@@ -6075,22 +6151,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Omen of Chaotic Effectiveness",
-    "dropLevel": 1
-   },
-   {
-    "name": "Omen of Chaotic Monsters",
-    "dropLevel": 1
-   },
-   {
-    "name": "Omen of Chaotic Quantity",
-    "dropLevel": 1
-   },
-   {
-    "name": "Omen of Chaotic Rarity",
-    "dropLevel": 1
-   },
-   {
     "name": "Omen of Dextral Exaltation",
     "dropLevel": 1
    },
@@ -6283,24 +6343,12 @@
     "dropLevel": 54
    },
    {
-    "name": "Marching Mace",
-    "dropLevel": 54
-   },
-   {
     "name": "Execratus Hammer",
     "dropLevel": 57
    },
    {
-    "name": "Bandit Mace",
-    "dropLevel": 59
-   },
-   {
     "name": "Torment Club",
     "dropLevel": 61
-   },
-   {
-    "name": "Structured Hammer",
-    "dropLevel": 62
    },
    {
     "name": "Flanged Mace",
@@ -6509,20 +6557,16 @@
     "dropLevel": 49
    },
    {
-    "name": "Waxing Quarterstaff",
+    "name": "Anima Quarterstaff",
     "dropLevel": 54
    },
    {
-    "name": "Bladed Quarterstaff",
-    "dropLevel": 59
+    "name": "Graceful Quarterstaff",
+    "dropLevel": 58
    },
    {
     "name": "Aeonic Quarterstaff",
     "dropLevel": 61
-   },
-   {
-    "name": "Guardian Quarterstaff",
-    "dropLevel": 62
    },
    {
     "name": "Sinister Quarterstaff",
@@ -6535,6 +6579,14 @@
    {
     "name": "Skullcrusher Quarterstaff",
     "dropLevel": 75
+   },
+   {
+    "name": "Pious Quarterstaff",
+    "dropLevel": 76
+   },
+   {
+    "name": "Temple Spear",
+    "dropLevel": 76
    },
    {
     "name": "Razor Quarterstaff",
@@ -6596,6 +6648,22 @@
    },
    {
     "name": "Brittle Arm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bust of Gallio",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bust of Maxarius",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bust of Speratus",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bust of Voll",
     "dropLevel": 1
    },
    {
@@ -6735,11 +6803,11 @@
     "dropLevel": 1
    },
    {
-    "name": "Molten One&#039;s Gift",
+    "name": "Mossy Arm",
     "dropLevel": 1
    },
    {
-    "name": "Mossy Arm",
+    "name": "Mysterious Vial",
     "dropLevel": 1
    },
    {
@@ -6796,6 +6864,10 @@
    },
    {
     "name": "Sacrificial Heart",
+    "dropLevel": 1
+   },
+   {
+    "name": "Seafarer&#039;s Key",
     "dropLevel": 1
    },
    {
@@ -6859,6 +6931,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Twilight Doctrine",
+    "dropLevel": 1
+   },
+   {
     "name": "Uhtred&#039;s Boon",
     "dropLevel": 1
    },
@@ -6887,15 +6963,15 @@
     "dropLevel": 1
    },
    {
+    "name": "Veronica",
+    "dropLevel": 1
+   },
+   {
     "name": "Vial of Sacred Water",
     "dropLevel": 1
    },
    {
     "name": "Vorana&#039;s Boon",
-    "dropLevel": 1
-   },
-   {
-    "name": "Warden&#039;s Ledger",
     "dropLevel": 1
    },
    {
@@ -7131,8 +7207,16 @@
     "dropLevel": 24
    },
    {
+    "name": "Clasped Sceptre",
+    "dropLevel": 36
+   },
+   {
     "name": "Wrath Sceptre",
     "dropLevel": 47
+   },
+   {
+    "name": "Chronal Sceptre",
+    "dropLevel": 58
    }
   ],
   "Shields": [
@@ -7241,44 +7325,28 @@
     "dropLevel": 51
    },
    {
-    "name": "Bulwark Tower Shield",
+    "name": "Mosaic Targe",
     "dropLevel": 54
    },
    {
-    "name": "Dekharan Crest Shield",
+    "name": "Phalanx Tower Shield",
     "dropLevel": 54
    },
    {
-    "name": "Polished Targe",
-    "dropLevel": 54
+    "name": "Aureate Targe",
+    "dropLevel": 57
    },
    {
-    "name": "Noble Tower Shield",
-    "dropLevel": 59
-   },
-   {
-    "name": "Quartered Crest Shield",
-    "dropLevel": 59
-   },
-   {
-    "name": "Stone Targe",
-    "dropLevel": 59
+    "name": "Defiant Tower Shield",
+    "dropLevel": 58
    },
    {
     "name": "Blacksteel Tower Shield",
     "dropLevel": 61
    },
    {
-    "name": "Goldworked Tower Shield",
+    "name": "Grand Targe",
     "dropLevel": 61
-   },
-   {
-    "name": "Avian Targe",
-    "dropLevel": 62
-   },
-   {
-    "name": "Glowering Crest Shield",
-    "dropLevel": 62
    },
    {
     "name": "Intricate Crest Shield",
@@ -8389,16 +8457,8 @@
     "dropLevel": 51
    },
    {
-    "name": "Branched Spear",
-    "dropLevel": 54
-   },
-   {
     "name": "Striking Spear",
     "dropLevel": 58
-   },
-   {
-    "name": "Jagged Spear",
-    "dropLevel": 59
    },
    {
     "name": "Helix Spear",
@@ -8455,12 +8515,20 @@
     "dropLevel": 2
    },
    {
+    "name": "Druidic Staff",
+    "dropLevel": 11
+   },
+   {
     "name": "Pyrophyte Staff",
     "dropLevel": 16
    },
    {
     "name": "Chiming Staff",
     "dropLevel": 22
+   },
+   {
+    "name": "Rending Staff",
+    "dropLevel": 33
    },
    {
     "name": "Reaping Staff",
@@ -10153,6 +10221,14 @@
     "dropLevel": 52
    },
    {
+    "name": "Sevira&#039;s Devotion",
+    "dropLevel": 52
+   },
+   {
+    "name": "Sevira&#039;s Malice",
+    "dropLevel": 52
+   },
+   {
     "name": "Ahn&#039;s Citadel",
     "dropLevel": 65
    },
@@ -10509,24 +10585,16 @@
     "dropLevel": 52
    },
    {
-    "name": "Howling Talisman",
-    "dropLevel": 55
-   },
-   {
-    "name": "Fury Talisman",
-    "dropLevel": 59
-   },
-   {
-    "name": "Cruel Talisman",
-    "dropLevel": 63
-   },
-   {
-    "name": "Condemned Talisman",
-    "dropLevel": 65
+    "name": "Roaring Talisman",
+    "dropLevel": 54
    },
    {
     "name": "Wingbeat Talisman",
-    "dropLevel": 65
+    "dropLevel": 58
+   },
+   {
+    "name": "Condemned Talisman",
+    "dropLevel": 61
    },
    {
     "name": "Spiny Talisman",
@@ -10571,8 +10639,20 @@
     "dropLevel": 1
    },
    {
+    "name": "Clay Trap",
+    "dropLevel": 5
+   },
+   {
+    "name": "Clamping Trap",
+    "dropLevel": 11
+   },
+   {
+    "name": "Urn Trap",
+    "dropLevel": 16
+   },
+   {
     "name": "Brazier Trap",
-    "dropLevel": 1
+    "dropLevel": 21
    },
    {
     "name": "Bladed Trap",
@@ -10580,7 +10660,67 @@
    },
    {
     "name": "Spike Trap",
+    "dropLevel": 33
+   },
+   {
+    "name": "Conduit Trap",
     "dropLevel": 38
+   },
+   {
+    "name": "Snare Trap",
+    "dropLevel": 45
+   },
+   {
+    "name": "Lead Trap",
+    "dropLevel": 48
+   },
+   {
+    "name": "Medallion Trap",
+    "dropLevel": 54
+   },
+   {
+    "name": "Clockwork Trap",
+    "dropLevel": 57
+   },
+   {
+    "name": "Refined Trap",
+    "dropLevel": 61
+   },
+   {
+    "name": "Jaw Trap",
+    "dropLevel": 67
+   },
+   {
+    "name": "Amphora Trap",
+    "dropLevel": 72
+   },
+   {
+    "name": "Lethal Trap",
+    "dropLevel": 74
+   },
+   {
+    "name": "Arsonist&#039;s Trap",
+    "dropLevel": 75
+   },
+   {
+    "name": "Hook Trap",
+    "dropLevel": 76
+   },
+   {
+    "name": "Heavy Trap",
+    "dropLevel": 77
+   },
+   {
+    "name": "Masterwork Trap",
+    "dropLevel": 78
+   },
+   {
+    "name": "Voltaic Trap",
+    "dropLevel": 78
+   },
+   {
+    "name": "Mechanised Trap",
+    "dropLevel": 79
    }
   ],
   "Trial Coins": [
@@ -10665,20 +10805,16 @@
     "dropLevel": 50
    },
    {
-    "name": "Solemn Maul",
+    "name": "Greatmace",
     "dropLevel": 54
    },
    {
-    "name": "Heavy Greathammer",
-    "dropLevel": 59
+    "name": "Precise Greathammer",
+    "dropLevel": 58
    },
    {
     "name": "Giant Maul",
     "dropLevel": 61
-   },
-   {
-    "name": "Disintegrating Maul",
-    "dropLevel": 62
    },
    {
     "name": "Anvil Maul",
@@ -10903,6 +11039,14 @@
    {
     "name": "Galvanic Wand",
     "dropLevel": 22
+   },
+   {
+    "name": "Frigid Wand",
+    "dropLevel": 45
+   },
+   {
+    "name": "Searing Wand",
+    "dropLevel": 45
    },
    {
     "name": "Dueling Wand",
