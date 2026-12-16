@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:19:26.047Z",
+ "generatedAt": "2026-12-16T19:27:39.839Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -923,11 +923,19 @@
     "dropLevel": 65
    },
    {
+    "name": "Legacy of Ashrend",
+    "dropLevel": 65
+   },
+   {
     "name": "Legacy of Eyes of the Runefather",
     "dropLevel": 65
    },
    {
     "name": "Legacy of Gatecrasher",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Unleashed",
     "dropLevel": 65
    },
    {
@@ -3559,10 +3567,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Bloodvial of Sevira",
-    "dropLevel": 1
-   },
-   {
     "name": "Breach Splinter",
     "dropLevel": 1
    },
@@ -4547,6 +4551,10 @@
     "dropLevel": 75
    },
    {
+    "name": "Bloodvial of Sevira",
+    "dropLevel": 75
+   },
+   {
     "name": "Eternal Gold",
     "dropLevel": 75
    },
@@ -4929,6 +4937,10 @@
    {
     "name": "Plate Gauntlets",
     "dropLevel": 45
+   },
+   {
+    "name": "Embroidered Gloves",
+    "dropLevel": 54
    },
    {
     "name": "Hardened Bracers",
