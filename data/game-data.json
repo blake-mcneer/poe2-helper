@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T19:27:39.839Z",
+ "generatedAt": "2026-12-17T15:48:38.455Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -147,6 +147,14 @@
    {
     "name": "Absent Amulet",
     "dropLevel": 50
+   },
+   {
+    "name": "Enriched Bloodstone Amulet",
+    "dropLevel": 65
+   },
+   {
+    "name": "Enriched Crimson Amulet",
+    "dropLevel": 65
    }
   ],
   "Augments": [
@@ -639,6 +647,10 @@
     "dropLevel": 65
    },
    {
+    "name": "Bat Idol",
+    "dropLevel": 65
+   },
+   {
     "name": "Betrayal of Aldur",
     "dropLevel": 65
    },
@@ -923,7 +935,115 @@
     "dropLevel": 65
    },
    {
+    "name": "Legacy of Adonia&#039;s Ego",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Aegis Aurora",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Alkem Eira",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Amor Mandragora",
+    "dropLevel": 65
+   },
+   {
     "name": "Legacy of Ashrend",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Blackbraid",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Bluetongue",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Brain Rattler",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Bramblejack",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Briarpatch",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Briskwrap",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Bristleboar",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Brynhand&#039;s Mark",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Bushwhack",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Candlemaker",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Chernobog&#039;s Pillar",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Crown of Thorns",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Cursecarver",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Deathblow",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Deidbell",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Dionadair",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Duality",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Dunkelhalt",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Dusk Vigil",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Edyrns Tusks",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Elevore",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Erian&#039;s Cobble",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Ervig&#039;s Cane",
     "dropLevel": 65
    },
    {
@@ -931,11 +1051,175 @@
     "dropLevel": 65
    },
    {
+    "name": "Legacy of Ezomyte Peak",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Facebreaker",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Foxshade",
+    "dropLevel": 65
+   },
+   {
     "name": "Legacy of Gatecrasher",
     "dropLevel": 65
    },
    {
+    "name": "Legacy of Greentusk",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Greymake",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Hoghunt",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Horns of Brynden",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Hrimnor&#039;s Hymn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Ironbound",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Keeper of the Arc",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Legionstride",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Lifesprig",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Mjölner",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Northpaw",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Oaksworn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Obern&#039;s Bastion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Olrovasara",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Quill Rain",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Redbeak",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Rondel de Ezo",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Runeseeker&#039;s Call",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Serle&#039;s Grit",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Seske&#039;s Spoon",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Shiversting",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Spiteful Floret",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Starkonja&#039;s Head",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Svalinn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Blood Thorn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Fallen Formation",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Knight-errant",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Sentry",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Smiling Knight",
+    "dropLevel": 65
+   },
+   {
     "name": "Legacy of The Unleashed",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of The Vile Knight",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Trampletoe",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Trenchtimbre",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Twisted Empyrean",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Tyranny&#039;s Grip",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Wanderlust",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Wings of Caelyn",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Winter&#039;s Bite",
+    "dropLevel": 65
+   },
+   {
+    "name": "Legacy of Wulfsbane",
     "dropLevel": 65
    },
    {
@@ -1411,8 +1695,20 @@
     "dropLevel": 54
    },
    {
+    "name": "Lamellar Mail",
+    "dropLevel": 54
+   },
+   {
+    "name": "Strider Vest",
+    "dropLevel": 54
+   },
+   {
     "name": "Venerated Mantle",
     "dropLevel": 57
+   },
+   {
+    "name": "Champion Cuirass",
+    "dropLevel": 58
    },
    {
     "name": "Gladiator Armour",
@@ -1432,6 +1728,14 @@
    },
    {
     "name": "Glorious Plate",
+    "dropLevel": 61
+   },
+   {
+    "name": "Havoc Raiment",
+    "dropLevel": 61
+   },
+   {
+    "name": "Heroic Armour",
     "dropLevel": 61
    },
    {
@@ -1487,7 +1791,23 @@
     "dropLevel": 65
    },
    {
+    "name": "Arcane Raiment",
+    "dropLevel": 67
+   },
+   {
     "name": "Belted Coat",
+    "dropLevel": 67
+   },
+   {
+    "name": "Conqueror Plate",
+    "dropLevel": 67
+   },
+   {
+    "name": "Corvus Mantle",
+    "dropLevel": 67
+   },
+   {
+    "name": "Enlightened Robe",
     "dropLevel": 67
    },
    {
@@ -1520,6 +1840,10 @@
    },
    {
     "name": "Abyssal Cuirass",
+    "dropLevel": 73
+   },
+   {
+    "name": "Adorned Coat",
     "dropLevel": 73
    },
    {
@@ -1879,6 +2203,14 @@
     "dropLevel": 39
    },
    {
+    "name": "Artillery Bow",
+    "dropLevel": 45
+   },
+   {
+    "name": "Tribal Bow",
+    "dropLevel": 50
+   },
+   {
     "name": "Double Limb Bow",
     "dropLevel": 54
    },
@@ -1887,12 +2219,20 @@
     "dropLevel": 58
    },
    {
+    "name": "Heavy Bow",
+    "dropLevel": 61
+   },
+   {
     "name": "Ironwood Shortbow",
     "dropLevel": 67
    },
    {
     "name": "Cavalry Bow",
     "dropLevel": 72
+   },
+   {
+    "name": "Chieftain Bow",
+    "dropLevel": 76
    },
    {
     "name": "Guardian Bow",
@@ -1923,8 +2263,64 @@
   ],
   "Bucklers": [
    {
+    "name": "Leather Buckler",
+    "dropLevel": 1
+   },
+   {
+    "name": "Plated Buckler",
+    "dropLevel": 11
+   },
+   {
+    "name": "Iron Buckler",
+    "dropLevel": 16
+   },
+   {
+    "name": "Ridged Buckler",
+    "dropLevel": 22
+   },
+   {
+    "name": "Spiked Buckler",
+    "dropLevel": 26
+   },
+   {
+    "name": "Ringed Buckler",
+    "dropLevel": 33
+   },
+   {
+    "name": "Edged Buckler",
+    "dropLevel": 39
+   },
+   {
+    "name": "Laminate Buckler",
+    "dropLevel": 45
+   },
+   {
+    "name": "Pearl Buckler",
+    "dropLevel": 50
+   },
+   {
+    "name": "Ornate Buckler",
+    "dropLevel": 54
+   },
+   {
+    "name": "Array Buckler",
+    "dropLevel": 59
+   },
+   {
     "name": "Aegis Buckler",
     "dropLevel": 61
+   },
+   {
+    "name": "Gutspike Buckler",
+    "dropLevel": 70
+   },
+   {
+    "name": "Ancient Buckler",
+    "dropLevel": 75
+   },
+   {
+    "name": "Desert Buckler",
+    "dropLevel": 80
    }
   ],
   "Charms": [
@@ -3493,8 +3889,28 @@
     "dropLevel": 16
    },
    {
+    "name": "Dyad Crossbow",
+    "dropLevel": 20
+   },
+   {
+    "name": "Alloy Crossbow",
+    "dropLevel": 26
+   },
+   {
     "name": "Bombard Crossbow",
     "dropLevel": 33
+   },
+   {
+    "name": "Construct Crossbow",
+    "dropLevel": 38
+   },
+   {
+    "name": "Blackfire Crossbow",
+    "dropLevel": 45
+   },
+   {
+    "name": "Piercing Crossbow",
+    "dropLevel": 50
    },
    {
     "name": "Cumbrous Crossbow",
@@ -3509,12 +3925,40 @@
     "dropLevel": 61
    },
    {
+    "name": "Trarthan Cannon",
+    "dropLevel": 65
+   },
+   {
     "name": "Flexed Crossbow",
     "dropLevel": 67
    },
    {
     "name": "Engraved Crossbow",
     "dropLevel": 70
+   },
+   {
+    "name": "Intricate Crossbow",
+    "dropLevel": 73
+   },
+   {
+    "name": "Desolate Crossbow",
+    "dropLevel": 77
+   },
+   {
+    "name": "Infernal Crossbow",
+    "dropLevel": 77
+   },
+   {
+    "name": "Elegant Crossbow",
+    "dropLevel": 78
+   },
+   {
+    "name": "Gemini Crossbow",
+    "dropLevel": 78
+   },
+   {
+    "name": "Extravagant Crossbow",
+    "dropLevel": 79
    },
    {
     "name": "Siege Crossbow",
@@ -3879,15 +4323,15 @@
     "dropLevel": 5
    },
    {
-    "name": "Crimson Copper",
+    "name": "Sanguar Oil",
     "dropLevel": 9
    },
    {
-    "name": "Crimson Leather",
+    "name": "Sanguar Resin",
     "dropLevel": 9
    },
    {
-    "name": "Crimson Silver",
+    "name": "Sanguar Thread",
     "dropLevel": 9
    },
    {
@@ -5919,24 +6363,68 @@
     "dropLevel": 10
    },
    {
+    "name": "Spiked Club",
+    "dropLevel": 16
+   },
+   {
     "name": "Warpick",
     "dropLevel": 22
+   },
+   {
+    "name": "Plated Mace",
+    "dropLevel": 26
+   },
+   {
+    "name": "Brigand Mace",
+    "dropLevel": 33
+   },
+   {
+    "name": "Construct Hammer",
+    "dropLevel": 36
+   },
+   {
+    "name": "Morning Star",
+    "dropLevel": 45
+   },
+   {
+    "name": "Jade Club",
+    "dropLevel": 49
    },
    {
     "name": "Lumen Mace",
     "dropLevel": 54
    },
    {
+    "name": "Execratus Hammer",
+    "dropLevel": 57
+   },
+   {
     "name": "Flanged Mace",
     "dropLevel": 67
+   },
+   {
+    "name": "Crown Mace",
+    "dropLevel": 72
+   },
+   {
+    "name": "Marauding Mace",
+    "dropLevel": 77
    },
    {
     "name": "Molten Hammer",
     "dropLevel": 77
    },
    {
+    "name": "Akoyan Club",
+    "dropLevel": 78
+   },
+   {
     "name": "Strife Pick",
     "dropLevel": 78
+   },
+   {
+    "name": "Fortified Hammer",
+    "dropLevel": 79
    }
   ],
   "One Hand Swords": [
@@ -6093,8 +6581,16 @@
     "dropLevel": 16
    },
    {
+    "name": "Crescent Quarterstaff",
+    "dropLevel": 20
+   },
+   {
     "name": "Steelpoint Quarterstaff",
     "dropLevel": 28
+   },
+   {
+    "name": "Slicing Quarterstaff",
+    "dropLevel": 33
    },
    {
     "name": "Barrier Quarterstaff",
@@ -6105,6 +6601,10 @@
     "dropLevel": 45
    },
    {
+    "name": "Smooth Quarterstaff",
+    "dropLevel": 49
+   },
+   {
     "name": "Anima Quarterstaff",
     "dropLevel": 54
    },
@@ -6113,16 +6613,32 @@
     "dropLevel": 58
    },
    {
+    "name": "Aeonic Quarterstaff",
+    "dropLevel": 61
+   },
+   {
     "name": "Sinister Quarterstaff",
     "dropLevel": 67
+   },
+   {
+    "name": "Lunar Quarterstaff",
+    "dropLevel": 72
    },
    {
     "name": "Skullcrusher Quarterstaff",
     "dropLevel": 75
    },
    {
+    "name": "Pious Quarterstaff",
+    "dropLevel": 76
+   },
+   {
     "name": "Temple Spear",
     "dropLevel": 76
+   },
+   {
+    "name": "Razor Quarterstaff",
+    "dropLevel": 77
    },
    {
     "name": "Striking Quarterstaff",
@@ -6130,6 +6646,10 @@
    },
    {
     "name": "Bolting Quarterstaff",
+    "dropLevel": 78
+   },
+   {
+    "name": "Dreaming Quarterstaff",
     "dropLevel": 78
    },
    {
@@ -6519,7 +7039,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Crimson Copper",
+    "name": "Sanguar Resin",
     "dropLevel": 9
    },
    {
@@ -6579,6 +7099,14 @@
    {
     "name": "Blunt Quiver",
     "dropLevel": 33
+   },
+   {
+    "name": "Toxic Quiver",
+    "dropLevel": 39
+   },
+   {
+    "name": "Serrated Quiver",
+    "dropLevel": 44
    },
    {
     "name": "Primed Quiver",
@@ -7727,7 +8255,15 @@
     "dropLevel": 1
    },
    {
+    "name": "Soul Extraction",
+    "dropLevel": 1
+   },
+   {
     "name": "Soul Offering",
+    "dropLevel": 1
+   },
+   {
+    "name": "Soulrend",
     "dropLevel": 1
    },
    {
@@ -7973,6 +8509,18 @@
     "dropLevel": 45
    },
    {
+    "name": "Seaglass Spear",
+    "dropLevel": 51
+   },
+   {
+    "name": "Striking Spear",
+    "dropLevel": 58
+   },
+   {
+    "name": "Helix Spear",
+    "dropLevel": 61
+   },
+   {
     "name": "Orichalcum Spear",
     "dropLevel": 67
    },
@@ -7993,6 +8541,10 @@
     "dropLevel": 77
    },
    {
+    "name": "Akoyan Spear",
+    "dropLevel": 78
+   },
+   {
     "name": "Flying Spear",
     "dropLevel": 78
    },
@@ -8003,12 +8555,20 @@
   ],
   "Staves": [
    {
+    "name": "Gelid Staff",
+    "dropLevel": 2
+   },
+   {
     "name": "Voltaic Staff",
     "dropLevel": 2
    },
    {
     "name": "Druidic Staff",
     "dropLevel": 11
+   },
+   {
+    "name": "Pyrophyte Staff",
+    "dropLevel": 16
    },
    {
     "name": "Chiming Staff",
@@ -10065,6 +10625,10 @@
     "dropLevel": 52
    },
    {
+    "name": "Roaring Talisman",
+    "dropLevel": 54
+   },
+   {
     "name": "Spiny Talisman",
     "dropLevel": 67
    },
@@ -10481,12 +11045,28 @@
   ],
   "Wands": [
    {
+    "name": "Withered Wand",
+    "dropLevel": 1
+   },
+   {
     "name": "Attuned Wand",
+    "dropLevel": 2
+   },
+   {
+    "name": "Bone Wand",
     "dropLevel": 2
    },
    {
     "name": "Siphoning Wand",
     "dropLevel": 11
+   },
+   {
+    "name": "Volatile Wand",
+    "dropLevel": 16
+   },
+   {
+    "name": "Galvanic Wand",
+    "dropLevel": 25
    },
    {
     "name": "Frigid Wand",
