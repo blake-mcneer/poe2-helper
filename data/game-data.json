@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:48:38.455Z",
+ "generatedAt": "2026-12-18T15:45:52.537Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -5097,7 +5097,7 @@
     "dropLevel": 72
    },
    {
-    "name": "Midnight Dagger",
+    "name": "Midnight Dirk",
     "dropLevel": 74
    },
    {
@@ -5710,6 +5710,10 @@
    },
    {
     "name": "Guardian Greathelm",
+    "dropLevel": 61
+   },
+   {
+    "name": "Plumed Cap",
     "dropLevel": 61
    },
    {
