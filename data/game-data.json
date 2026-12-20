@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T15:45:52.537Z",
+ "generatedAt": "2026-12-20T15:14:52.480Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -15,7 +15,6 @@
   "Crossbows",
   "Currency Items",
   "Daggers",
-  "Divination Cards",
   "Expedition Logbooks",
   "Flails",
   "Foci",
@@ -1691,6 +1690,10 @@
     "dropLevel": 54
    },
    {
+    "name": "Gilded Vestments",
+    "dropLevel": 54
+   },
+   {
     "name": "Imperial Robe",
     "dropLevel": 54
    },
@@ -1720,6 +1723,10 @@
    },
    {
     "name": "Monastic Garb",
+    "dropLevel": 58
+   },
+   {
+    "name": "Scholar&#039;s Raiment",
     "dropLevel": 58
    },
    {
@@ -2049,6 +2056,10 @@
     "dropLevel": 54
    },
    {
+    "name": "Velour Shoes",
+    "dropLevel": 54
+   },
+   {
     "name": "Bladed Shoes",
     "dropLevel": 61
    },
@@ -2231,6 +2242,10 @@
     "dropLevel": 72
    },
    {
+    "name": "Warbow",
+    "dropLevel": 75
+   },
+   {
     "name": "Chieftain Bow",
     "dropLevel": 76
    },
@@ -2265,6 +2280,10 @@
    {
     "name": "Leather Buckler",
     "dropLevel": 1
+   },
+   {
+    "name": "Wooden Buckler",
+    "dropLevel": 5
    },
    {
     "name": "Plated Buckler",
@@ -3384,6 +3403,10 @@
    },
    {
     "name": "Lightning Scorpion Pet",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lordsworn Body Armour",
     "dropLevel": 1
    },
    {
@@ -4979,10 +5002,6 @@
     "dropLevel": 75
    },
    {
-    "name": "Bloodstone of Sevira",
-    "dropLevel": 75
-   },
-   {
     "name": "Bloodvial of Eldra",
     "dropLevel": 75
    },
@@ -5123,12 +5142,6 @@
    {
     "name": "Crescent Dagger",
     "dropLevel": 79
-   }
-  ],
-  "Divination Cards": [
-   {
-    "name": "Brother&#039;s Gift",
-    "dropLevel": 35
    }
   ],
   "Expedition Logbooks": [
@@ -5383,7 +5396,15 @@
     "dropLevel": 45
    },
    {
+    "name": "Burnished Gauntlets",
+    "dropLevel": 54
+   },
+   {
     "name": "Embroidered Gloves",
+    "dropLevel": 54
+   },
+   {
+    "name": "Furtive Wraps",
     "dropLevel": 54
    },
    {
@@ -5392,6 +5413,10 @@
    },
    {
     "name": "Righteous Cuffs",
+    "dropLevel": 54
+   },
+   {
+    "name": "Titan Mitts",
     "dropLevel": 54
    },
    {
@@ -5407,7 +5432,15 @@
     "dropLevel": 61
    },
    {
+    "name": "Ornate Gauntlets",
+    "dropLevel": 61
+   },
+   {
     "name": "Signet Cuffs",
+    "dropLevel": 61
+   },
+   {
+    "name": "Utility Wraps",
     "dropLevel": 61
    },
    {
@@ -5677,6 +5710,10 @@
     "dropLevel": 51
    },
    {
+    "name": "Decorated Helm",
+    "dropLevel": 54
+   },
+   {
     "name": "Lavish Crown",
     "dropLevel": 54
    },
@@ -5693,6 +5730,14 @@
     "dropLevel": 54
    },
    {
+    "name": "Velvet Cap",
+    "dropLevel": 54
+   },
+   {
+    "name": "Covert Hood",
+    "dropLevel": 57
+   },
+   {
     "name": "Goliath Greathelm",
     "dropLevel": 58
    },
@@ -5705,11 +5750,19 @@
     "dropLevel": 61
    },
    {
+    "name": "Death Mask",
+    "dropLevel": 61
+   },
+   {
     "name": "Gallant Helm",
     "dropLevel": 61
    },
    {
     "name": "Guardian Greathelm",
+    "dropLevel": 61
+   },
+   {
+    "name": "Magus Tiara",
     "dropLevel": 61
    },
    {
@@ -6403,6 +6456,10 @@
     "dropLevel": 57
    },
    {
+    "name": "Torment Club",
+    "dropLevel": 61
+   },
+   {
     "name": "Flanged Mace",
     "dropLevel": 67
    },
@@ -6815,10 +6872,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Icy Tusks",
-    "dropLevel": 1
-   },
-   {
     "name": "Ignagduk&#039;s Ghastly Spear",
     "dropLevel": 1
    },
@@ -6884,10 +6937,6 @@
    },
    {
     "name": "Rakiata&#039;s Lesson",
-    "dropLevel": 1
-   },
-   {
-    "name": "Rangeen&#039;s Barya",
     "dropLevel": 1
    },
    {
@@ -7031,15 +7080,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Vial of Sacred Water",
-    "dropLevel": 1
-   },
-   {
     "name": "Vorana&#039;s Boon",
-    "dropLevel": 1
-   },
-   {
-    "name": "Yoon&#039;s Barya",
     "dropLevel": 1
    },
    {
@@ -7255,6 +7296,10 @@
   ],
   "Sceptres": [
    {
+    "name": "Rattling Sceptre",
+    "dropLevel": 1
+   },
+   {
     "name": "Stoic Sceptre",
     "dropLevel": 6
    },
@@ -7269,6 +7314,10 @@
    {
     "name": "Clasped Sceptre",
     "dropLevel": 36
+   },
+   {
+    "name": "Wrath Sceptre",
+    "dropLevel": 49
    },
    {
     "name": "Chronal Sceptre",
@@ -7398,6 +7447,10 @@
    },
    {
     "name": "Blacksteel Tower Shield",
+    "dropLevel": 61
+   },
+   {
+    "name": "Deified Crest Shield",
     "dropLevel": 61
    },
    {
@@ -7540,6 +7593,10 @@
    },
    {
     "name": "Bloodhound&#039;s Mark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodied Blade",
     "dropLevel": 1
    },
    {
@@ -8501,6 +8558,10 @@
     "dropLevel": 21
    },
    {
+    "name": "Forked Spear",
+    "dropLevel": 26
+   },
+   {
     "name": "Barbed Spear",
     "dropLevel": 33
    },
@@ -8533,6 +8594,10 @@
     "dropLevel": 70
    },
    {
+    "name": "Pronged Spear",
+    "dropLevel": 72
+   },
+   {
     "name": "Guardian Spear",
     "dropLevel": 75
    },
@@ -8559,6 +8624,10 @@
   ],
   "Staves": [
    {
+    "name": "Ashen Staff",
+    "dropLevel": 1
+   },
+   {
     "name": "Gelid Staff",
     "dropLevel": 2
    },
@@ -8583,8 +8652,16 @@
     "dropLevel": 33
    },
    {
+    "name": "Reaping Staff",
+    "dropLevel": 38
+   },
+   {
     "name": "Roaring Staff",
     "dropLevel": 49
+   },
+   {
+    "name": "Paralysing Staff",
+    "dropLevel": 54
    },
    {
     "name": "Sanctified Staff",
@@ -9150,6 +9227,10 @@
    },
    {
     "name": "Elemental Focus",
+    "dropLevel": 1
+   },
+   {
+    "name": "Elemental Penetration",
     "dropLevel": 1
    },
    {
@@ -10265,11 +10346,55 @@
     "dropLevel": 52
    },
    {
+    "name": "Darktongue&#039;s Reproach",
+    "dropLevel": 52
+   },
+   {
+    "name": "Greatwolf&#039;s Bane",
+    "dropLevel": 52
+   },
+   {
+    "name": "Hyrri&#039;s Draw",
+    "dropLevel": 52
+   },
+   {
+    "name": "Innocence&#039;s Ambition",
+    "dropLevel": 52
+   },
+   {
+    "name": "Lundara&#039;s Gale",
+    "dropLevel": 52
+   },
+   {
+    "name": "Meginord&#039;s Pride",
+    "dropLevel": 52
+   },
+   {
+    "name": "Ngamahu&#039;s Fire",
+    "dropLevel": 52
+   },
+   {
     "name": "Sevira&#039;s Devotion",
     "dropLevel": 52
    },
    {
     "name": "Sevira&#039;s Malice",
+    "dropLevel": 52
+   },
+   {
+    "name": "Silas&#039; Hunger",
+    "dropLevel": 52
+   },
+   {
+    "name": "Sin&#039;s Lament",
+    "dropLevel": 52
+   },
+   {
+    "name": "Solerai&#039;s Spite",
+    "dropLevel": 52
+   },
+   {
+    "name": "Viridi&#039;s Lead",
     "dropLevel": 52
    },
    {
@@ -10633,6 +10758,14 @@
     "dropLevel": 54
    },
    {
+    "name": "Wingbeat Talisman",
+    "dropLevel": 58
+   },
+   {
+    "name": "Condemned Talisman",
+    "dropLevel": 61
+   },
+   {
     "name": "Spiny Talisman",
     "dropLevel": 67
    },
@@ -10847,6 +10980,10 @@
    {
     "name": "Precise Greathammer",
     "dropLevel": 58
+   },
+   {
+    "name": "Giant Maul",
+    "dropLevel": 61
    },
    {
     "name": "Anvil Maul",
@@ -11074,6 +11211,10 @@
    },
    {
     "name": "Frigid Wand",
+    "dropLevel": 45
+   },
+   {
+    "name": "Searing Wand",
     "dropLevel": 45
    },
    {
