@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T15:14:52.480Z",
+ "generatedAt": "2026-12-21T18:56:09.966Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -12,6 +12,7 @@
   "Bucklers",
   "Charms",
   "Cosmetic Items",
+  "Crest Shields",
   "Crossbows",
   "Currency Items",
   "Daggers",
@@ -41,13 +42,14 @@
   "Relics",
   "Rings",
   "Sceptres",
-  "Shields",
   "Skill Gems",
   "Spears",
   "Staves",
   "Support Gems",
   "Tablets",
   "Talismans",
+  "Targes",
+  "Tower Shields",
   "Traps",
   "Trial Coins",
   "Two Hand Axes",
@@ -1030,7 +1032,7 @@
     "dropLevel": 65
    },
    {
-    "name": "Legacy of Edyrns Tusks",
+    "name": "Legacy of Edyrn&#039;s Tusks",
     "dropLevel": 65
    },
    {
@@ -1457,11 +1459,11 @@
    },
    {
     "name": "Utility Belt",
-    "dropLevel": 55
+    "dropLevel": 54
    },
    {
     "name": "Fine Belt",
-    "dropLevel": 62
+    "dropLevel": 61
    }
   ],
   "Body Armours": [
@@ -1814,10 +1816,6 @@
     "dropLevel": 67
    },
    {
-    "name": "Enlightened Robe",
-    "dropLevel": 67
-   },
-   {
     "name": "Tournament Mail",
     "dropLevel": 67
    },
@@ -1855,6 +1853,10 @@
    },
    {
     "name": "Assassin Garb",
+    "dropLevel": 73
+   },
+   {
+    "name": "Enlightened Robe",
     "dropLevel": 73
    },
    {
@@ -3894,6 +3896,60 @@
     "dropLevel": 1
    }
   ],
+  "Crest Shields": [
+   {
+    "name": "Blazon Crest Shield",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sigil Crest Shield",
+    "dropLevel": 7
+   },
+   {
+    "name": "Emblem Crest Shield",
+    "dropLevel": 16
+   },
+   {
+    "name": "Jingling Crest Shield",
+    "dropLevel": 28
+   },
+   {
+    "name": "Sectarian Crest Shield",
+    "dropLevel": 33
+   },
+   {
+    "name": "Omen Crest Shield",
+    "dropLevel": 36
+   },
+   {
+    "name": "Wayward Crest Shield",
+    "dropLevel": 45
+   },
+   {
+    "name": "Seer Crest Shield",
+    "dropLevel": 50
+   },
+   {
+    "name": "Deified Crest Shield",
+    "dropLevel": 61
+   },
+   {
+    "name": "Intricate Crest Shield",
+    "dropLevel": 65
+   },
+   {
+    "name": "Sekheman Crest Shield",
+    "dropLevel": 70
+   },
+   {
+    "name": "Vaal Crest Shield",
+    "dropLevel": 75
+   },
+   {
+    "name": "Blacksteel Crest Shield",
+    "dropLevel": 80
+   }
+  ],
   "Crossbows": [
    {
     "name": "Makeshift Crossbow",
@@ -3965,7 +4021,7 @@
    },
    {
     "name": "Desolate Crossbow",
-    "dropLevel": 77
+    "dropLevel": 75
    },
    {
     "name": "Infernal Crossbow",
@@ -5914,6 +5970,22 @@
     "dropLevel": 1
    },
    {
+    "name": "Bust of Gallio",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bust of Maxarius",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bust of Speratus",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bust of Voll",
+    "dropLevel": 1
+   },
+   {
     "name": "Chapel Key",
     "dropLevel": 1
    },
@@ -5991,6 +6063,10 @@
    },
    {
     "name": "Sanguar Vault Key",
+    "dropLevel": 1
+   },
+   {
+    "name": "Seafarer&#039;s Key",
     "dropLevel": 1
    },
    {
@@ -6151,10 +6227,6 @@
    },
    {
     "name": "Raven&#039;s Reflection",
-    "dropLevel": 1
-   },
-   {
-    "name": "Sacred Bloom",
     "dropLevel": 1
    },
    {
@@ -6694,10 +6766,6 @@
     "dropLevel": 76
    },
    {
-    "name": "Temple Spear",
-    "dropLevel": 76
-   },
-   {
     "name": "Razor Quarterstaff",
     "dropLevel": 77
    },
@@ -6757,22 +6825,6 @@
    },
    {
     "name": "Brittle Arm",
-    "dropLevel": 1
-   },
-   {
-    "name": "Bust of Gallio",
-    "dropLevel": 1
-   },
-   {
-    "name": "Bust of Maxarius",
-    "dropLevel": 1
-   },
-   {
-    "name": "Bust of Speratus",
-    "dropLevel": 1
-   },
-   {
-    "name": "Bust of Voll",
     "dropLevel": 1
    },
    {
@@ -6977,10 +7029,6 @@
    },
    {
     "name": "Sacrificial Heart",
-    "dropLevel": 1
-   },
-   {
-    "name": "Seafarer&#039;s Key",
     "dropLevel": 1
    },
    {
@@ -7322,188 +7370,6 @@
    {
     "name": "Chronal Sceptre",
     "dropLevel": 58
-   }
-  ],
-  "Shields": [
-   {
-    "name": "Blazon Crest Shield",
-    "dropLevel": 1
-   },
-   {
-    "name": "Hardwood Targe",
-    "dropLevel": 1
-   },
-   {
-    "name": "Splintered Tower Shield",
-    "dropLevel": 1
-   },
-   {
-    "name": "Painted Tower Shield",
-    "dropLevel": 6
-   },
-   {
-    "name": "Sigil Crest Shield",
-    "dropLevel": 7
-   },
-   {
-    "name": "Pelage Targe",
-    "dropLevel": 8
-   },
-   {
-    "name": "Braced Tower Shield",
-    "dropLevel": 12
-   },
-   {
-    "name": "Barricade Tower Shield",
-    "dropLevel": 16
-   },
-   {
-    "name": "Emblem Crest Shield",
-    "dropLevel": 16
-   },
-   {
-    "name": "Studded Targe",
-    "dropLevel": 16
-   },
-   {
-    "name": "Effigial Tower Shield",
-    "dropLevel": 21
-   },
-   {
-    "name": "Crescent Targe",
-    "dropLevel": 26
-   },
-   {
-    "name": "Jingling Crest Shield",
-    "dropLevel": 28
-   },
-   {
-    "name": "Rampart Tower Shield",
-    "dropLevel": 28
-   },
-   {
-    "name": "Chiseled Targe",
-    "dropLevel": 33
-   },
-   {
-    "name": "Heraldric Tower Shield",
-    "dropLevel": 33
-   },
-   {
-    "name": "Sectarian Crest Shield",
-    "dropLevel": 33
-   },
-   {
-    "name": "Omen Crest Shield",
-    "dropLevel": 36
-   },
-   {
-    "name": "Stone Tower Shield",
-    "dropLevel": 36
-   },
-   {
-    "name": "Feathered Targe",
-    "dropLevel": 37
-   },
-   {
-    "name": "Crucible Tower Shield",
-    "dropLevel": 45
-   },
-   {
-    "name": "Stratified Targe",
-    "dropLevel": 45
-   },
-   {
-    "name": "Wayward Crest Shield",
-    "dropLevel": 45
-   },
-   {
-    "name": "Ancestor Tower Shield",
-    "dropLevel": 50
-   },
-   {
-    "name": "Seer Crest Shield",
-    "dropLevel": 50
-   },
-   {
-    "name": "Carved Targe",
-    "dropLevel": 51
-   },
-   {
-    "name": "Mosaic Targe",
-    "dropLevel": 54
-   },
-   {
-    "name": "Phalanx Tower Shield",
-    "dropLevel": 54
-   },
-   {
-    "name": "Aureate Targe",
-    "dropLevel": 57
-   },
-   {
-    "name": "Defiant Tower Shield",
-    "dropLevel": 58
-   },
-   {
-    "name": "Blacksteel Tower Shield",
-    "dropLevel": 61
-   },
-   {
-    "name": "Deified Crest Shield",
-    "dropLevel": 61
-   },
-   {
-    "name": "Grand Targe",
-    "dropLevel": 61
-   },
-   {
-    "name": "Intricate Crest Shield",
-    "dropLevel": 65
-   },
-   {
-    "name": "Mammoth Targe",
-    "dropLevel": 65
-   },
-   {
-    "name": "Royal Tower Shield",
-    "dropLevel": 65
-   },
-   {
-    "name": "Baroque Targe",
-    "dropLevel": 70
-   },
-   {
-    "name": "Fortress Tower Shield",
-    "dropLevel": 70
-   },
-   {
-    "name": "Sekheman Crest Shield",
-    "dropLevel": 70
-   },
-   {
-    "name": "Soaring Targe",
-    "dropLevel": 75
-   },
-   {
-    "name": "Vaal Crest Shield",
-    "dropLevel": 75
-   },
-   {
-    "name": "Vaal Tower Shield",
-    "dropLevel": 75
-   },
-   {
-    "name": "Blacksteel Crest Shield",
-    "dropLevel": 80
-   },
-   {
-    "name": "Golden Targe",
-    "dropLevel": 80
-   },
-   {
-    "name": "Tawhoan Tower Shield",
-    "dropLevel": 80
    }
   ],
   "Skill Gems": [
@@ -7981,6 +7847,10 @@
    },
    {
     "name": "Ice-Tipped Arrows",
+    "dropLevel": 1
+   },
+   {
+    "name": "Idle Hands",
     "dropLevel": 1
    },
    {
@@ -8602,6 +8472,10 @@
     "dropLevel": 75
    },
    {
+    "name": "Temple Spear",
+    "dropLevel": 76
+   },
+   {
     "name": "Spiked Spear",
     "dropLevel": 77
    },
@@ -9115,6 +8989,10 @@
    },
    {
     "name": "Deathmarch",
+    "dropLevel": 1
+   },
+   {
+    "name": "Decay",
     "dropLevel": 1
    },
    {
@@ -10800,6 +10678,138 @@
    {
     "name": "Maji Talisman",
     "dropLevel": 79
+   }
+  ],
+  "Targes": [
+   {
+    "name": "Hardwood Targe",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pelage Targe",
+    "dropLevel": 8
+   },
+   {
+    "name": "Studded Targe",
+    "dropLevel": 16
+   },
+   {
+    "name": "Crescent Targe",
+    "dropLevel": 26
+   },
+   {
+    "name": "Chiseled Targe",
+    "dropLevel": 33
+   },
+   {
+    "name": "Feathered Targe",
+    "dropLevel": 37
+   },
+   {
+    "name": "Stratified Targe",
+    "dropLevel": 45
+   },
+   {
+    "name": "Carved Targe",
+    "dropLevel": 51
+   },
+   {
+    "name": "Mosaic Targe",
+    "dropLevel": 54
+   },
+   {
+    "name": "Aureate Targe",
+    "dropLevel": 57
+   },
+   {
+    "name": "Grand Targe",
+    "dropLevel": 61
+   },
+   {
+    "name": "Mammoth Targe",
+    "dropLevel": 65
+   },
+   {
+    "name": "Baroque Targe",
+    "dropLevel": 70
+   },
+   {
+    "name": "Soaring Targe",
+    "dropLevel": 75
+   },
+   {
+    "name": "Golden Targe",
+    "dropLevel": 80
+   }
+  ],
+  "Tower Shields": [
+   {
+    "name": "Splintered Tower Shield",
+    "dropLevel": 1
+   },
+   {
+    "name": "Painted Tower Shield",
+    "dropLevel": 6
+   },
+   {
+    "name": "Braced Tower Shield",
+    "dropLevel": 12
+   },
+   {
+    "name": "Barricade Tower Shield",
+    "dropLevel": 16
+   },
+   {
+    "name": "Effigial Tower Shield",
+    "dropLevel": 21
+   },
+   {
+    "name": "Rampart Tower Shield",
+    "dropLevel": 28
+   },
+   {
+    "name": "Heraldric Tower Shield",
+    "dropLevel": 33
+   },
+   {
+    "name": "Stone Tower Shield",
+    "dropLevel": 36
+   },
+   {
+    "name": "Crucible Tower Shield",
+    "dropLevel": 45
+   },
+   {
+    "name": "Ancestor Tower Shield",
+    "dropLevel": 50
+   },
+   {
+    "name": "Phalanx Tower Shield",
+    "dropLevel": 54
+   },
+   {
+    "name": "Defiant Tower Shield",
+    "dropLevel": 58
+   },
+   {
+    "name": "Blacksteel Tower Shield",
+    "dropLevel": 61
+   },
+   {
+    "name": "Royal Tower Shield",
+    "dropLevel": 65
+   },
+   {
+    "name": "Fortress Tower Shield",
+    "dropLevel": 70
+   },
+   {
+    "name": "Vaal Tower Shield",
+    "dropLevel": 75
+   },
+   {
+    "name": "Tawhoan Tower Shield",
+    "dropLevel": 80
    }
   ],
   "Traps": [
