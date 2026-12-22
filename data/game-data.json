@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:56:09.966Z",
+ "generatedAt": "2026-12-22T16:44:33.050Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -6248,6 +6248,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Animus Splinters",
+    "dropLevel": 1
+   },
+   {
     "name": "Barrier Invocation",
     "dropLevel": 1
    },
@@ -6272,7 +6276,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Dead Ringer",
+    "dropLevel": 1
+   },
+   {
+    "name": "Demon Magus",
+    "dropLevel": 1
+   },
+   {
     "name": "Elemental Invocation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ezomyte Standard",
     "dropLevel": 1
    },
    {
@@ -6285,6 +6301,22 @@
    },
    {
     "name": "Hand of Chayula",
+    "dropLevel": 1
+   },
+   {
+    "name": "Kalguuran Standard",
+    "dropLevel": 1
+   },
+   {
+    "name": "Karui Standard",
+    "dropLevel": 1
+   },
+   {
+    "name": "Keeper of the Flame",
+    "dropLevel": 1
+   },
+   {
+    "name": "Maraketh Standard",
     "dropLevel": 1
    },
    {
@@ -6305,6 +6337,18 @@
    },
    {
     "name": "Spell Totem",
+    "dropLevel": 1
+   },
+   {
+    "name": "Summon Squire",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vaal Standard",
+    "dropLevel": 1
+   },
+   {
+    "name": "Weaver&#039;s Trap",
     "dropLevel": 1
    }
   ],
@@ -7386,11 +7430,11 @@
     "dropLevel": 1
    },
    {
-    "name": "Animus Splinters",
+    "name": "Arc",
     "dropLevel": 1
    },
    {
-    "name": "Arc",
+    "name": "Arcane Parry",
     "dropLevel": 1
    },
    {
@@ -7418,6 +7462,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Assassin&#039;s Mark",
+    "dropLevel": 1
+   },
+   {
     "name": "Attrition",
     "dropLevel": 1
    },
@@ -7431,6 +7479,10 @@
    },
    {
     "name": "Barrage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Beetle Swarm",
     "dropLevel": 1
    },
    {
@@ -7450,6 +7502,22 @@
     "dropLevel": 1
    },
    {
+    "name": "Blade of Night",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blade Plunge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blade Vortex",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blades of the Blackguard",
+    "dropLevel": 1
+   },
+   {
     "name": "Blink",
     "dropLevel": 1
    },
@@ -7458,11 +7526,35 @@
     "dropLevel": 1
    },
    {
+    "name": "Blood Nova",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blood of the Arena",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blood Pool",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blood Rage",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blood Reservoir",
+    "dropLevel": 1
+   },
+   {
     "name": "Bloodhound&#039;s Mark",
     "dropLevel": 1
    },
    {
     "name": "Bloodied Blade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodstalker",
     "dropLevel": 1
    },
    {
@@ -7490,7 +7582,15 @@
     "dropLevel": 1
    },
    {
+    "name": "Cadigan&#039;s Masterwork",
+    "dropLevel": 1
+   },
+   {
     "name": "Charge Regulation",
+    "dropLevel": 1
+   },
+   {
+    "name": "Charged Slash",
     "dropLevel": 1
    },
    {
@@ -7498,7 +7598,23 @@
     "dropLevel": 1
    },
    {
+    "name": "Chargedflame",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cloak of Darkness",
+    "dropLevel": 1
+   },
+   {
     "name": "Cluster Grenade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cluster Trap",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cobra Lash",
     "dropLevel": 1
    },
    {
@@ -7510,7 +7626,15 @@
     "dropLevel": 1
    },
    {
+    "name": "Concussive Trap",
+    "dropLevel": 1
+   },
+   {
     "name": "Conductive Runes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Conduit of the Stormy Seas",
     "dropLevel": 1
    },
    {
@@ -7518,7 +7642,23 @@
     "dropLevel": 1
    },
    {
+    "name": "Contingency Plan",
+    "dropLevel": 1
+   },
+   {
     "name": "Convalescence",
+    "dropLevel": 1
+   },
+   {
+    "name": "Covenant of Beidat",
+    "dropLevel": 1
+   },
+   {
+    "name": "Covenant of Ghorr",
+    "dropLevel": 1
+   },
+   {
+    "name": "Covenant of K&#039;Tash",
     "dropLevel": 1
    },
    {
@@ -7530,7 +7670,15 @@
     "dropLevel": 1
    },
    {
+    "name": "Dagger Stab",
+    "dropLevel": 1
+   },
+   {
     "name": "Dark Effigy",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dart Traps",
     "dropLevel": 1
    },
    {
@@ -7562,7 +7710,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Dominate",
+    "dropLevel": 1
+   },
+   {
     "name": "Dread Banner",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dreamer&#039;s Path",
+    "dropLevel": 1
+   },
+   {
+    "name": "Duplicity",
     "dropLevel": 1
    },
    {
@@ -7570,11 +7730,27 @@
     "dropLevel": 1
    },
    {
+    "name": "Earthrend",
+    "dropLevel": 1
+   },
+   {
     "name": "Earthshatter",
     "dropLevel": 1
    },
    {
+    "name": "Echoing Strikes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Eclipse",
+    "dropLevel": 1
+   },
+   {
     "name": "Electrocuting Arrow",
+    "dropLevel": 1
+   },
+   {
+    "name": "Electrocution Trap",
     "dropLevel": 1
    },
    {
@@ -7630,6 +7806,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Eviscerate",
+    "dropLevel": 1
+   },
+   {
     "name": "Explosive Grenade",
     "dropLevel": 1
    },
@@ -7646,6 +7826,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Exsanguinate",
+    "dropLevel": 1
+   },
+   {
     "name": "Eye of Winter",
     "dropLevel": 1
    },
@@ -7655,6 +7839,10 @@
    },
    {
     "name": "Fangs of Frost",
+    "dropLevel": 1
+   },
+   {
+    "name": "Fire Trap",
     "dropLevel": 1
    },
    {
@@ -7682,11 +7870,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Flesh Chunks",
+    "dropLevel": 1
+   },
+   {
     "name": "Flicker Strike",
     "dropLevel": 1
    },
    {
     "name": "Forge Hammer",
+    "dropLevel": 1
+   },
+   {
+    "name": "Forge of the Molten One",
     "dropLevel": 1
    },
    {
@@ -7746,7 +7942,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Galvanic Shards",
+    "name": "Galvanic Rounds",
     "dropLevel": 1
    },
    {
@@ -7759,6 +7955,10 @@
    },
    {
     "name": "Gathering Storm",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gelid Palm",
     "dropLevel": 1
    },
    {
@@ -7775,6 +7975,18 @@
    },
    {
     "name": "Glacial Lance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gladiator&#039;s Prowess",
+    "dropLevel": 1
+   },
+   {
+    "name": "Grenade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Grim Bargain",
     "dropLevel": 1
    },
    {
@@ -7806,6 +8018,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Herald of Chayula",
+    "dropLevel": 1
+   },
+   {
     "name": "Herald of Ice",
     "dropLevel": 1
    },
@@ -7830,6 +8046,14 @@
     "dropLevel": 1
    },
    {
+    "name": "Honourbound Blade",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ice Fragments",
+    "dropLevel": 1
+   },
+   {
     "name": "Ice Nova",
     "dropLevel": 1
    },
@@ -7850,7 +8074,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Idle Hands",
+    "name": "Impaling Blade",
     "dropLevel": 1
    },
    {
@@ -7870,7 +8094,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Into The Shadows",
+    "dropLevel": 1
+   },
+   {
     "name": "Iron Ward",
+    "dropLevel": 1
+   },
+   {
+    "name": "Izaro&#039;s Prototype",
+    "dropLevel": 1
+   },
+   {
+    "name": "Jagged Edge",
     "dropLevel": 1
    },
    {
@@ -7883,6 +8119,10 @@
    },
    {
     "name": "Leylines",
+    "dropLevel": 1
+   },
+   {
+    "name": "Liberator&#039;s Chariot",
     "dropLevel": 1
    },
    {
@@ -7930,6 +8170,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Maligaro&#039;s Extraction",
+    "dropLevel": 1
+   },
+   {
     "name": "Mana Remnants",
     "dropLevel": 1
    },
@@ -7943,6 +8187,18 @@
    },
    {
     "name": "Molten Blast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Molten Forge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Nightmare",
+    "dropLevel": 1
+   },
+   {
+    "name": "Null Trap",
     "dropLevel": 1
    },
    {
@@ -7970,7 +8226,15 @@
     "dropLevel": 1
    },
    {
+    "name": "Perforate",
+    "dropLevel": 1
+   },
+   {
     "name": "Permafrost Bolts",
+    "dropLevel": 1
+   },
+   {
+    "name": "Pestilent Volley",
     "dropLevel": 1
    },
    {
@@ -7979,6 +8243,10 @@
    },
    {
     "name": "Plasma Blast",
+    "dropLevel": 1
+   },
+   {
+    "name": "Poison Trap",
     "dropLevel": 1
    },
    {
@@ -7998,6 +8266,14 @@
     "dropLevel": 1
    },
    {
+    "name": "Pyromantic Pact",
+    "dropLevel": 1
+   },
+   {
+    "name": "Queen&#039;s Procession",
+    "dropLevel": 1
+   },
+   {
     "name": "Raging Spirits",
     "dropLevel": 1
    },
@@ -8007,6 +8283,10 @@
    },
    {
     "name": "Rain of Blades",
+    "dropLevel": 1
+   },
+   {
+    "name": "Rain of Steel",
     "dropLevel": 1
    },
    {
@@ -8074,7 +8354,15 @@
     "dropLevel": 1
    },
    {
-    "name": "Sand Blink",
+    "name": "Sand of the Dunes",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sand Scour",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sandblast",
     "dropLevel": 1
    },
    {
@@ -8082,11 +8370,31 @@
     "dropLevel": 1
    },
    {
+    "name": "Scapegoat",
+    "dropLevel": 1
+   },
+   {
     "name": "Scavenged Plating",
     "dropLevel": 1
    },
    {
+    "name": "Scrap Collector",
+    "dropLevel": 1
+   },
+   {
+    "name": "Seething Metal",
+    "dropLevel": 1
+   },
+   {
     "name": "Seismic Cry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shadow Assault",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shadow Extraction",
     "dropLevel": 1
    },
    {
@@ -8106,7 +8414,11 @@
     "dropLevel": 1
    },
    {
-    "name": "Shockburst Rounds",
+    "name": "Shock and Awe",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shockburst Shards",
     "dropLevel": 1
    },
    {
@@ -8166,7 +8478,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Skewer",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skittering Stone",
+    "dropLevel": 1
+   },
+   {
     "name": "Skyfall",
+    "dropLevel": 1
+   },
+   {
+    "name": "Slicing Winds",
     "dropLevel": 1
    },
    {
@@ -8214,6 +8538,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Spirits of Solerai",
+    "dropLevel": 1
+   },
+   {
     "name": "Staggering Palm",
     "dropLevel": 1
    },
@@ -8246,6 +8574,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Sword Slash",
+    "dropLevel": 1
+   },
+   {
     "name": "Tame Beast",
     "dropLevel": 1
    },
@@ -8255,6 +8587,10 @@
    },
    {
     "name": "Tempest Flurry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Tempest of the Snowy Peaks",
     "dropLevel": 1
    },
    {
@@ -8330,6 +8666,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Viper&#039;s Bite",
+    "dropLevel": 1
+   },
+   {
     "name": "Volcanic Fissure",
     "dropLevel": 1
    },
@@ -8374,11 +8714,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Whirling Blades",
+    "dropLevel": 1
+   },
+   {
     "name": "Whirling Slash",
     "dropLevel": 1
    },
    {
     "name": "Whirlwind Lance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Whispers of the Damned",
     "dropLevel": 1
    },
    {
@@ -8403,6 +8751,10 @@
    },
    {
     "name": "Wolf Pack",
+    "dropLevel": 1
+   },
+   {
+    "name": "Worldcutter",
     "dropLevel": 1
    }
   ],
@@ -8548,7 +8900,15 @@
     "dropLevel": 1
    },
    {
-    "name": "Accelerated Growth",
+    "name": "Abundant Remnants I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Abundant Remnants II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Accelerated Growth I",
     "dropLevel": 1
    },
    {
@@ -8596,6 +8956,14 @@
     "dropLevel": 1
    },
    {
+    "name": "Amplification",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancestral Advantage",
+    "dropLevel": 1
+   },
+   {
     "name": "Ancestral Call I",
     "dropLevel": 1
    },
@@ -8605,6 +8973,10 @@
    },
    {
     "name": "Ancestral Crescendo",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ancestral Inferno",
     "dropLevel": 1
    },
    {
@@ -8624,7 +8996,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Armour Implosion",
+    "dropLevel": 1
+   },
+   {
     "name": "Astral Projection",
+    "dropLevel": 1
+   },
+   {
+    "name": "Atmospheric Mana",
+    "dropLevel": 1
+   },
+   {
+    "name": "Ballistics",
     "dropLevel": 1
    },
    {
@@ -8637,6 +9021,10 @@
    },
    {
     "name": "Battershout",
+    "dropLevel": 1
+   },
+   {
+    "name": "Beguiling Shades",
     "dropLevel": 1
    },
    {
@@ -8664,11 +9052,23 @@
     "dropLevel": 1
    },
    {
+    "name": "Blade Eruption",
+    "dropLevel": 1
+   },
+   {
     "name": "Blazing Critical",
     "dropLevel": 1
    },
    {
     "name": "Blinding Potency",
+    "dropLevel": 1
+   },
+   {
+    "name": "Blood Reave",
+    "dropLevel": 1
+   },
+   {
+    "name": "Bloodthirst",
     "dropLevel": 1
    },
    {
@@ -8684,7 +9084,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Bounty I",
+    "name": "Bounty",
     "dropLevel": 1
    },
    {
@@ -8693,6 +9093,10 @@
    },
    {
     "name": "Break Posture",
+    "dropLevel": 1
+   },
+   {
+    "name": "Breaking Pin",
     "dropLevel": 1
    },
    {
@@ -8740,6 +9144,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Calculated Traps",
+    "dropLevel": 1
+   },
+   {
     "name": "Caltrops",
     "dropLevel": 1
    },
@@ -8765,6 +9173,10 @@
    },
    {
     "name": "Chain III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Chain Reaction",
     "dropLevel": 1
    },
    {
@@ -8820,6 +9232,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Cleaving Stance",
+    "dropLevel": 1
+   },
+   {
     "name": "Close Combat I",
     "dropLevel": 1
    },
@@ -8828,11 +9244,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Cloud Of Vipers",
+    "dropLevel": 1
+   },
+   {
     "name": "Cold Attunement",
     "dropLevel": 1
    },
    {
     "name": "Cold Exposure",
+    "dropLevel": 1
+   },
+   {
+    "name": "Cold Inhibitor",
     "dropLevel": 1
    },
    {
@@ -8848,6 +9272,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Combustion",
+    "dropLevel": 1
+   },
+   {
     "name": "Compound Fracture",
     "dropLevel": 1
    },
@@ -8857,6 +9285,10 @@
    },
    {
     "name": "Compressed Duration II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Conceal",
     "dropLevel": 1
    },
    {
@@ -8972,6 +9404,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Dark Torture",
+    "dropLevel": 1
+   },
+   {
     "name": "Deadly Herald",
     "dropLevel": 1
    },
@@ -8985,6 +9421,10 @@
    },
    {
     "name": "Deadly Resolve",
+    "dropLevel": 1
+   },
+   {
+    "name": "Deatheater",
     "dropLevel": 1
    },
    {
@@ -9009,6 +9449,10 @@
    },
    {
     "name": "Deep Freeze",
+    "dropLevel": 1
+   },
+   {
+    "name": "Defensive Stance",
     "dropLevel": 1
    },
    {
@@ -9044,6 +9488,14 @@
     "dropLevel": 1
    },
    {
+    "name": "Dismember I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Dismember II",
+    "dropLevel": 1
+   },
+   {
     "name": "Double Barrel I",
     "dropLevel": 1
    },
@@ -9060,7 +9512,11 @@
     "dropLevel": 1
    },
    {
-    "name": "Durability",
+    "name": "Durability I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Durability II",
     "dropLevel": 1
    },
    {
@@ -9096,7 +9552,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Elemental Conflux",
+    "name": "Elemental Confluence",
     "dropLevel": 1
    },
    {
@@ -9144,7 +9600,15 @@
     "dropLevel": 1
    },
    {
+    "name": "Eroding Sands",
+    "dropLevel": 1
+   },
+   {
     "name": "Escalating Poison",
+    "dropLevel": 1
+   },
+   {
+    "name": "Escalating Totems",
     "dropLevel": 1
    },
    {
@@ -9161,6 +9625,10 @@
    },
    {
     "name": "Eternal Mark",
+    "dropLevel": 1
+   },
+   {
+    "name": "Excision",
     "dropLevel": 1
    },
    {
@@ -9185,6 +9653,10 @@
    },
    {
     "name": "Exploit Weakness",
+    "dropLevel": 1
+   },
+   {
+    "name": "Explosive Retreat",
     "dropLevel": 1
    },
    {
@@ -9228,6 +9700,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Fire Inhibitor",
+    "dropLevel": 1
+   },
+   {
     "name": "Fire Mastery",
     "dropLevel": 1
    },
@@ -9253,6 +9729,10 @@
    },
    {
     "name": "Focused Curse",
+    "dropLevel": 1
+   },
+   {
+    "name": "Font of Anger",
     "dropLevel": 1
    },
    {
@@ -9288,6 +9768,10 @@
     "dropLevel": 1
    },
    {
+    "name": "From the Icy Brink",
+    "dropLevel": 1
+   },
+   {
     "name": "Frost Nexus",
     "dropLevel": 1
    },
@@ -9300,6 +9784,14 @@
     "dropLevel": 1
    },
    {
+    "name": "Galvanising Blades I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Galvanising Blades II",
+    "dropLevel": 1
+   },
+   {
     "name": "Gambleshot",
     "dropLevel": 1
    },
@@ -9308,7 +9800,23 @@
     "dropLevel": 1
    },
    {
+    "name": "Glorious Carnage",
+    "dropLevel": 1
+   },
+   {
     "name": "Gorge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Gouge",
+    "dropLevel": 1
+   },
+   {
+    "name": "Grounding Rod",
+    "dropLevel": 1
+   },
+   {
+    "name": "Growing Storm",
     "dropLevel": 1
    },
    {
@@ -9420,6 +9928,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Imminent Doom",
+    "dropLevel": 1
+   },
+   {
     "name": "Immolate",
     "dropLevel": 1
    },
@@ -9432,7 +9944,23 @@
     "dropLevel": 1
    },
    {
+    "name": "Impaling Blade I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Impaling Blade II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Impaling Blade III",
+    "dropLevel": 1
+   },
+   {
     "name": "Impending Doom",
+    "dropLevel": 1
+   },
+   {
+    "name": "Infernal Empowerment",
     "dropLevel": 1
    },
    {
@@ -9448,7 +9976,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Infusion Inhibitor",
+    "dropLevel": 1
+   },
+   {
+    "name": "Inner Rage",
+    "dropLevel": 1
+   },
+   {
     "name": "Innervate",
+    "dropLevel": 1
+   },
+   {
+    "name": "Innocence&#039;s Ambition",
     "dropLevel": 1
    },
    {
@@ -9500,6 +10040,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Lightning Inhibitor",
+    "dropLevel": 1
+   },
+   {
     "name": "Lightning Mastery",
     "dropLevel": 1
    },
@@ -9529,6 +10073,10 @@
    },
    {
     "name": "Loyalty",
+    "dropLevel": 1
+   },
+   {
+    "name": "Lunar Bombardment",
     "dropLevel": 1
    },
    {
@@ -9628,6 +10176,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Multitrap",
+    "dropLevel": 1
+   },
+   {
     "name": "Muster",
     "dropLevel": 1
    },
@@ -9648,7 +10200,15 @@
     "dropLevel": 1
    },
    {
-    "name": "Nova Projectiles I",
+    "name": "Nova Projectiles",
+    "dropLevel": 1
+   },
+   {
+    "name": "Open Wound",
+    "dropLevel": 1
+   },
+   {
+    "name": "Open Wound II",
     "dropLevel": 1
    },
    {
@@ -9665,6 +10225,14 @@
    },
    {
     "name": "Overamplification",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overchannel",
+    "dropLevel": 1
+   },
+   {
+    "name": "Overpowering Fury",
     "dropLevel": 1
    },
    {
@@ -9720,6 +10288,14 @@
     "dropLevel": 1
    },
    {
+    "name": "Pinned",
+    "dropLevel": 1
+   },
+   {
+    "name": "Planned Fuse",
+    "dropLevel": 1
+   },
+   {
     "name": "Poison Spores",
     "dropLevel": 1
    },
@@ -9732,7 +10308,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Practical Magic I",
+    "name": "Practical Magic",
     "dropLevel": 1
    },
    {
@@ -9756,10 +10332,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Projectile Acceleration III",
-    "dropLevel": 1
-   },
-   {
     "name": "Prolonged Duration I",
     "dropLevel": 1
    },
@@ -9768,7 +10340,19 @@
     "dropLevel": 1
    },
    {
+    "name": "Prolonged Electrocution",
+    "dropLevel": 1
+   },
+   {
     "name": "Punch Through",
+    "dropLevel": 1
+   },
+   {
+    "name": "Puppet Master I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Puppet Master II",
     "dropLevel": 1
    },
    {
@@ -9785,6 +10369,10 @@
    },
    {
     "name": "Pursuit III",
+    "dropLevel": 1
+   },
+   {
+    "name": "Quench",
     "dropLevel": 1
    },
    {
@@ -9832,10 +10420,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Rapid Casting III",
-    "dropLevel": 1
-   },
-   {
     "name": "Rapid Clip",
     "dropLevel": 1
    },
@@ -9865,6 +10449,18 @@
    },
    {
     "name": "Remnant Resonance",
+    "dropLevel": 1
+   },
+   {
+    "name": "Reprieve",
+    "dropLevel": 1
+   },
+   {
+    "name": "Resilient Shades I",
+    "dropLevel": 1
+   },
+   {
+    "name": "Resilient Shades II",
     "dropLevel": 1
    },
    {
@@ -9940,6 +10536,14 @@
     "dropLevel": 1
    },
    {
+    "name": "Sand and Death",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sandstorm",
+    "dropLevel": 1
+   },
+   {
     "name": "Scouring Flame",
     "dropLevel": 1
    },
@@ -9949,6 +10553,10 @@
    },
    {
     "name": "Searing Flame II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Searing Flame III",
     "dropLevel": 1
    },
    {
@@ -9972,11 +10580,23 @@
     "dropLevel": 1
    },
    {
+    "name": "Sharpened Blades",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shattering Parry",
+    "dropLevel": 1
+   },
+   {
+    "name": "Shifting Rapid Casting",
+    "dropLevel": 1
+   },
+   {
     "name": "Shock",
     "dropLevel": 1
    },
    {
-    "name": "Shock Conduction",
+    "name": "Shock Conduction I",
     "dropLevel": 1
    },
    {
@@ -9989,6 +10609,14 @@
    },
    {
     "name": "Short Fuse II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Sitting Duck",
+    "dropLevel": 1
+   },
+   {
+    "name": "Skitterbots",
     "dropLevel": 1
    },
    {
@@ -10005,6 +10633,14 @@
    },
    {
     "name": "Soul Drain",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spectral Staggershot",
+    "dropLevel": 1
+   },
+   {
+    "name": "Spectral Twinshot",
     "dropLevel": 1
    },
    {
@@ -10025,6 +10661,10 @@
    },
    {
     "name": "Splinter Totem II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Splintering Ice",
     "dropLevel": 1
    },
    {
@@ -10069,6 +10709,10 @@
    },
    {
     "name": "Stun II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Stunforged",
     "dropLevel": 1
    },
    {
@@ -10128,6 +10772,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Unstable Ground",
+    "dropLevel": 1
+   },
+   {
     "name": "Upheaval",
     "dropLevel": 1
    },
@@ -10137,6 +10785,10 @@
    },
    {
     "name": "Urgent Totems II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Vampirism",
     "dropLevel": 1
    },
    {
@@ -10160,6 +10812,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Volatile Shades",
+    "dropLevel": 1
+   },
+   {
     "name": "Volcanic Eruption",
     "dropLevel": 1
    },
@@ -10172,6 +10828,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Wasting Hex",
+    "dropLevel": 1
+   },
+   {
     "name": "Wildfire",
     "dropLevel": 1
    },
@@ -10181,6 +10841,10 @@
    },
    {
     "name": "Wildshards II",
+    "dropLevel": 1
+   },
+   {
+    "name": "Wind Blades",
     "dropLevel": 1
    },
    {
@@ -10208,10 +10872,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Amanamu&#039;s Tithe",
-    "dropLevel": 25
-   },
-   {
     "name": "Kulemak&#039;s Dominion",
     "dropLevel": 25
    },
@@ -10220,67 +10880,15 @@
     "dropLevel": 25
    },
    {
-    "name": "Atziri&#039;s Communion",
-    "dropLevel": 52
-   },
-   {
-    "name": "Darktongue&#039;s Reproach",
-    "dropLevel": 52
-   },
-   {
-    "name": "Greatwolf&#039;s Bane",
-    "dropLevel": 52
-   },
-   {
-    "name": "Hyrri&#039;s Draw",
-    "dropLevel": 52
-   },
-   {
-    "name": "Innocence&#039;s Ambition",
-    "dropLevel": 52
-   },
-   {
-    "name": "Lundara&#039;s Gale",
-    "dropLevel": 52
-   },
-   {
-    "name": "Meginord&#039;s Pride",
-    "dropLevel": 52
-   },
-   {
-    "name": "Ngamahu&#039;s Fire",
-    "dropLevel": 52
-   },
-   {
-    "name": "Sevira&#039;s Devotion",
-    "dropLevel": 52
-   },
-   {
-    "name": "Sevira&#039;s Malice",
-    "dropLevel": 52
-   },
-   {
-    "name": "Silas&#039; Hunger",
-    "dropLevel": 52
-   },
-   {
-    "name": "Sin&#039;s Lament",
-    "dropLevel": 52
-   },
-   {
-    "name": "Solerai&#039;s Spite",
-    "dropLevel": 52
-   },
-   {
-    "name": "Viridi&#039;s Lead",
-    "dropLevel": 52
-   },
-   {
     "name": "Ahn&#039;s Citadel",
     "dropLevel": 65
    },
    {
     "name": "Ailith&#039;s Chimes",
+    "dropLevel": 65
+   },
+   {
+    "name": "Amanamu&#039;s Tithe",
     "dropLevel": 65
    },
    {
@@ -10308,6 +10916,10 @@
     "dropLevel": 65
    },
    {
+    "name": "Atziri&#039;s Communion",
+    "dropLevel": 65
+   },
+   {
     "name": "Atziri&#039;s Impatience",
     "dropLevel": 65
    },
@@ -10329,6 +10941,10 @@
    },
    {
     "name": "Daresso&#039;s Passion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Darktongue&#039;s Reproach",
     "dropLevel": 65
    },
    {
@@ -10364,6 +10980,10 @@
     "dropLevel": 65
    },
    {
+    "name": "Greatwolf&#039;s Bane",
+    "dropLevel": 65
+   },
+   {
     "name": "Guatelitzi&#039;s Ablation",
     "dropLevel": 65
    },
@@ -10377,6 +10997,10 @@
    },
    {
     "name": "Her Declaration",
+    "dropLevel": 65
+   },
+   {
+    "name": "Hyrri&#039;s Draw",
     "dropLevel": 65
    },
    {
@@ -10396,7 +11020,15 @@
     "dropLevel": 65
    },
    {
+    "name": "Lundara&#039;s Gale",
+    "dropLevel": 65
+   },
+   {
     "name": "Medved&#039;s Felling",
+    "dropLevel": 65
+   },
+   {
+    "name": "Meginord&#039;s Pride",
     "dropLevel": 65
    },
    {
@@ -10405,6 +11037,10 @@
    },
    {
     "name": "Mórrigan&#039;s Insight",
+    "dropLevel": 65
+   },
+   {
+    "name": "Ngamahu&#039;s Fire",
     "dropLevel": 65
    },
    {
@@ -10448,7 +11084,27 @@
     "dropLevel": 65
    },
    {
+    "name": "Sevira&#039;s Devotion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Sevira&#039;s Malice",
+    "dropLevel": 65
+   },
+   {
+    "name": "Silas&#039; Hunger",
+    "dropLevel": 65
+   },
+   {
+    "name": "Sin&#039;s Lament",
+    "dropLevel": 65
+   },
+   {
     "name": "Sione&#039;s Temper",
+    "dropLevel": 65
+   },
+   {
+    "name": "Solerai&#039;s Spite",
     "dropLevel": 65
    },
    {
@@ -10525,6 +11181,10 @@
    },
    {
     "name": "Vilenta&#039;s Propulsion",
+    "dropLevel": 65
+   },
+   {
+    "name": "Viridi&#039;s Lead",
     "dropLevel": 65
    },
    {
