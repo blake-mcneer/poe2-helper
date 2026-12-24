@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:37:20.114Z",
+ "generatedAt": "2026-12-24T16:30:14.775Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -4090,6 +4090,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Bloodbound Essence",
+    "dropLevel": 1
+   },
+   {
     "name": "Breach Splinter",
     "dropLevel": 1
    },
@@ -4099,6 +4103,10 @@
    },
    {
     "name": "Chance Shard",
+    "dropLevel": 1
+   },
+   {
+    "name": "Coalesced Essence",
     "dropLevel": 1
    },
    {
@@ -4171,6 +4179,10 @@
    },
    {
     "name": "Essence of the Breach",
+    "dropLevel": 1
+   },
+   {
+    "name": "Essence of the Sanguar",
     "dropLevel": 1
    },
    {
@@ -7690,6 +7702,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Detonate",
+    "dropLevel": 1
+   },
+   {
     "name": "Detonate Dead",
     "dropLevel": 1
    },
@@ -10544,6 +10560,10 @@
     "dropLevel": 1
    },
    {
+    "name": "Scattered Fragments",
+    "dropLevel": 1
+   },
+   {
     "name": "Scouring Flame",
     "dropLevel": 1
    },
@@ -10765,6 +10785,10 @@
    },
    {
     "name": "Tireless",
+    "dropLevel": 1
+   },
+   {
+    "name": "Toxic Residue",
     "dropLevel": 1
    },
    {
