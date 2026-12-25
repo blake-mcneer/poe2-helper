@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:30:14.775Z",
+ "generatedAt": "2026-12-25T16:34:56.076Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -6292,15 +6292,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Demon Magus",
-    "dropLevel": 1
-   },
-   {
     "name": "Elemental Invocation",
-    "dropLevel": 1
-   },
-   {
-    "name": "Ezomyte Standard",
     "dropLevel": 1
    },
    {
@@ -6313,22 +6305,6 @@
    },
    {
     "name": "Hand of Chayula",
-    "dropLevel": 1
-   },
-   {
-    "name": "Kalguuran Standard",
-    "dropLevel": 1
-   },
-   {
-    "name": "Karui Standard",
-    "dropLevel": 1
-   },
-   {
-    "name": "Keeper of the Flame",
-    "dropLevel": 1
-   },
-   {
-    "name": "Maraketh Standard",
     "dropLevel": 1
    },
    {
@@ -6349,14 +6325,6 @@
    },
    {
     "name": "Spell Totem",
-    "dropLevel": 1
-   },
-   {
-    "name": "Summon Squire",
-    "dropLevel": 1
-   },
-   {
-    "name": "Vaal Standard",
     "dropLevel": 1
    },
    {
@@ -7474,10 +7442,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Assassin&#039;s Mark",
-    "dropLevel": 1
-   },
-   {
     "name": "Attrition",
     "dropLevel": 1
    },
@@ -7526,10 +7490,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Blades of the Blackguard",
-    "dropLevel": 1
-   },
-   {
     "name": "Blink",
     "dropLevel": 1
    },
@@ -7542,10 +7502,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Blood of the Arena",
-    "dropLevel": 1
-   },
-   {
     "name": "Blood Pool",
     "dropLevel": 1
    },
@@ -7554,19 +7510,11 @@
     "dropLevel": 1
    },
    {
-    "name": "Blood Reservoir",
-    "dropLevel": 1
-   },
-   {
     "name": "Bloodhound&#039;s Mark",
     "dropLevel": 1
    },
    {
     "name": "Bloodied Blade",
-    "dropLevel": 1
-   },
-   {
-    "name": "Bloodstalker",
     "dropLevel": 1
    },
    {
@@ -7591,10 +7539,6 @@
    },
    {
     "name": "Briarpatch",
-    "dropLevel": 1
-   },
-   {
-    "name": "Cadigan&#039;s Masterwork",
     "dropLevel": 1
    },
    {
@@ -7646,10 +7590,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Conduit of the Stormy Seas",
-    "dropLevel": 1
-   },
-   {
     "name": "Contagion",
     "dropLevel": 1
    },
@@ -7659,18 +7599,6 @@
    },
    {
     "name": "Convalescence",
-    "dropLevel": 1
-   },
-   {
-    "name": "Covenant of Beidat",
-    "dropLevel": 1
-   },
-   {
-    "name": "Covenant of Ghorr",
-    "dropLevel": 1
-   },
-   {
-    "name": "Covenant of K&#039;Tash",
     "dropLevel": 1
    },
    {
@@ -7687,10 +7615,6 @@
    },
    {
     "name": "Dark Effigy",
-    "dropLevel": 1
-   },
-   {
-    "name": "Dart Traps",
     "dropLevel": 1
    },
    {
@@ -7726,15 +7650,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Dominate",
-    "dropLevel": 1
-   },
-   {
     "name": "Dread Banner",
-    "dropLevel": 1
-   },
-   {
-    "name": "Dreamer&#039;s Path",
     "dropLevel": 1
    },
    {
@@ -7842,10 +7758,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Exsanguinate",
-    "dropLevel": 1
-   },
-   {
     "name": "Eye of Winter",
     "dropLevel": 1
    },
@@ -7895,10 +7807,6 @@
    },
    {
     "name": "Forge Hammer",
-    "dropLevel": 1
-   },
-   {
-    "name": "Forge of the Molten One",
     "dropLevel": 1
    },
    {
@@ -8062,10 +7970,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Honourbound Blade",
-    "dropLevel": 1
-   },
-   {
     "name": "Ice Fragments",
     "dropLevel": 1
    },
@@ -8110,15 +8014,7 @@
     "dropLevel": 1
    },
    {
-    "name": "Into The Shadows",
-    "dropLevel": 1
-   },
-   {
     "name": "Iron Ward",
-    "dropLevel": 1
-   },
-   {
-    "name": "Izaro&#039;s Prototype",
     "dropLevel": 1
    },
    {
@@ -8135,10 +8031,6 @@
    },
    {
     "name": "Leylines",
-    "dropLevel": 1
-   },
-   {
-    "name": "Liberator&#039;s Chariot",
     "dropLevel": 1
    },
    {
@@ -8183,10 +8075,6 @@
    },
    {
     "name": "Magnetic Salvo",
-    "dropLevel": 1
-   },
-   {
-    "name": "Maligaro&#039;s Extraction",
     "dropLevel": 1
    },
    {
@@ -8282,14 +8170,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Pyromantic Pact",
-    "dropLevel": 1
-   },
-   {
-    "name": "Queen&#039;s Procession",
-    "dropLevel": 1
-   },
-   {
     "name": "Raging Spirits",
     "dropLevel": 1
    },
@@ -8370,10 +8250,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Sand of the Dunes",
-    "dropLevel": 1
-   },
-   {
     "name": "Sand Scour",
     "dropLevel": 1
    },
@@ -8383,10 +8259,6 @@
    },
    {
     "name": "Savage Fury",
-    "dropLevel": 1
-   },
-   {
-    "name": "Scapegoat",
     "dropLevel": 1
    },
    {
@@ -8603,10 +8475,6 @@
    },
    {
     "name": "Tempest Flurry",
-    "dropLevel": 1
-   },
-   {
-    "name": "Tempest of the Snowy Peaks",
     "dropLevel": 1
    },
    {
