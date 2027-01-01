@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:34:56.076Z",
+ "generatedAt": "2027-01-01T17:23:24.282Z",
  "source": "poe2wiki.net (Cargo: items)",
  "itemClasses": [
   "Amulets",
@@ -7458,10 +7458,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Beetle Swarm",
-    "dropLevel": 1
-   },
-   {
     "name": "Berserk",
     "dropLevel": 1
    },
@@ -7495,14 +7491,6 @@
    },
    {
     "name": "Blood Hunt",
-    "dropLevel": 1
-   },
-   {
-    "name": "Blood Nova",
-    "dropLevel": 1
-   },
-   {
-    "name": "Blood Pool",
     "dropLevel": 1
    },
    {
@@ -7551,10 +7539,6 @@
    },
    {
     "name": "Charged Staff",
-    "dropLevel": 1
-   },
-   {
-    "name": "Chargedflame",
     "dropLevel": 1
    },
    {
@@ -7798,10 +7782,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Flesh Chunks",
-    "dropLevel": 1
-   },
-   {
     "name": "Flicker Strike",
     "dropLevel": 1
    },
@@ -7879,10 +7859,6 @@
    },
    {
     "name": "Gathering Storm",
-    "dropLevel": 1
-   },
-   {
-    "name": "Gelid Palm",
     "dropLevel": 1
    },
    {
@@ -7970,10 +7946,6 @@
     "dropLevel": 1
    },
    {
-    "name": "Ice Fragments",
-    "dropLevel": 1
-   },
-   {
     "name": "Ice Nova",
     "dropLevel": 1
    },
@@ -7991,10 +7963,6 @@
    },
    {
     "name": "Ice-Tipped Arrows",
-    "dropLevel": 1
-   },
-   {
-    "name": "Impaling Blade",
     "dropLevel": 1
    },
    {
@@ -8370,19 +8338,11 @@
     "dropLevel": 1
    },
    {
-    "name": "Skittering Stone",
-    "dropLevel": 1
-   },
-   {
     "name": "Skyfall",
     "dropLevel": 1
    },
    {
     "name": "Slicing Winds",
-    "dropLevel": 1
-   },
-   {
-    "name": "Smash to Smithereens",
     "dropLevel": 1
    },
    {
@@ -8403,10 +8363,6 @@
    },
    {
     "name": "Soul Offering",
-    "dropLevel": 1
-   },
-   {
-    "name": "Soulrend",
     "dropLevel": 1
    },
    {
